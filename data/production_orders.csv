@@ -1,0 +1,739 @@
+production_order_id,product_id,product_description,product_family,line,planned_qty,produced_qty,scrap_qty,unit_cost_usd,start_date,due_date,completed_date,planner,order_status
+WO-10001,RLY-220,Power relay module,Power,Final-Test,96,93,4,1325,2026-04-03,2026-04-15,2026-04-14,J. Robinson,Complete
+WO-10002,COM-730,Communication interface card,Comms,Assembly-1,60,60,0,3110,2026-01-29,2026-02-05,2026-02-07,A. Patel,Complete
+WO-10003,ACT-506,Electromechanical actuator,Actuation,SMT-1,72,66,6,4680,2026-02-08,2026-02-19,2026-02-20,A. Patel,Complete
+WO-10004,PCA-410,Avionics control board,Avionics,SMT-1,120,115,6,2550,2026-05-10,2026-05-20,2026-05-23,J. Robinson,Complete
+WO-10005,PSU-155,Embedded power supply,Power,SMT-1,96,93,3,1960,2026-01-26,2026-02-02,2026-02-03,J. Robinson,Complete
+WO-10006,PCA-410,Avionics control board,Avionics,Assembly-1,144,139,5,2550,2026-04-07,2026-04-17,2026-04-15,J. Robinson,Complete
+WO-10007,PCA-410,Avionics control board,Avionics,Final-Test,60,60,0,2550,2026-04-02,2026-04-10,2026-04-10,K. Shah,Complete
+WO-10008,PSU-155,Embedded power supply,Power,Assembly-2,36,36,1,1960,2026-04-22,2026-04-25,2026-04-23,J. Robinson,Complete
+WO-10009,SEN-118,Pressure sensor assembly,Sensors,SMT-2,48,48,0,875,2026-04-11,2026-04-17,2026-04-17,K. Shah,Complete
+WO-10010,PSU-155,Embedded power supply,Power,Assembly-2,72,69,4,1960,2026-05-06,2026-05-23,2026-05-21,M. Nguyen,Complete
+WO-10011,PCA-410,Avionics control board,Avionics,SMT-2,72,69,5,2550,2026-02-25,2026-03-15,2026-03-17,J. Robinson,Complete
+WO-10012,SEN-118,Pressure sensor assembly,Sensors,SMT-1,72,70,4,875,2026-04-30,2026-05-15,2026-05-15,M. Nguyen,Complete
+WO-10013,PCA-410,Avionics control board,Avionics,Assembly-2,36,37,0,2550,2026-01-23,2026-02-02,2026-02-01,K. Shah,Complete
+WO-10014,PSU-155,Embedded power supply,Power,Assembly-2,120,113,7,1960,2026-04-25,2026-05-07,2026-05-07,A. Patel,Complete
+WO-10015,SEN-118,Pressure sensor assembly,Sensors,Final-Test,144,140,4,875,2026-06-22,2026-06-26,2026-06-26,M. Nguyen,Hold
+WO-10016,COM-730,Communication interface card,Comms,Final-Test,36,34,2,3110,2026-01-12,2026-01-20,2026-01-24,A. Patel,Complete
+WO-10017,ACT-506,Electromechanical actuator,Actuation,Assembly-1,120,119,1,4680,2026-04-06,2026-04-11,2026-04-11,K. Shah,Complete
+WO-10018,SEN-118,Pressure sensor assembly,Sensors,Assembly-1,48,48,1,875,2026-03-18,2026-04-05,2026-04-03,K. Shah,Complete
+WO-10019,PCA-410,Avionics control board,Avionics,SMT-2,24,24,2,2550,2026-04-04,2026-04-07,2026-04-08,A. Patel,Complete
+WO-10020,PSU-155,Embedded power supply,Power,Assembly-1,120,110,10,1960,2026-05-19,2026-05-28,2026-05-28,M. Nguyen,Complete
+WO-10021,SEN-118,Pressure sensor assembly,Sensors,Assembly-2,48,45,3,875,2026-01-31,2026-02-14,2026-02-18,A. Patel,Complete
+WO-10022,COM-730,Communication interface card,Comms,Assembly-2,24,23,3,3110,2026-01-14,2026-01-18,2026-01-17,J. Robinson,Complete
+WO-10023,PCA-410,Avionics control board,Avionics,SMT-1,72,68,4,2550,2026-02-10,2026-02-28,2026-02-26,M. Nguyen,Complete
+WO-10024,PCA-410,Avionics control board,Avionics,SMT-2,48,48,0,2550,2026-05-09,2026-05-19,2026-05-19,M. Nguyen,Complete
+WO-10025,SEN-118,Pressure sensor assembly,Sensors,SMT-1,72,72,2,875,2026-03-06,2026-03-10,2026-03-09,K. Shah,Complete
+WO-10026,RLY-220,Power relay module,Power,SMT-1,48,47,3,1325,2026-06-04,2026-06-10,2026-06-14,J. Robinson,Complete
+WO-10027,RLY-220,Power relay module,Power,SMT-2,96,93,4,1325,2026-02-25,2026-03-04,2026-03-04,K. Shah,Open
+WO-10028,PCA-410,Avionics control board,Avionics,Assembly-2,120,116,6,2550,2026-04-22,2026-04-29,2026-04-29,M. Nguyen,Complete
+WO-10029,ACT-506,Electromechanical actuator,Actuation,Assembly-1,72,66,6,4680,2026-04-30,2026-05-18,2026-05-16,K. Shah,Complete
+WO-10030,PCA-410,Avionics control board,Avionics,Assembly-1,72,67,6,2550,2026-03-04,2026-03-19,2026-03-19,J. Robinson,Complete
+WO-10031,PSU-155,Embedded power supply,Power,Assembly-2,144,142,4,1960,2026-06-15,2026-06-29,2026-06-30,K. Shah,Complete
+WO-10032,SEN-118,Pressure sensor assembly,Sensors,Assembly-2,48,46,2,875,2026-04-24,2026-05-09,2026-05-07,M. Nguyen,Complete
+WO-10033,COM-730,Communication interface card,Comms,Final-Test,144,144,0,3110,2026-03-22,2026-04-03,2026-04-03,K. Shah,Complete
+WO-10034,SEN-118,Pressure sensor assembly,Sensors,SMT-1,72,68,4,875,2026-01-26,2026-01-31,2026-01-31,J. Robinson,Complete
+WO-10035,PCA-410,Avionics control board,Avionics,SMT-1,96,93,3,2550,2026-04-06,2026-04-14,2026-04-16,K. Shah,Complete
+WO-10036,PSU-155,Embedded power supply,Power,Assembly-2,60,55,5,1960,2026-05-01,2026-05-09,2026-05-10,M. Nguyen,Complete
+WO-10037,RLY-220,Power relay module,Power,Assembly-1,120,122,0,1325,2026-03-18,2026-04-04,2026-04-02,K. Shah,Complete
+WO-10038,SEN-118,Pressure sensor assembly,Sensors,SMT-2,144,142,3,875,2026-04-07,2026-04-15,2026-04-18,J. Robinson,Complete
+WO-10039,PCA-410,Avionics control board,Avionics,Assembly-1,48,47,2,2550,2026-02-04,2026-02-10,2026-02-08,A. Patel,Complete
+WO-10040,PSU-155,Embedded power supply,Power,Final-Test,144,137,7,1960,2026-06-25,2026-07-09,2026-07-07,A. Patel,Complete
+WO-10041,PSU-155,Embedded power supply,Power,Assembly-2,60,59,1,1960,2026-02-10,2026-02-26,2026-02-26,J. Robinson,Complete
+WO-10042,PCA-410,Avionics control board,Avionics,SMT-2,72,70,2,2550,2026-04-27,2026-05-12,2026-05-10,A. Patel,Complete
+WO-10043,SEN-118,Pressure sensor assembly,Sensors,Assembly-2,72,72,2,875,2026-05-24,2026-06-05,2026-06-07,J. Robinson,Complete
+WO-10044,COM-730,Communication interface card,Comms,SMT-2,60,57,3,3110,2026-05-14,2026-05-18,2026-05-16,A. Patel,Complete
+WO-10045,PCA-410,Avionics control board,Avionics,Assembly-1,36,35,3,2550,2026-04-02,2026-04-10,2026-04-08,A. Patel,Complete
+WO-10046,SEN-118,Pressure sensor assembly,Sensors,Final-Test,120,111,9,875,2026-02-20,2026-03-06,2026-03-05,M. Nguyen,Complete
+WO-10047,RLY-220,Power relay module,Power,SMT-1,36,34,3,1325,2026-03-19,2026-03-28,2026-03-28,M. Nguyen,Complete
+WO-10048,PSU-155,Embedded power supply,Power,SMT-1,24,23,1,1960,2026-05-01,2026-05-04,2026-05-05,A. Patel,Complete
+WO-10049,ACT-506,Electromechanical actuator,Actuation,Assembly-2,60,53,7,4680,2026-02-20,2026-02-26,2026-02-24,J. Robinson,Complete
+WO-10050,RLY-220,Power relay module,Power,SMT-1,24,24,1,1325,2026-06-02,2026-06-05,2026-06-04,K. Shah,Complete
+WO-10051,COM-730,Communication interface card,Comms,Assembly-2,24,21,3,3110,2026-04-19,2026-04-27,2026-04-25,J. Robinson,Complete
+WO-10052,ACT-506,Electromechanical actuator,Actuation,SMT-2,60,56,6,4680,2026-06-23,2026-07-01,2026-07-01,M. Nguyen,Open
+WO-10053,RLY-220,Power relay module,Power,Final-Test,48,45,3,1325,2026-02-05,2026-02-16,2026-02-15,M. Nguyen,Complete
+WO-10054,SEN-118,Pressure sensor assembly,Sensors,Final-Test,60,59,1,875,2026-01-22,2026-01-27,2026-01-27,J. Robinson,Complete
+WO-10055,SEN-118,Pressure sensor assembly,Sensors,Assembly-1,96,92,5,875,2026-02-19,2026-02-24,2026-02-28,M. Nguyen,Complete
+WO-10056,PSU-155,Embedded power supply,Power,SMT-2,120,115,5,1960,2026-06-07,2026-06-23,2026-06-22,J. Robinson,Complete
+WO-10057,COM-730,Communication interface card,Comms,Assembly-1,36,34,2,3110,2026-02-08,2026-02-19,2026-02-20,M. Nguyen,Complete
+WO-10058,RLY-220,Power relay module,Power,SMT-2,72,70,4,1325,2026-02-10,2026-02-21,2026-02-19,M. Nguyen,Complete
+WO-10059,SEN-118,Pressure sensor assembly,Sensors,SMT-2,48,45,3,875,2026-04-04,2026-04-10,2026-04-10,J. Robinson,Complete
+WO-10060,SEN-118,Pressure sensor assembly,Sensors,Assembly-2,144,132,12,875,2026-04-29,2026-05-17,2026-05-18,J. Robinson,Complete
+WO-10061,SEN-118,Pressure sensor assembly,Sensors,Final-Test,96,90,6,875,2026-03-18,2026-03-26,2026-03-29,K. Shah,Complete
+WO-10062,ACT-506,Electromechanical actuator,Actuation,SMT-2,72,65,7,4680,2026-04-03,2026-04-07,2026-04-07,K. Shah,Complete
+WO-10063,RLY-220,Power relay module,Power,SMT-1,144,140,4,1325,2026-02-07,2026-02-20,2026-02-20,A. Patel,Complete
+WO-10064,ACT-506,Electromechanical actuator,Actuation,SMT-2,36,35,1,4680,2026-01-06,2026-01-11,2026-01-14,M. Nguyen,Open
+WO-10065,ACT-506,Electromechanical actuator,Actuation,SMT-2,96,91,5,4680,2026-01-05,2026-01-16,2026-01-14,M. Nguyen,Complete
+WO-10066,PCA-410,Avionics control board,Avionics,Assembly-1,72,70,4,2550,2026-04-10,2026-04-13,2026-04-13,J. Robinson,Complete
+WO-10067,PSU-155,Embedded power supply,Power,SMT-2,72,73,1,1960,2026-04-03,2026-04-18,2026-04-16,M. Nguyen,Complete
+WO-10068,PCA-410,Avionics control board,Avionics,Assembly-1,96,95,1,2550,2026-05-24,2026-06-04,2026-06-06,K. Shah,Complete
+WO-10069,COM-730,Communication interface card,Comms,Assembly-2,120,116,6,3110,2026-06-10,2026-06-22,2026-06-24,J. Robinson,Complete
+WO-10070,SEN-118,Pressure sensor assembly,Sensors,Assembly-1,48,47,1,875,2026-03-12,2026-03-17,2026-03-16,K. Shah,Complete
+WO-10071,COM-730,Communication interface card,Comms,Final-Test,144,143,1,3110,2026-03-11,2026-03-24,2026-03-24,K. Shah,Complete
+WO-10072,PSU-155,Embedded power supply,Power,Assembly-2,120,118,2,1960,2026-03-04,2026-03-18,2026-03-16,K. Shah,Hold
+WO-10073,COM-730,Communication interface card,Comms,Final-Test,24,23,2,3110,2026-04-15,2026-04-25,2026-04-23,J. Robinson,Complete
+WO-10074,ACT-506,Electromechanical actuator,Actuation,SMT-1,36,35,2,4680,2026-04-14,2026-04-25,2026-04-28,K. Shah,Complete
+WO-10075,PCA-410,Avionics control board,Avionics,SMT-2,60,56,4,2550,2026-01-25,2026-02-07,2026-02-09,M. Nguyen,Complete
+WO-10076,SEN-118,Pressure sensor assembly,Sensors,SMT-1,120,118,2,875,2026-05-18,2026-05-21,2026-05-21,M. Nguyen,Complete
+WO-10077,SEN-118,Pressure sensor assembly,Sensors,SMT-2,36,32,4,875,2026-05-10,2026-05-16,2026-05-17,J. Robinson,Hold
+WO-10078,SEN-118,Pressure sensor assembly,Sensors,SMT-1,24,22,3,875,2026-02-07,2026-02-14,2026-02-16,K. Shah,Hold
+WO-10079,RLY-220,Power relay module,Power,Final-Test,24,23,2,1325,2026-03-06,2026-03-24,2026-03-28,K. Shah,Hold
+WO-10080,PSU-155,Embedded power supply,Power,Final-Test,96,94,4,1960,2026-01-06,2026-01-13,2026-01-15,A. Patel,Complete
+WO-10081,PSU-155,Embedded power supply,Power,SMT-2,60,60,0,1960,2026-02-21,2026-03-04,2026-03-05,K. Shah,Complete
+WO-10082,PSU-155,Embedded power supply,Power,Assembly-1,36,33,4,1960,2026-06-02,2026-06-19,2026-06-21,K. Shah,Complete
+WO-10083,RLY-220,Power relay module,Power,Final-Test,120,113,9,1325,2026-03-19,2026-03-24,2026-03-24,M. Nguyen,Complete
+WO-10084,PCA-410,Avionics control board,Avionics,SMT-2,144,144,1,2550,2026-03-13,2026-03-20,2026-03-19,K. Shah,Complete
+WO-10085,PCA-410,Avionics control board,Avionics,SMT-2,144,144,2,2550,2026-02-27,2026-03-13,2026-03-13,J. Robinson,Complete
+WO-10086,SEN-118,Pressure sensor assembly,Sensors,Assembly-2,36,33,4,875,2026-03-23,2026-03-30,2026-03-31,J. Robinson,Complete
+WO-10087,ACT-506,Electromechanical actuator,Actuation,Assembly-1,72,67,5,4680,2026-02-05,2026-02-10,2026-02-08,K. Shah,Complete
+WO-10088,RLY-220,Power relay module,Power,SMT-2,60,58,2,1325,2026-01-14,2026-01-24,2026-01-23,K. Shah,Complete
+WO-10089,PSU-155,Embedded power supply,Power,Final-Test,120,117,3,1960,2026-01-16,2026-01-21,2026-01-21,A. Patel,Complete
+WO-10090,COM-730,Communication interface card,Comms,SMT-1,120,112,8,3110,2026-01-12,2026-01-30,2026-01-30,K. Shah,Complete
+WO-10091,PCA-410,Avionics control board,Avionics,Assembly-1,120,114,7,2550,2026-03-29,2026-04-03,2026-04-02,M. Nguyen,Complete
+WO-10092,RLY-220,Power relay module,Power,SMT-1,48,45,3,1325,2026-01-07,2026-01-12,2026-01-16,M. Nguyen,Complete
+WO-10093,PCA-410,Avionics control board,Avionics,SMT-2,24,23,1,2550,2026-02-23,2026-02-26,2026-02-28,A. Patel,Complete
+WO-10094,PCA-410,Avionics control board,Avionics,SMT-1,72,70,2,2550,2026-03-03,2026-03-09,2026-03-07,A. Patel,Hold
+WO-10095,COM-730,Communication interface card,Comms,Assembly-2,60,57,3,3110,2026-04-22,2026-05-03,2026-05-03,K. Shah,Complete
+WO-10096,PSU-155,Embedded power supply,Power,Assembly-1,120,118,4,1960,2026-06-22,2026-07-05,2026-07-07,A. Patel,Complete
+WO-10097,RLY-220,Power relay module,Power,SMT-1,60,58,3,1325,2026-02-01,2026-02-11,2026-02-11,A. Patel,Complete
+WO-10098,PCA-410,Avionics control board,Avionics,Assembly-1,48,45,5,2550,2026-05-25,2026-05-30,2026-05-28,K. Shah,Complete
+WO-10099,SEN-118,Pressure sensor assembly,Sensors,Assembly-2,120,115,7,875,2026-01-07,2026-01-16,2026-01-20,J. Robinson,Complete
+WO-10100,COM-730,Communication interface card,Comms,Assembly-2,96,93,3,3110,2026-06-21,2026-07-02,2026-07-01,K. Shah,Hold
+WO-10101,RLY-220,Power relay module,Power,Assembly-1,36,34,2,1325,2026-02-20,2026-03-02,2026-03-01,,Hold
+WO-10102,RLY-220,Power relay module,Power,Final-Test,144,140,5,1325,2026-04-13,2026-04-25,2026-04-26,M. Nguyen,Complete
+WO-10103,PCA-410,Avionics control board,Avionics,SMT-1,72,72,1,2550,2026-02-03,2026-02-21,2026-02-26,K. Shah,Complete
+WO-10104,COM-730,Communication interface card,Comms,SMT-1,72,65,7,3110,2026-04-03,2026-04-15,2026-04-14,K. Shah,Complete
+WO-10105,PCA-410,Avionics control board,Avionics,Final-Test,120,115,7,2550,2026-01-05,2026-01-16,2026-01-14,M. Nguyen,Complete
+WO-10106,RLY-220,Power relay module,Power,SMT-2,36,33,3,1325,2026-05-23,2026-06-08,2026-06-08,A. Patel,Complete
+WO-10107,RLY-220,Power relay module,Power,Final-Test,36,35,3,1325,2026-05-08,2026-05-25,2026-05-26,A. Patel,Complete
+WO-10108,PSU-155,Embedded power supply,Power,SMT-1,36,37,1,1960,2026-01-19,2026-02-03,2026-02-04,M. Nguyen,Hold
+WO-10109,PCA-410,Avionics control board,Avionics,SMT-1,120,115,7,2550,2026-06-18,2026-06-23,2026-06-27,K. Shah,Complete
+WO-10110,RLY-220,Power relay module,Power,SMT-1,24,22,3,1325,2026-04-09,2026-04-15,2026-04-14,J. Robinson,Open
+WO-10111,PCA-410,Avionics control board,Avionics,Assembly-2,36,35,1,2550,2026-05-28,2026-06-13,2026-06-12,K. Shah,Complete
+WO-10112,PSU-155,Embedded power supply,Power,Assembly-2,96,94,4,1960,2026-04-06,2026-04-13,2026-04-13,K. Shah,Complete
+WO-10113,ACT-506,Electromechanical actuator,Actuation,SMT-1,48,45,3,4680,2026-06-28,2026-07-05,2026-07-08,A. Patel,Open
+WO-10114,RLY-220,Power relay module,Power,Assembly-2,72,71,3,1325,2026-01-05,2026-01-09,2026-01-10,J. Robinson,Complete
+WO-10115,PSU-155,Embedded power supply,Power,SMT-2,144,142,2,1960,2026-05-16,2026-05-20,2026-05-23,J. Robinson,Complete
+WO-10116,SEN-118,Pressure sensor assembly,Sensors,SMT-2,60,59,2,875,2026-02-03,2026-02-07,2026-02-10,M. Nguyen,Complete
+WO-10117,PSU-155,Embedded power supply,Power,Assembly-2,60,56,6,1960,2026-06-20,2026-06-23,2026-06-23,J. Robinson,Hold
+WO-10118,RLY-220,Power relay module,Power,SMT-1,72,69,3,1325,2026-01-13,2026-01-31,2026-02-04,J. Robinson,Complete
+WO-10119,ACT-506,Electromechanical actuator,Actuation,Assembly-1,72,67,5,4680,2026-05-30,2026-06-11,2026-06-09,M. Nguyen,Complete
+WO-10120,PCA-410,Avionics control board,Avionics,Assembly-2,72,69,3,2550,2026-03-02,2026-03-05,2026-03-05,K. Shah,Complete
+WO-10121,PCA-410,Avionics control board,Avionics,Assembly-2,144,134,11,2550,2026-03-24,2026-04-11,2026-04-11,K. Shah,Complete
+WO-10122,PCA-410,Avionics control board,Avionics,Final-Test,24,24,1,2550,2026-01-31,2026-02-14,2026-02-13,K. Shah,Complete
+WO-10123,COM-730,Communication interface card,Comms,SMT-2,24,23,3,3110,2026-03-10,2026-03-28,2026-03-27,M. Nguyen,Complete
+WO-10124,PCA-410,Avionics control board,Avionics,SMT-1,36,36,2,2550,2026-05-03,2026-05-14,2026-05-14,K. Shah,Complete
+WO-10125,PSU-155,Embedded power supply,Power,SMT-2,96,92,4,1960,2026-01-20,2026-01-26,2026-01-31,K. Shah,Complete
+WO-10126,COM-730,Communication interface card,Comms,Final-Test,96,94,3,3110,2026-04-21,2026-04-30,2026-04-29,A. Patel,Complete
+WO-10127,COM-730,Communication interface card,Comms,SMT-2,144,141,3,3110,2026-03-24,2026-03-27,2026-03-26,A. Patel,Complete
+WO-10128,ACT-506,Electromechanical actuator,Actuation,Assembly-1,144,138,6,4680,2026-05-22,2026-06-07,2026-06-10,K. Shah,Complete
+WO-10129,PSU-155,Embedded power supply,Power,Final-Test,144,140,4,1960,2026-04-23,2026-05-07,2026-05-07,K. Shah,Complete
+WO-10130,RLY-220,Power relay module,Power,SMT-2,48,46,4,1325,2026-04-01,2026-04-07,2026-04-06,,Complete
+WO-10131,ACT-506,Electromechanical actuator,Actuation,SMT-1,120,116,4,4680,2026-02-11,2026-02-20,2026-02-21,J. Robinson,Hold
+WO-10132,ACT-506,Electromechanical actuator,Actuation,SMT-1,144,127,17,4680,2026-06-23,2026-07-06,2026-07-07,K. Shah,Complete
+WO-10133,PCA-410,Avionics control board,Avionics,SMT-2,60,57,3,2550,2026-03-23,2026-04-04,2026-04-05,J. Robinson,Complete
+WO-10134,SEN-118,Pressure sensor assembly,Sensors,SMT-1,120,116,4,875,2026-03-18,2026-04-01,2026-04-01,K. Shah,Complete
+WO-10135,ACT-506,Electromechanical actuator,Actuation,Final-Test,144,134,10,4680,2026-01-19,2026-01-23,2026-01-23,J. Robinson,Complete
+WO-10136,RLY-220,Power relay module,Power,Assembly-2,120,118,2,1325,2026-05-06,2026-05-20,2026-05-18,M. Nguyen,Open
+WO-10137,ACT-506,Electromechanical actuator,Actuation,SMT-1,60,58,3,4680,2026-03-02,2026-03-15,2026-03-16,M. Nguyen,Complete
+WO-10138,SEN-118,Pressure sensor assembly,Sensors,Assembly-1,72,69,5,875,2026-06-01,2026-06-12,2026-06-10,,Complete
+WO-10139,PSU-155,Embedded power supply,Power,SMT-2,96,100,0,1960,2026-05-19,2026-05-31,2026-05-31,A. Patel,Complete
+WO-10140,COM-730,Communication interface card,Comms,Assembly-1,48,45,3,3110,2026-03-15,2026-03-30,2026-03-28,A. Patel,Complete
+WO-10141,PCA-410,Avionics control board,Avionics,Assembly-2,36,35,1,2550,2026-03-19,2026-03-29,2026-03-29,A. Patel,Complete
+WO-10142,COM-730,Communication interface card,Comms,Final-Test,36,34,2,3110,2026-05-30,2026-06-17,2026-06-18,J. Robinson,Complete
+WO-10143,PCA-410,Avionics control board,Avionics,SMT-1,24,23,1,2550,2026-05-04,2026-05-10,2026-05-11,K. Shah,Complete
+WO-10144,RLY-220,Power relay module,Power,SMT-2,60,56,5,1325,2026-04-06,2026-04-17,2026-04-17,J. Robinson,Complete
+WO-10145,COM-730,Communication interface card,Comms,Final-Test,48,49,0,3110,2026-05-20,2026-05-23,2026-05-22,J. Robinson,Complete
+WO-10146,COM-730,Communication interface card,Comms,Assembly-1,24,23,1,3110,2026-04-10,2026-04-16,2026-04-14,A. Patel,Complete
+WO-10147,ACT-506,Electromechanical actuator,Actuation,Assembly-1,60,58,2,4680,2026-06-14,2026-06-21,2026-06-23,A. Patel,Complete
+WO-10148,COM-730,Communication interface card,Comms,Assembly-1,60,60,0,3110,2026-03-29,2026-04-14,2026-04-16,A. Patel,Complete
+WO-10149,SEN-118,Pressure sensor assembly,Sensors,Assembly-2,72,68,4,875,2026-01-30,2026-02-16,2026-02-18,K. Shah,Complete
+WO-10150,SEN-118,Pressure sensor assembly,Sensors,Assembly-1,96,94,2,875,2026-06-28,2026-07-02,2026-07-07,J. Robinson,Complete
+WO-10151,PSU-155,Embedded power supply,Power,Final-Test,24,22,2,1960,2026-06-16,2026-06-20,2026-06-19,A. Patel,Complete
+WO-10152,COM-730,Communication interface card,Comms,Assembly-1,60,59,1,3110,2026-06-14,2026-07-02,2026-06-30,M. Nguyen,Open
+WO-10153,COM-730,Communication interface card,Comms,Assembly-1,60,59,3,3110,2026-03-30,2026-04-14,2026-04-14,A. Patel,Complete
+WO-10154,RLY-220,Power relay module,Power,SMT-2,120,114,6,1325,2026-03-24,2026-03-31,2026-04-01,K. Shah,Complete
+WO-10155,PCA-410,Avionics control board,Avionics,Assembly-1,36,33,3,2550,2026-03-25,2026-03-30,2026-03-29,K. Shah,Complete
+WO-10156,SEN-118,Pressure sensor assembly,Sensors,Final-Test,24,23,1,875,2026-03-15,2026-03-25,2026-03-24,J. Robinson,Complete
+WO-10157,SEN-118,Pressure sensor assembly,Sensors,SMT-1,48,48,0,875,2026-03-21,2026-04-05,2026-04-04,A. Patel,Complete
+WO-10158,PCA-410,Avionics control board,Avionics,SMT-2,120,122,0,2550,2026-03-06,2026-03-21,2026-03-23,K. Shah,Hold
+WO-10159,SEN-118,Pressure sensor assembly,Sensors,Assembly-1,24,23,1,875,2026-02-14,2026-03-04,2026-03-03,K. Shah,Complete
+WO-10160,PCA-410,Avionics control board,Avionics,Assembly-2,144,146,0,2550,2026-04-24,2026-04-30,2026-04-29,K. Shah,Complete
+WO-10161,COM-730,Communication interface card,Comms,Assembly-2,120,113,7,3110,2026-05-18,2026-05-25,2026-05-28,J. Robinson,Complete
+WO-10162,PSU-155,Embedded power supply,Power,Assembly-1,120,120,2,1960,2026-06-09,2026-06-12,2026-06-16,J. Robinson,Complete
+WO-10163,PCA-410,Avionics control board,Avionics,Assembly-2,144,134,11,2550,2026-06-25,2026-06-30,2026-07-03,M. Nguyen,Complete
+WO-10164,PSU-155,Embedded power supply,Power,SMT-2,60,57,3,1960,2026-03-02,2026-03-10,2026-03-08,J. Robinson,Complete
+WO-10165,COM-730,Communication interface card,Comms,Assembly-1,36,35,2,3110,2026-03-15,2026-04-02,2026-04-05,M. Nguyen,Complete
+WO-10166,RLY-220,Power relay module,Power,SMT-1,96,95,1,1325,2026-04-05,2026-04-19,2026-04-19,K. Shah,Complete
+WO-10167,RLY-220,Power relay module,Power,Assembly-2,60,59,1,1325,2026-03-03,2026-03-12,2026-03-14,A. Patel,Complete
+WO-10168,COM-730,Communication interface card,Comms,Assembly-2,60,57,3,3110,2026-01-12,2026-01-22,2026-01-25,A. Patel,Complete
+WO-10169,ACT-506,Electromechanical actuator,Actuation,SMT-1,72,68,4,4680,2026-02-22,2026-03-01,2026-03-01,A. Patel,Hold
+WO-10170,PSU-155,Embedded power supply,Power,SMT-2,36,35,1,1960,2026-01-25,2026-02-12,2026-02-10,,Complete
+WO-10171,PSU-155,Embedded power supply,Power,SMT-2,120,115,7,1960,2026-06-11,2026-06-19,2026-06-19,M. Nguyen,Complete
+WO-10172,COM-730,Communication interface card,Comms,SMT-1,120,120,1,3110,2026-03-09,2026-03-21,2026-03-24,K. Shah,Complete
+WO-10173,COM-730,Communication interface card,Comms,SMT-2,24,24,0,3110,2026-02-09,2026-02-12,2026-02-14,A. Patel,Complete
+WO-10174,PCA-410,Avionics control board,Avionics,Final-Test,24,25,0,2550,2026-04-21,2026-04-29,2026-04-28,A. Patel,Complete
+WO-10175,COM-730,Communication interface card,Comms,SMT-1,120,123,0,3110,2026-03-11,2026-03-23,2026-03-24,K. Shah,Open
+WO-10176,RLY-220,Power relay module,Power,SMT-1,60,60,2,1325,2026-06-06,2026-06-13,2026-06-12,M. Nguyen,Complete
+WO-10177,RLY-220,Power relay module,Power,Final-Test,48,47,1,1325,2026-04-26,2026-05-10,2026-05-09,M. Nguyen,Complete
+WO-10178,COM-730,Communication interface card,Comms,Final-Test,60,57,4,3110,2026-04-19,2026-05-02,2026-04-30,M. Nguyen,Complete
+WO-10179,PCA-410,Avionics control board,Avionics,SMT-1,144,132,14,2550,2026-03-07,2026-03-21,2026-03-22,K. Shah,Complete
+WO-10180,RLY-220,Power relay module,Power,SMT-1,144,133,11,1325,2026-02-18,2026-02-26,2026-02-26,M. Nguyen,Complete
+WO-10181,PSU-155,Embedded power supply,Power,SMT-1,48,48,0,1960,2026-02-25,2026-03-15,2026-03-16,M. Nguyen,Complete
+WO-10182,ACT-506,Electromechanical actuator,Actuation,SMT-2,96,89,7,4680,2026-06-03,2026-06-07,2026-06-06,J. Robinson,Complete
+WO-10183,PCA-410,Avionics control board,Avionics,Final-Test,48,45,3,2550,2026-05-07,2026-05-15,2026-05-14,M. Nguyen,Complete
+WO-10184,COM-730,Communication interface card,Comms,SMT-2,72,70,3,3110,2026-02-08,2026-02-22,2026-02-23,A. Patel,Complete
+WO-10185,SEN-118,Pressure sensor assembly,Sensors,Final-Test,96,93,4,875,2026-02-21,2026-03-10,2026-03-10,A. Patel,Complete
+WO-10186,ACT-506,Electromechanical actuator,Actuation,Final-Test,36,34,2,4680,2026-02-13,2026-02-17,2026-02-16,J. Robinson,Complete
+WO-10187,ACT-506,Electromechanical actuator,Actuation,Assembly-1,36,35,1,4680,2026-05-11,2026-05-26,2026-05-24,J. Robinson,Complete
+WO-10188,RLY-220,Power relay module,Power,SMT-1,72,70,3,1325,2026-01-18,2026-02-01,2026-01-30,M. Nguyen,Complete
+WO-10189,PSU-155,Embedded power supply,Power,Final-Test,96,93,4,1960,2026-01-10,2026-01-19,2026-01-18,,Complete
+WO-10190,PSU-155,Embedded power supply,Power,SMT-1,24,22,2,1960,2026-06-08,2026-06-14,2026-06-12,,Complete
+WO-10191,RLY-220,Power relay module,Power,Assembly-2,36,33,4,1325,2026-01-09,2026-01-17,2026-01-15,A. Patel,Complete
+WO-10192,PSU-155,Embedded power supply,Power,Final-Test,72,67,5,1960,2026-05-01,2026-05-11,2026-05-11,K. Shah,Complete
+WO-10193,RLY-220,Power relay module,Power,Final-Test,120,118,2,1325,2026-04-08,2026-04-21,2026-04-19,K. Shah,Complete
+WO-10194,SEN-118,Pressure sensor assembly,Sensors,Assembly-2,120,104,18,875,2026-04-10,2026-04-25,2026-04-26,K. Shah,Open
+WO-10195,ACT-506,Electromechanical actuator,Actuation,SMT-1,60,56,6,4680,2026-02-13,2026-02-24,2026-02-24,M. Nguyen,Complete
+WO-10196,PSU-155,Embedded power supply,Power,Assembly-2,120,118,2,1960,2026-01-18,2026-02-02,2026-02-04,K. Shah,Open
+WO-10197,PCA-410,Avionics control board,Avionics,SMT-2,144,148,0,2550,2026-04-19,2026-05-03,2026-05-03,,Complete
+WO-10198,RLY-220,Power relay module,Power,Assembly-2,144,139,5,1325,2026-04-07,2026-04-22,2026-04-22,K. Shah,Complete
+WO-10199,COM-730,Communication interface card,Comms,Assembly-1,96,88,8,3110,2026-01-14,2026-01-19,2026-01-19,K. Shah,Complete
+WO-10200,PCA-410,Avionics control board,Avionics,Assembly-2,36,35,3,2550,2026-06-10,2026-06-18,2026-06-18,M. Nguyen,Complete
+WO-10201,ACT-506,Electromechanical actuator,Actuation,Final-Test,36,35,2,4680,2026-04-15,2026-05-01,2026-05-03,A. Patel,Complete
+WO-10202,PCA-410,Avionics control board,Avionics,Assembly-1,48,45,5,2550,2026-06-20,2026-07-02,2026-06-30,,Complete
+WO-10203,PSU-155,Embedded power supply,Power,Final-Test,24,22,2,1960,2026-02-11,2026-02-14,2026-02-14,A. Patel,Complete
+WO-10204,COM-730,Communication interface card,Comms,Assembly-2,72,71,1,3110,2026-04-06,2026-04-16,2026-04-17,J. Robinson,Complete
+WO-10205,RLY-220,Power relay module,Power,SMT-2,72,68,5,1325,2026-02-22,2026-03-12,2026-03-15,M. Nguyen,Complete
+WO-10206,RLY-220,Power relay module,Power,SMT-1,144,140,6,1325,2026-04-11,2026-04-22,2026-04-23,A. Patel,Complete
+WO-10207,ACT-506,Electromechanical actuator,Actuation,Assembly-2,96,91,5,4680,2026-04-12,2026-04-30,2026-04-30,J. Robinson,Complete
+WO-10208,PSU-155,Embedded power supply,Power,Final-Test,60,59,2,1960,2026-06-09,2026-06-13,2026-06-13,J. Robinson,Complete
+WO-10209,PCA-410,Avionics control board,Avionics,Assembly-2,48,47,1,2550,2026-04-09,2026-04-24,2026-04-27,M. Nguyen,Open
+WO-10210,RLY-220,Power relay module,Power,SMT-1,120,112,9,1325,2026-03-31,2026-04-05,2026-04-07,J. Robinson,Complete
+WO-10211,RLY-220,Power relay module,Power,Final-Test,36,34,2,1325,2026-05-23,2026-06-07,2026-06-05,A. Patel,Open
+WO-10212,RLY-220,Power relay module,Power,SMT-2,96,92,4,1325,2026-04-10,2026-04-22,2026-04-22,K. Shah,Complete
+WO-10213,COM-730,Communication interface card,Comms,Assembly-2,120,119,2,3110,2026-06-18,2026-06-29,2026-06-27,K. Shah,Complete
+WO-10214,COM-730,Communication interface card,Comms,Assembly-1,24,23,2,3110,2026-04-08,2026-04-21,2026-04-20,K. Shah,Complete
+WO-10215,COM-730,Communication interface card,Comms,SMT-1,60,60,2,3110,2026-04-01,2026-04-18,2026-04-18,A. Patel,Hold
+WO-10216,SEN-118,Pressure sensor assembly,Sensors,SMT-1,48,47,2,875,2026-01-10,2026-01-21,2026-01-21,A. Patel,Complete
+WO-10217,COM-730,Communication interface card,Comms,Final-Test,24,23,1,3110,2026-05-31,2026-06-12,2026-06-10,M. Nguyen,Complete
+WO-10218,ACT-506,Electromechanical actuator,Actuation,SMT-1,60,56,6,4680,2026-05-16,2026-05-26,2026-05-27,K. Shah,Complete
+WO-10219,RLY-220,Power relay module,Power,SMT-2,120,120,0,1325,2026-06-09,2026-06-13,2026-06-14,J. Robinson,Complete
+WO-10220,RLY-220,Power relay module,Power,Assembly-2,60,58,4,1325,2026-02-05,2026-02-20,2026-02-19,A. Patel,Complete
+WO-10221,SEN-118,Pressure sensor assembly,Sensors,SMT-1,72,69,4,875,2026-01-29,2026-02-09,2026-02-07,J. Robinson,Complete
+WO-10222,PSU-155,Embedded power supply,Power,Final-Test,60,56,6,1960,2026-05-06,2026-05-20,2026-05-21,J. Robinson,Complete
+WO-10223,ACT-506,Electromechanical actuator,Actuation,Assembly-1,36,34,2,4680,2026-05-01,2026-05-09,2026-05-08,A. Patel,Complete
+WO-10224,ACT-506,Electromechanical actuator,Actuation,Assembly-2,48,46,4,4680,2026-02-11,2026-02-18,2026-02-16,M. Nguyen,Complete
+WO-10225,SEN-118,Pressure sensor assembly,Sensors,Final-Test,48,43,7,875,2026-05-10,2026-05-15,2026-05-16,J. Robinson,Complete
+WO-10226,ACT-506,Electromechanical actuator,Actuation,SMT-2,96,86,10,4680,2026-03-12,2026-03-23,2026-03-25,K. Shah,Complete
+WO-10227,COM-730,Communication interface card,Comms,Assembly-2,36,35,2,3110,2026-06-11,2026-06-19,2026-06-19,,Complete
+WO-10228,RLY-220,Power relay module,Power,Assembly-2,144,142,4,1325,2026-02-12,2026-02-19,2026-02-23,A. Patel,Complete
+WO-10229,RLY-220,Power relay module,Power,Final-Test,24,23,1,1325,2026-05-19,2026-05-27,2026-05-29,M. Nguyen,Complete
+WO-10230,PCA-410,Avionics control board,Avionics,SMT-2,48,48,0,2550,2026-03-19,2026-03-28,2026-03-30,A. Patel,Complete
+WO-10231,SEN-118,Pressure sensor assembly,Sensors,SMT-2,144,140,4,875,2026-03-18,2026-03-23,2026-03-22,M. Nguyen,Complete
+WO-10232,RLY-220,Power relay module,Power,Final-Test,60,57,3,1325,2026-01-13,2026-01-17,2026-01-17,K. Shah,Complete
+WO-10233,PSU-155,Embedded power supply,Power,Final-Test,60,60,2,1960,2026-01-12,2026-01-28,2026-01-26,M. Nguyen,Open
+WO-10234,SEN-118,Pressure sensor assembly,Sensors,Assembly-2,120,116,4,875,2026-04-19,2026-04-27,2026-04-28,A. Patel,Complete
+WO-10235,COM-730,Communication interface card,Comms,SMT-2,24,23,2,3110,2026-01-07,2026-01-25,2026-01-26,M. Nguyen,Complete
+WO-10236,COM-730,Communication interface card,Comms,Assembly-2,48,48,2,3110,2026-05-04,2026-05-10,2026-05-09,K. Shah,Complete
+WO-10237,RLY-220,Power relay module,Power,SMT-1,144,148,0,1325,2026-03-27,2026-04-06,2026-04-11,K. Shah,Complete
+WO-10238,PSU-155,Embedded power supply,Power,SMT-2,24,23,1,1960,2026-01-07,2026-01-11,2026-01-14,A. Patel,Complete
+WO-10239,PSU-155,Embedded power supply,Power,Final-Test,36,35,2,1960,2026-02-21,2026-03-06,2026-03-10,K. Shah,Complete
+WO-10240,PSU-155,Embedded power supply,Power,SMT-2,24,23,2,1960,2026-01-20,2026-01-30,2026-01-31,J. Robinson,Complete
+WO-10241,PCA-410,Avionics control board,Avionics,Final-Test,72,72,2,2550,2026-04-13,2026-04-24,2026-04-24,A. Patel,Complete
+WO-10242,COM-730,Communication interface card,Comms,SMT-2,36,36,2,3110,2026-01-10,2026-01-25,2026-01-25,M. Nguyen,Complete
+WO-10243,COM-730,Communication interface card,Comms,Assembly-2,24,23,3,3110,2026-03-05,2026-03-22,2026-03-21,K. Shah,Complete
+WO-10244,COM-730,Communication interface card,Comms,SMT-2,72,73,1,3110,2026-02-05,2026-02-14,2026-02-14,J. Robinson,Complete
+WO-10245,RLY-220,Power relay module,Power,Assembly-1,120,115,5,1325,2026-02-22,2026-02-28,2026-03-01,J. Robinson,Complete
+WO-10246,COM-730,Communication interface card,Comms,SMT-1,60,57,3,3110,2026-01-29,2026-02-01,2026-01-31,K. Shah,Complete
+WO-10247,ACT-506,Electromechanical actuator,Actuation,Final-Test,60,57,5,4680,2026-01-10,2026-01-17,2026-01-18,A. Patel,Complete
+WO-10248,SEN-118,Pressure sensor assembly,Sensors,Assembly-1,36,35,1,875,2026-03-28,2026-04-15,2026-04-16,K. Shah,Complete
+WO-10249,RLY-220,Power relay module,Power,SMT-1,48,46,2,1325,2026-04-20,2026-05-02,2026-05-06,K. Shah,Complete
+WO-10250,RLY-220,Power relay module,Power,Assembly-2,72,69,3,1325,2026-05-21,2026-06-07,2026-06-08,M. Nguyen,Complete
+WO-10251,PSU-155,Embedded power supply,Power,Assembly-1,48,47,1,1960,2026-03-01,2026-03-11,2026-03-11,K. Shah,Complete
+WO-10252,ACT-506,Electromechanical actuator,Actuation,SMT-2,24,22,2,4680,2026-04-05,2026-04-11,2026-04-09,M. Nguyen,Complete
+WO-10253,ACT-506,Electromechanical actuator,Actuation,SMT-1,60,57,3,4680,2026-03-30,2026-04-13,2026-04-12,J. Robinson,Complete
+WO-10254,RLY-220,Power relay module,Power,SMT-2,36,34,3,1325,2026-04-12,2026-04-29,2026-04-29,J. Robinson,Complete
+WO-10255,RLY-220,Power relay module,Power,Assembly-1,96,89,8,1325,2026-03-29,2026-04-11,2026-04-16,J. Robinson,Complete
+WO-10256,RLY-220,Power relay module,Power,Final-Test,24,23,1,1325,2026-04-22,2026-04-26,2026-04-30,J. Robinson,Complete
+WO-10257,PSU-155,Embedded power supply,Power,Assembly-2,60,56,6,1960,2026-05-09,2026-05-12,2026-05-17,M. Nguyen,Hold
+WO-10258,ACT-506,Electromechanical actuator,Actuation,SMT-1,36,34,2,4680,2026-05-30,2026-06-05,2026-06-04,M. Nguyen,Complete
+WO-10259,PSU-155,Embedded power supply,Power,Final-Test,96,95,1,1960,2026-05-12,2026-05-18,2026-05-20,K. Shah,Complete
+WO-10260,ACT-506,Electromechanical actuator,Actuation,Assembly-1,144,137,7,4680,2026-05-11,2026-05-22,2026-05-21,K. Shah,Complete
+WO-10261,SEN-118,Pressure sensor assembly,Sensors,Final-Test,144,137,7,875,2026-04-28,2026-05-04,2026-05-04,J. Robinson,Complete
+WO-10262,PSU-155,Embedded power supply,Power,Assembly-2,60,58,2,1960,2026-05-19,2026-05-27,2026-05-30,K. Shah,Complete
+WO-10263,PCA-410,Avionics control board,Avionics,SMT-2,72,71,1,2550,2026-03-29,2026-04-02,2026-04-06,J. Robinson,Complete
+WO-10264,COM-730,Communication interface card,Comms,Assembly-2,60,59,3,3110,2026-03-14,2026-03-26,2026-03-26,,Complete
+WO-10265,RLY-220,Power relay module,Power,Final-Test,144,140,4,1325,2026-06-24,2026-07-09,2026-07-10,J. Robinson,Complete
+WO-10266,RLY-220,Power relay module,Power,SMT-2,24,24,0,1325,2026-03-09,2026-03-24,2026-03-28,A. Patel,Complete
+WO-10267,PCA-410,Avionics control board,Avionics,Final-Test,120,116,5,2550,2026-04-11,2026-04-25,2026-04-24,J. Robinson,Complete
+WO-10268,RLY-220,Power relay module,Power,Assembly-1,144,137,7,1325,2026-05-22,2026-06-08,2026-06-09,J. Robinson,Complete
+WO-10269,PSU-155,Embedded power supply,Power,SMT-1,24,23,1,1960,2026-05-20,2026-05-26,2026-05-25,M. Nguyen,Complete
+WO-10270,PCA-410,Avionics control board,Avionics,SMT-2,72,72,2,2550,2026-06-25,2026-07-01,2026-06-29,A. Patel,Complete
+WO-10271,PCA-410,Avionics control board,Avionics,SMT-2,36,33,3,2550,2026-05-15,2026-05-22,2026-05-24,M. Nguyen,Complete
+WO-10272,COM-730,Communication interface card,Comms,SMT-1,96,94,3,3110,2026-06-01,2026-06-09,2026-06-07,K. Shah,Complete
+WO-10273,ACT-506,Electromechanical actuator,Actuation,Assembly-2,60,58,4,4680,2026-02-08,2026-02-23,2026-02-24,J. Robinson,Complete
+WO-10274,COM-730,Communication interface card,Comms,Final-Test,24,22,2,3110,2026-05-22,2026-06-09,2026-06-09,M. Nguyen,Complete
+WO-10275,PCA-410,Avionics control board,Avionics,SMT-2,60,58,3,2550,2026-05-30,2026-06-03,2026-06-02,J. Robinson,Complete
+WO-10276,ACT-506,Electromechanical actuator,Actuation,SMT-2,60,57,4,4680,2026-05-11,2026-05-21,2026-05-21,A. Patel,Complete
+WO-10277,RLY-220,Power relay module,Power,Final-Test,120,113,7,1325,2026-06-18,2026-07-04,2026-07-04,M. Nguyen,Complete
+WO-10278,ACT-506,Electromechanical actuator,Actuation,SMT-2,96,92,6,4680,2026-01-26,2026-02-05,2026-02-03,M. Nguyen,Complete
+WO-10279,PSU-155,Embedded power supply,Power,Assembly-1,48,44,5,1960,2026-04-02,2026-04-20,2026-04-18,K. Shah,Complete
+WO-10280,COM-730,Communication interface card,Comms,SMT-2,36,34,4,3110,2026-03-20,2026-04-04,2026-04-02,K. Shah,Complete
+WO-10281,COM-730,Communication interface card,Comms,Assembly-1,60,57,3,3110,2026-04-27,2026-05-01,2026-05-05,,Complete
+WO-10282,ACT-506,Electromechanical actuator,Actuation,Final-Test,96,87,9,4680,2026-03-07,2026-03-23,2026-03-23,,Complete
+WO-10283,ACT-506,Electromechanical actuator,Actuation,SMT-1,72,69,3,4680,2026-04-10,2026-04-21,2026-04-19,M. Nguyen,Hold
+WO-10284,PSU-155,Embedded power supply,Power,SMT-2,96,97,1,1960,2026-04-30,2026-05-12,2026-05-15,K. Shah,Open
+WO-10285,PCA-410,Avionics control board,Avionics,SMT-1,48,50,0,2550,2026-03-07,2026-03-18,2026-03-20,K. Shah,Complete
+WO-10286,SEN-118,Pressure sensor assembly,Sensors,Assembly-1,120,114,7,875,2026-03-30,2026-04-08,2026-04-06,J. Robinson,Complete
+WO-10287,ACT-506,Electromechanical actuator,Actuation,SMT-1,96,88,8,4680,2026-01-21,2026-01-26,2026-01-29,J. Robinson,Complete
+WO-10288,RLY-220,Power relay module,Power,SMT-2,60,61,0,1325,2026-01-07,2026-01-13,2026-01-12,M. Nguyen,Complete
+WO-10289,PCA-410,Avionics control board,Avionics,SMT-1,36,35,3,2550,2026-06-06,2026-06-22,2026-06-22,K. Shah,Complete
+WO-10290,SEN-118,Pressure sensor assembly,Sensors,Assembly-2,48,48,0,875,2026-06-14,2026-06-28,2026-06-29,M. Nguyen,Complete
+WO-10291,RLY-220,Power relay module,Power,Assembly-1,24,24,0,1325,2026-04-22,2026-04-26,2026-04-24,J. Robinson,Complete
+WO-10292,PSU-155,Embedded power supply,Power,Assembly-2,24,23,1,1960,2026-06-17,2026-07-03,2026-07-02,M. Nguyen,Complete
+WO-10293,SEN-118,Pressure sensor assembly,Sensors,Assembly-2,96,90,6,875,2026-06-15,2026-06-28,2026-06-29,K. Shah,Hold
+WO-10294,COM-730,Communication interface card,Comms,SMT-1,48,46,3,3110,2026-06-13,2026-06-28,2026-07-02,A. Patel,Complete
+WO-10295,COM-730,Communication interface card,Comms,Assembly-2,36,35,1,3110,2026-05-29,2026-06-01,2026-06-03,M. Nguyen,Complete
+WO-10296,COM-730,Communication interface card,Comms,SMT-2,60,61,0,3110,2026-05-20,2026-05-27,2026-05-26,J. Robinson,Complete
+WO-10297,RLY-220,Power relay module,Power,Assembly-2,96,99,0,1325,2026-01-27,2026-02-06,2026-02-06,A. Patel,Complete
+WO-10298,SEN-118,Pressure sensor assembly,Sensors,Assembly-1,144,143,3,875,2026-04-17,2026-04-23,2026-04-23,A. Patel,Complete
+WO-10299,PSU-155,Embedded power supply,Power,SMT-1,96,89,7,1960,2026-03-17,2026-03-22,2026-03-20,J. Robinson,Complete
+WO-10300,SEN-118,Pressure sensor assembly,Sensors,Final-Test,24,23,2,875,2026-01-17,2026-01-26,2026-01-26,A. Patel,Complete
+WO-10301,RLY-220,Power relay module,Power,Assembly-2,120,115,5,1325,2026-06-13,2026-06-29,2026-06-28,,Complete
+WO-10302,SEN-118,Pressure sensor assembly,Sensors,SMT-1,144,137,7,875,2026-01-15,2026-01-31,2026-02-04,,Complete
+WO-10303,RLY-220,Power relay module,Power,Assembly-2,72,69,3,1325,2026-01-31,2026-02-09,2026-02-08,A. Patel,Complete
+WO-10304,SEN-118,Pressure sensor assembly,Sensors,SMT-1,96,89,9,875,2026-03-07,2026-03-10,2026-03-14,K. Shah,Complete
+WO-10305,PCA-410,Avionics control board,Avionics,Assembly-2,60,59,1,2550,2026-05-06,2026-05-13,2026-05-13,K. Shah,Complete
+WO-10306,PSU-155,Embedded power supply,Power,Final-Test,72,71,1,1960,2026-03-16,2026-03-30,2026-04-04,M. Nguyen,Complete
+WO-10307,PCA-410,Avionics control board,Avionics,Final-Test,96,91,5,2550,2026-01-28,2026-02-04,2026-02-03,,Complete
+WO-10308,PCA-410,Avionics control board,Avionics,SMT-1,24,23,1,2550,2026-02-01,2026-02-15,2026-02-16,J. Robinson,Complete
+WO-10309,ACT-506,Electromechanical actuator,Actuation,SMT-2,36,35,1,4680,2026-06-05,2026-06-08,2026-06-06,K. Shah,Complete
+WO-10310,PCA-410,Avionics control board,Avionics,Final-Test,24,23,2,2550,2026-01-06,2026-01-10,2026-01-10,M. Nguyen,Complete
+WO-10311,COM-730,Communication interface card,Comms,SMT-1,48,46,3,3110,2026-04-08,2026-04-24,2026-04-24,K. Shah,Complete
+WO-10312,PSU-155,Embedded power supply,Power,SMT-1,72,70,2,1960,2026-02-11,2026-02-14,2026-02-14,K. Shah,Complete
+WO-10313,PCA-410,Avionics control board,Avionics,Assembly-1,96,96,0,2550,2026-05-16,2026-05-29,2026-05-28,A. Patel,Complete
+WO-10314,PSU-155,Embedded power supply,Power,Final-Test,120,124,0,1960,2026-03-14,2026-03-28,2026-03-27,K. Shah,Complete
+WO-10315,COM-730,Communication interface card,Comms,Assembly-1,72,67,6,3110,2026-05-20,2026-05-26,2026-05-26,M. Nguyen,Complete
+WO-10316,SEN-118,Pressure sensor assembly,Sensors,Assembly-1,36,34,2,875,2026-02-03,2026-02-21,2026-02-22,A. Patel,Complete
+WO-10317,PCA-410,Avionics control board,Avionics,Final-Test,144,143,2,2550,2026-06-19,2026-06-23,2026-06-22,K. Shah,Complete
+WO-10318,PSU-155,Embedded power supply,Power,Final-Test,96,96,0,1960,2026-03-05,2026-03-16,2026-03-15,M. Nguyen,Complete
+WO-10319,SEN-118,Pressure sensor assembly,Sensors,SMT-2,24,22,2,875,2026-02-21,2026-02-24,2026-02-24,M. Nguyen,Complete
+WO-10320,ACT-506,Electromechanical actuator,Actuation,Assembly-1,60,55,5,4680,2026-05-01,2026-05-09,2026-05-12,M. Nguyen,Hold
+WO-10321,ACT-506,Electromechanical actuator,Actuation,Final-Test,72,71,1,4680,2026-04-06,2026-04-22,2026-04-22,A. Patel,Hold
+WO-10322,ACT-506,Electromechanical actuator,Actuation,Assembly-2,48,48,2,4680,2026-01-14,2026-01-25,2026-01-23,J. Robinson,Complete
+WO-10323,PCA-410,Avionics control board,Avionics,Assembly-2,120,116,4,2550,2026-05-11,2026-05-19,2026-05-18,K. Shah,Complete
+WO-10324,PCA-410,Avionics control board,Avionics,Final-Test,120,116,4,2550,2026-05-15,2026-05-26,2026-05-24,A. Patel,Complete
+WO-10325,PCA-410,Avionics control board,Avionics,Final-Test,96,95,1,2550,2026-03-30,2026-04-14,2026-04-19,K. Shah,Complete
+WO-10326,PCA-410,Avionics control board,Avionics,Assembly-1,144,140,6,2550,2026-05-09,2026-05-25,2026-05-23,M. Nguyen,Complete
+WO-10327,SEN-118,Pressure sensor assembly,Sensors,SMT-2,96,89,7,875,2026-04-01,2026-04-08,2026-04-08,M. Nguyen,Complete
+WO-10328,ACT-506,Electromechanical actuator,Actuation,Final-Test,120,104,18,4680,2026-05-03,2026-05-16,2026-05-16,J. Robinson,Complete
+WO-10329,SEN-118,Pressure sensor assembly,Sensors,SMT-2,60,59,1,875,2026-03-15,2026-03-29,2026-03-30,A. Patel,Hold
+WO-10330,PSU-155,Embedded power supply,Power,Assembly-1,36,35,1,1960,2026-05-26,2026-05-30,2026-05-30,A. Patel,Complete
+WO-10331,RLY-220,Power relay module,Power,Assembly-2,48,46,2,1325,2026-04-29,2026-05-09,2026-05-09,J. Robinson,Complete
+WO-10332,PCA-410,Avionics control board,Avionics,Final-Test,120,123,0,2550,2026-03-19,2026-04-05,2026-04-09,K. Shah,Complete
+WO-10333,COM-730,Communication interface card,Comms,Final-Test,36,36,0,3110,2026-02-23,2026-03-10,2026-03-09,K. Shah,Complete
+WO-10334,SEN-118,Pressure sensor assembly,Sensors,SMT-2,120,111,10,875,2026-02-02,2026-02-19,2026-02-18,K. Shah,Complete
+WO-10335,PCA-410,Avionics control board,Avionics,SMT-2,144,138,7,2550,2026-06-12,2026-06-21,2026-06-19,K. Shah,Complete
+WO-10336,SEN-118,Pressure sensor assembly,Sensors,SMT-1,120,110,10,875,2026-01-16,2026-01-20,2026-01-20,M. Nguyen,Complete
+WO-10337,ACT-506,Electromechanical actuator,Actuation,Assembly-1,60,56,4,4680,2026-05-02,2026-05-13,2026-05-13,M. Nguyen,Complete
+WO-10338,PSU-155,Embedded power supply,Power,Final-Test,36,35,1,1960,2026-03-29,2026-04-06,2026-04-06,K. Shah,Complete
+WO-10339,PCA-410,Avionics control board,Avionics,SMT-1,96,96,0,2550,2026-04-24,2026-04-27,2026-04-26,A. Patel,Complete
+WO-10340,COM-730,Communication interface card,Comms,Assembly-1,96,96,0,3110,2026-05-20,2026-05-31,2026-05-30,J. Robinson,Hold
+WO-10341,COM-730,Communication interface card,Comms,Final-Test,48,46,2,3110,2026-06-25,2026-07-12,2026-07-10,J. Robinson,Complete
+WO-10342,PCA-410,Avionics control board,Avionics,Assembly-2,72,67,5,2550,2026-04-22,2026-05-07,2026-05-08,J. Robinson,Complete
+WO-10343,PCA-410,Avionics control board,Avionics,Assembly-1,48,46,3,2550,2026-04-26,2026-05-07,2026-05-09,J. Robinson,Complete
+WO-10344,PCA-410,Avionics control board,Avionics,Final-Test,24,24,0,2550,2026-02-11,2026-02-24,2026-02-24,A. Patel,Complete
+WO-10345,COM-730,Communication interface card,Comms,Assembly-2,144,141,5,3110,2026-05-25,2026-05-31,2026-06-01,A. Patel,Open
+WO-10346,COM-730,Communication interface card,Comms,Assembly-1,120,122,0,3110,2026-02-04,2026-02-11,2026-02-11,K. Shah,Complete
+WO-10347,SEN-118,Pressure sensor assembly,Sensors,Assembly-1,96,88,8,875,2026-05-24,2026-06-07,2026-06-06,M. Nguyen,Complete
+WO-10348,RLY-220,Power relay module,Power,Assembly-2,72,70,2,1325,2026-06-04,2026-06-07,2026-06-05,A. Patel,Complete
+WO-10349,RLY-220,Power relay module,Power,Assembly-2,96,90,6,1325,2026-03-13,2026-03-18,2026-03-16,J. Robinson,Complete
+WO-10350,COM-730,Communication interface card,Comms,SMT-2,96,95,1,3110,2026-01-17,2026-02-03,2026-02-04,M. Nguyen,Complete
+WO-10351,PCA-410,Avionics control board,Avionics,SMT-1,48,49,0,2550,2026-05-05,2026-05-09,2026-05-09,A. Patel,Complete
+WO-10352,PCA-410,Avionics control board,Avionics,Final-Test,48,47,2,2550,2026-01-28,2026-02-03,2026-02-03,A. Patel,Complete
+WO-10353,RLY-220,Power relay module,Power,Assembly-2,96,92,5,1325,2026-04-17,2026-05-03,2026-05-04,,Complete
+WO-10354,PSU-155,Embedded power supply,Power,Assembly-2,36,32,4,1960,2026-02-08,2026-02-15,2026-02-15,K. Shah,Complete
+WO-10355,RLY-220,Power relay module,Power,Final-Test,144,139,6,1325,2026-03-06,2026-03-10,2026-03-10,A. Patel,Complete
+WO-10356,ACT-506,Electromechanical actuator,Actuation,Assembly-1,48,45,4,4680,2026-04-18,2026-04-24,2026-04-25,K. Shah,Hold
+WO-10357,SEN-118,Pressure sensor assembly,Sensors,Assembly-2,48,47,1,875,2026-03-28,2026-04-12,2026-04-11,M. Nguyen,Complete
+WO-10358,COM-730,Communication interface card,Comms,Final-Test,96,93,3,3110,2026-04-06,2026-04-13,2026-04-14,K. Shah,Complete
+WO-10359,COM-730,Communication interface card,Comms,Final-Test,144,133,11,3110,2026-02-19,2026-03-09,2026-03-07,J. Robinson,Complete
+WO-10360,SEN-118,Pressure sensor assembly,Sensors,SMT-1,24,23,2,875,2026-02-16,2026-02-22,2026-02-25,J. Robinson,Complete
+WO-10361,PSU-155,Embedded power supply,Power,SMT-2,120,117,4,1960,2026-03-28,2026-04-02,2026-03-31,A. Patel,Hold
+WO-10362,RLY-220,Power relay module,Power,SMT-2,24,24,1,1325,2026-03-23,2026-04-07,2026-04-07,A. Patel,Hold
+WO-10363,ACT-506,Electromechanical actuator,Actuation,SMT-1,96,94,2,4680,2026-02-12,2026-02-21,2026-02-22,A. Patel,Complete
+WO-10364,SEN-118,Pressure sensor assembly,Sensors,SMT-2,36,33,4,875,2026-05-17,2026-05-20,2026-05-24,J. Robinson,Complete
+WO-10365,COM-730,Communication interface card,Comms,Assembly-2,36,36,0,3110,2026-05-06,2026-05-12,2026-05-15,,Complete
+WO-10366,COM-730,Communication interface card,Comms,SMT-1,48,45,3,3110,2026-05-24,2026-06-08,2026-06-07,J. Robinson,Complete
+WO-10367,PSU-155,Embedded power supply,Power,SMT-2,24,24,0,1960,2026-02-20,2026-02-25,2026-02-26,A. Patel,Complete
+WO-10368,SEN-118,Pressure sensor assembly,Sensors,SMT-2,96,98,0,875,2026-04-01,2026-04-14,2026-04-13,A. Patel,Complete
+WO-10369,ACT-506,Electromechanical actuator,Actuation,SMT-2,96,89,9,4680,2026-03-22,2026-04-08,2026-04-06,M. Nguyen,Complete
+WO-10370,PSU-155,Embedded power supply,Power,Assembly-1,60,60,0,1960,2026-01-31,2026-02-05,2026-02-10,M. Nguyen,Complete
+WO-10371,PCA-410,Avionics control board,Avionics,SMT-2,120,112,10,2550,2026-01-29,2026-02-14,2026-02-14,A. Patel,Complete
+WO-10372,ACT-506,Electromechanical actuator,Actuation,Assembly-2,60,54,8,4680,2026-06-09,2026-06-20,2026-06-19,A. Patel,Complete
+WO-10373,PSU-155,Embedded power supply,Power,Final-Test,96,91,5,1960,2026-01-10,2026-01-27,2026-01-27,J. Robinson,Complete
+WO-10374,PSU-155,Embedded power supply,Power,SMT-2,36,34,2,1960,2026-01-27,2026-02-08,2026-02-07,A. Patel,Complete
+WO-10375,SEN-118,Pressure sensor assembly,Sensors,SMT-2,48,47,1,875,2026-03-02,2026-03-12,2026-03-12,M. Nguyen,Complete
+WO-10376,SEN-118,Pressure sensor assembly,Sensors,Assembly-2,144,137,9,875,2026-02-22,2026-03-01,2026-03-02,K. Shah,Complete
+WO-10377,PSU-155,Embedded power supply,Power,SMT-2,60,57,5,1960,2026-06-02,2026-06-08,2026-06-06,A. Patel,Complete
+WO-10378,SEN-118,Pressure sensor assembly,Sensors,Assembly-1,144,140,4,875,2026-06-22,2026-07-06,2026-07-07,K. Shah,Complete
+WO-10379,PCA-410,Avionics control board,Avionics,Final-Test,96,97,0,2550,2026-04-21,2026-05-05,2026-05-07,J. Robinson,Complete
+WO-10380,SEN-118,Pressure sensor assembly,Sensors,SMT-2,120,113,7,875,2026-02-16,2026-03-04,2026-03-05,K. Shah,Complete
+WO-10381,SEN-118,Pressure sensor assembly,Sensors,Assembly-1,60,57,5,875,2026-03-08,2026-03-17,2026-03-19,M. Nguyen,Complete
+WO-10382,COM-730,Communication interface card,Comms,Assembly-2,24,23,1,3110,2026-05-02,2026-05-14,2026-05-14,J. Robinson,Complete
+WO-10383,COM-730,Communication interface card,Comms,Assembly-2,96,96,0,3110,2026-01-25,2026-01-28,2026-01-27,J. Robinson,Hold
+WO-10384,COM-730,Communication interface card,Comms,SMT-2,48,47,1,3110,2026-06-05,2026-06-09,2026-06-11,M. Nguyen,Complete
+WO-10385,ACT-506,Electromechanical actuator,Actuation,SMT-2,72,66,6,4680,2026-03-28,2026-04-06,2026-04-09,M. Nguyen,Complete
+WO-10386,ACT-506,Electromechanical actuator,Actuation,Final-Test,60,57,3,4680,2026-01-08,2026-01-19,2026-01-18,A. Patel,Complete
+WO-10387,COM-730,Communication interface card,Comms,SMT-1,60,56,6,3110,2026-03-26,2026-04-03,2026-04-02,J. Robinson,Complete
+WO-10388,PSU-155,Embedded power supply,Power,Assembly-2,36,35,2,1960,2026-05-31,2026-06-10,2026-06-09,M. Nguyen,Open
+WO-10389,COM-730,Communication interface card,Comms,SMT-2,144,138,8,3110,2026-06-16,2026-06-30,2026-06-30,M. Nguyen,Complete
+WO-10390,PCA-410,Avionics control board,Avionics,Assembly-2,144,146,0,2550,2026-03-14,2026-03-17,2026-03-18,K. Shah,Complete
+WO-10391,PSU-155,Embedded power supply,Power,Assembly-2,24,22,4,1960,2026-03-30,2026-04-02,2026-03-31,A. Patel,Complete
+WO-10392,PSU-155,Embedded power supply,Power,SMT-1,60,58,4,1960,2026-04-16,2026-04-19,2026-04-20,K. Shah,Complete
+WO-10393,COM-730,Communication interface card,Comms,Assembly-2,60,59,1,3110,2026-02-21,2026-03-01,2026-02-27,J. Robinson,Complete
+WO-10394,SEN-118,Pressure sensor assembly,Sensors,SMT-2,24,22,4,875,2026-03-24,2026-03-30,2026-04-01,A. Patel,Complete
+WO-10395,PSU-155,Embedded power supply,Power,Assembly-1,24,23,2,1960,2026-05-15,2026-06-01,2026-06-01,K. Shah,Complete
+WO-10396,COM-730,Communication interface card,Comms,Assembly-2,144,143,2,3110,2026-04-07,2026-04-15,2026-04-13,A. Patel,Complete
+WO-10397,COM-730,Communication interface card,Comms,SMT-1,120,122,0,3110,2026-06-28,2026-07-16,2026-07-16,M. Nguyen,Complete
+WO-10398,RLY-220,Power relay module,Power,SMT-2,144,133,11,1325,2026-02-26,2026-03-05,2026-03-05,,Complete
+WO-10399,PSU-155,Embedded power supply,Power,Assembly-1,96,93,3,1960,2026-05-22,2026-05-31,2026-06-05,J. Robinson,Complete
+WO-10400,COM-730,Communication interface card,Comms,SMT-2,24,23,1,3110,2026-04-16,2026-04-27,2026-04-26,K. Shah,Complete
+WO-10401,ACT-506,Electromechanical actuator,Actuation,Assembly-1,24,24,0,4680,2026-06-14,2026-06-30,2026-07-07,K. Shah,Hold
+WO-10402,RLY-220,Power relay module,Power,Assembly-2,36,34,3,1325,2026-06-17,2026-07-01,2026-07-04,A. Patel,Complete
+WO-10403,RLY-220,Power relay module,Power,Assembly-1,72,69,5,1325,2026-01-19,2026-01-23,2026-01-22,K. Shah,Complete
+WO-10404,PSU-155,Embedded power supply,Power,Assembly-1,36,34,3,1960,2026-04-07,2026-04-12,2026-04-11,,Complete
+WO-10405,RLY-220,Power relay module,Power,SMT-2,96,96,2,1325,2026-04-29,2026-05-12,2026-05-11,A. Patel,Open
+WO-10406,PCA-410,Avionics control board,Avionics,Assembly-2,96,92,6,2550,2026-06-01,2026-06-06,2026-06-09,K. Shah,Complete
+WO-10407,COM-730,Communication interface card,Comms,Assembly-2,24,23,1,3110,2026-02-23,2026-03-01,2026-03-01,K. Shah,Complete
+WO-10408,PCA-410,Avionics control board,Avionics,Final-Test,144,141,3,2550,2026-05-10,2026-05-25,2026-05-24,K. Shah,Complete
+WO-10409,COM-730,Communication interface card,Comms,SMT-2,72,77,0,3110,2026-04-01,2026-04-06,2026-04-06,,Complete
+WO-10410,PSU-155,Embedded power supply,Power,SMT-1,120,114,6,1960,2026-04-15,2026-04-29,2026-05-02,A. Patel,Complete
+WO-10411,ACT-506,Electromechanical actuator,Actuation,Assembly-1,120,113,7,4680,2026-02-14,2026-02-23,2026-02-21,K. Shah,Complete
+WO-10412,ACT-506,Electromechanical actuator,Actuation,Assembly-2,96,87,10,4680,2026-03-21,2026-03-28,2026-03-26,M. Nguyen,Complete
+WO-10413,PSU-155,Embedded power supply,Power,Final-Test,36,36,2,1960,2026-01-31,2026-02-03,2026-02-01,M. Nguyen,Complete
+WO-10414,SEN-118,Pressure sensor assembly,Sensors,Assembly-2,36,33,3,875,2026-03-23,2026-04-01,2026-04-03,J. Robinson,Complete
+WO-10415,RLY-220,Power relay module,Power,SMT-1,72,67,5,1325,2026-04-21,2026-04-28,2026-04-27,M. Nguyen,Complete
+WO-10416,SEN-118,Pressure sensor assembly,Sensors,SMT-2,96,98,0,875,2026-05-13,2026-05-18,2026-05-18,K. Shah,Complete
+WO-10417,ACT-506,Electromechanical actuator,Actuation,SMT-1,96,95,3,4680,2026-03-03,2026-03-08,2026-03-11,J. Robinson,Complete
+WO-10418,PCA-410,Avionics control board,Avionics,Assembly-1,120,120,0,2550,2026-01-27,2026-02-08,2026-02-08,A. Patel,Complete
+WO-10419,RLY-220,Power relay module,Power,Final-Test,60,56,4,1325,2026-03-16,2026-04-02,2026-04-06,K. Shah,Complete
+WO-10420,SEN-118,Pressure sensor assembly,Sensors,Final-Test,60,56,4,875,2026-02-09,2026-02-14,2026-02-17,J. Robinson,Complete
+WO-10421,SEN-118,Pressure sensor assembly,Sensors,SMT-1,72,66,6,875,2026-05-20,2026-05-29,2026-05-30,A. Patel,Open
+WO-10422,COM-730,Communication interface card,Comms,Assembly-1,60,56,4,3110,2026-03-23,2026-03-29,2026-03-31,J. Robinson,Complete
+WO-10423,RLY-220,Power relay module,Power,SMT-1,144,138,6,1325,2026-05-18,2026-05-23,2026-05-22,J. Robinson,Complete
+WO-10424,PSU-155,Embedded power supply,Power,Final-Test,60,60,1,1960,2026-02-06,2026-02-18,2026-02-21,M. Nguyen,Complete
+WO-10425,PCA-410,Avionics control board,Avionics,SMT-1,60,61,0,2550,2026-03-10,2026-03-26,2026-03-29,M. Nguyen,Complete
+WO-10426,SEN-118,Pressure sensor assembly,Sensors,Final-Test,96,90,7,875,2026-04-10,2026-04-28,2026-04-30,M. Nguyen,Complete
+WO-10427,ACT-506,Electromechanical actuator,Actuation,Assembly-1,120,117,3,4680,2026-06-14,2026-07-01,2026-06-30,M. Nguyen,Complete
+WO-10428,RLY-220,Power relay module,Power,Assembly-2,96,92,4,1325,2026-04-03,2026-04-18,2026-04-20,M. Nguyen,Complete
+WO-10429,PCA-410,Avionics control board,Avionics,SMT-2,60,61,1,2550,2026-03-01,2026-03-18,2026-03-16,A. Patel,Complete
+WO-10430,SEN-118,Pressure sensor assembly,Sensors,Assembly-1,120,118,2,875,2026-02-12,2026-03-01,2026-03-03,M. Nguyen,Complete
+WO-10431,PCA-410,Avionics control board,Avionics,Final-Test,36,34,4,2550,2026-03-19,2026-04-05,2026-04-06,J. Robinson,Complete
+WO-10432,PCA-410,Avionics control board,Avionics,Final-Test,120,122,0,2550,2026-03-31,2026-04-14,2026-04-14,J. Robinson,Hold
+WO-10433,RLY-220,Power relay module,Power,Assembly-1,48,46,2,1325,2026-03-26,2026-04-06,2026-04-06,M. Nguyen,Complete
+WO-10434,ACT-506,Electromechanical actuator,Actuation,Final-Test,96,96,1,4680,2026-03-01,2026-03-09,2026-03-08,J. Robinson,Complete
+WO-10435,COM-730,Communication interface card,Comms,SMT-2,120,117,4,3110,2026-04-25,2026-05-13,2026-05-12,M. Nguyen,Complete
+WO-10436,COM-730,Communication interface card,Comms,Final-Test,36,34,2,3110,2026-02-24,2026-03-13,2026-03-13,J. Robinson,Open
+WO-10437,SEN-118,Pressure sensor assembly,Sensors,Final-Test,96,91,6,875,2026-06-10,2026-06-28,2026-06-27,A. Patel,Complete
+WO-10438,SEN-118,Pressure sensor assembly,Sensors,Final-Test,36,35,1,875,2026-04-05,2026-04-16,2026-04-18,A. Patel,Complete
+WO-10439,ACT-506,Electromechanical actuator,Actuation,Assembly-2,72,66,7,4680,2026-01-12,2026-01-17,2026-01-18,K. Shah,Complete
+WO-10440,ACT-506,Electromechanical actuator,Actuation,Assembly-2,120,112,8,4680,2026-01-15,2026-01-23,2026-01-22,J. Robinson,Hold
+WO-10441,SEN-118,Pressure sensor assembly,Sensors,SMT-1,24,23,1,875,2026-06-26,2026-07-11,2026-07-11,J. Robinson,Complete
+WO-10442,PSU-155,Embedded power supply,Power,Assembly-2,72,70,2,1960,2026-04-19,2026-05-05,2026-05-06,A. Patel,Complete
+WO-10443,SEN-118,Pressure sensor assembly,Sensors,Final-Test,144,135,10,875,2026-03-16,2026-03-22,2026-03-25,J. Robinson,Hold
+WO-10444,COM-730,Communication interface card,Comms,Assembly-2,96,91,5,3110,2026-02-05,2026-02-19,2026-02-21,J. Robinson,Complete
+WO-10445,PSU-155,Embedded power supply,Power,Assembly-2,60,59,2,1960,2026-02-27,2026-03-05,2026-03-07,J. Robinson,Complete
+WO-10446,PCA-410,Avionics control board,Avionics,Assembly-2,48,49,0,2550,2026-05-01,2026-05-14,2026-05-14,K. Shah,Complete
+WO-10447,COM-730,Communication interface card,Comms,SMT-2,48,44,5,3110,2026-05-02,2026-05-09,2026-05-08,K. Shah,Complete
+WO-10448,PCA-410,Avionics control board,Avionics,SMT-1,72,71,2,2550,2026-04-13,2026-04-24,2026-04-26,A. Patel,Complete
+WO-10449,ACT-506,Electromechanical actuator,Actuation,Final-Test,60,57,3,4680,2026-01-08,2026-01-26,2026-01-26,J. Robinson,Open
+WO-10450,PSU-155,Embedded power supply,Power,Assembly-1,72,70,3,1960,2026-06-12,2026-06-19,2026-06-23,J. Robinson,Complete
+WO-10451,PSU-155,Embedded power supply,Power,SMT-2,96,96,1,1960,2026-06-13,2026-06-29,2026-06-29,M. Nguyen,Complete
+WO-10452,COM-730,Communication interface card,Comms,Final-Test,48,46,3,3110,2026-02-07,2026-02-14,2026-02-14,K. Shah,Complete
+WO-10453,RLY-220,Power relay module,Power,Final-Test,60,57,5,1325,2026-06-26,2026-07-13,2026-07-11,A. Patel,Complete
+WO-10454,PSU-155,Embedded power supply,Power,Assembly-1,48,46,4,1960,2026-04-22,2026-04-28,2026-04-30,A. Patel,Complete
+WO-10455,PSU-155,Embedded power supply,Power,Assembly-2,120,115,5,1960,2026-01-30,2026-02-03,2026-02-01,K. Shah,Complete
+WO-10456,COM-730,Communication interface card,Comms,Assembly-2,36,34,2,3110,2026-06-16,2026-06-30,2026-06-28,A. Patel,Complete
+WO-10457,RLY-220,Power relay module,Power,SMT-2,24,23,3,1325,2026-04-19,2026-04-22,2026-04-20,A. Patel,Complete
+WO-10458,RLY-220,Power relay module,Power,SMT-2,72,73,1,1325,2026-03-03,2026-03-06,2026-03-07,J. Robinson,Complete
+WO-10459,RLY-220,Power relay module,Power,SMT-2,36,34,4,1325,2026-05-06,2026-05-09,2026-05-08,M. Nguyen,Complete
+WO-10460,SEN-118,Pressure sensor assembly,Sensors,Final-Test,72,69,5,875,2026-04-13,2026-04-19,2026-04-17,M. Nguyen,Complete
+WO-10461,SEN-118,Pressure sensor assembly,Sensors,Assembly-2,144,142,3,875,2026-03-07,2026-03-12,2026-03-12,M. Nguyen,Complete
+WO-10462,COM-730,Communication interface card,Comms,SMT-2,48,46,2,3110,2026-02-07,2026-02-18,2026-02-23,J. Robinson,Complete
+WO-10463,COM-730,Communication interface card,Comms,Assembly-1,120,119,1,3110,2026-02-26,2026-03-02,2026-03-03,K. Shah,Complete
+WO-10464,RLY-220,Power relay module,Power,SMT-2,36,33,3,1325,2026-03-11,2026-03-24,2026-03-22,J. Robinson,Complete
+WO-10465,ACT-506,Electromechanical actuator,Actuation,SMT-2,96,90,6,4680,2026-02-25,2026-03-07,2026-03-11,J. Robinson,Complete
+WO-10466,COM-730,Communication interface card,Comms,SMT-2,60,61,0,3110,2026-02-13,2026-02-17,2026-02-15,,Complete
+WO-10467,PCA-410,Avionics control board,Avionics,Assembly-2,24,23,1,2550,2026-05-12,2026-05-28,2026-05-27,A. Patel,Complete
+WO-10468,PSU-155,Embedded power supply,Power,SMT-1,48,47,2,1960,2026-06-25,2026-06-30,2026-07-01,A. Patel,Complete
+WO-10469,COM-730,Communication interface card,Comms,Assembly-2,120,119,1,3110,2026-04-01,2026-04-16,2026-04-16,K. Shah,Complete
+WO-10470,ACT-506,Electromechanical actuator,Actuation,Assembly-1,24,23,1,4680,2026-04-01,2026-04-17,2026-04-19,J. Robinson,Complete
+WO-10471,SEN-118,Pressure sensor assembly,Sensors,Assembly-1,24,23,1,875,2026-01-22,2026-02-02,2026-02-01,K. Shah,Complete
+WO-10472,SEN-118,Pressure sensor assembly,Sensors,SMT-2,24,22,4,875,2026-04-30,2026-05-11,2026-05-11,A. Patel,Hold
+WO-10473,ACT-506,Electromechanical actuator,Actuation,Final-Test,24,23,3,4680,2026-05-29,2026-06-01,2026-06-01,M. Nguyen,Complete
+WO-10474,PCA-410,Avionics control board,Avionics,SMT-1,60,59,2,2550,2026-04-14,2026-04-23,2026-04-27,J. Robinson,Complete
+WO-10475,COM-730,Communication interface card,Comms,Final-Test,60,58,2,3110,2026-03-06,2026-03-19,2026-03-18,J. Robinson,Complete
+WO-10476,ACT-506,Electromechanical actuator,Actuation,SMT-2,36,35,1,4680,2026-05-30,2026-06-10,2026-06-08,,Complete
+WO-10477,RLY-220,Power relay module,Power,SMT-1,72,69,3,1325,2026-02-03,2026-02-12,2026-02-14,J. Robinson,Complete
+WO-10478,RLY-220,Power relay module,Power,SMT-2,48,48,0,1325,2026-03-06,2026-03-16,2026-03-18,J. Robinson,Complete
+WO-10479,PCA-410,Avionics control board,Avionics,Assembly-2,120,113,7,2550,2026-04-05,2026-04-22,2026-04-27,K. Shah,Complete
+WO-10480,ACT-506,Electromechanical actuator,Actuation,SMT-2,72,68,4,4680,2026-03-16,2026-03-31,2026-04-01,A. Patel,Complete
+WO-10481,SEN-118,Pressure sensor assembly,Sensors,Final-Test,48,47,3,875,2026-05-27,2026-06-08,2026-06-10,J. Robinson,Complete
+WO-10482,RLY-220,Power relay module,Power,Final-Test,48,46,3,1325,2026-04-04,2026-04-17,2026-04-17,M. Nguyen,Complete
+WO-10483,SEN-118,Pressure sensor assembly,Sensors,Assembly-2,120,117,3,875,2026-04-06,2026-04-10,2026-04-16,K. Shah,Complete
+WO-10484,PSU-155,Embedded power supply,Power,Final-Test,120,118,2,1960,2026-02-12,2026-02-18,2026-02-20,M. Nguyen,Complete
+WO-10485,RLY-220,Power relay module,Power,SMT-1,24,23,2,1325,2026-03-20,2026-03-31,2026-03-30,A. Patel,Complete
+WO-10486,SEN-118,Pressure sensor assembly,Sensors,Assembly-1,96,88,10,875,2026-03-18,2026-04-03,2026-04-03,M. Nguyen,Complete
+WO-10487,COM-730,Communication interface card,Comms,Assembly-1,96,94,2,3110,2026-06-27,2026-07-10,2026-07-10,K. Shah,Complete
+WO-10488,ACT-506,Electromechanical actuator,Actuation,Final-Test,144,145,1,4680,2026-02-06,2026-02-22,2026-02-23,K. Shah,Complete
+WO-10489,PCA-410,Avionics control board,Avionics,SMT-1,72,73,1,2550,2026-02-13,2026-02-18,2026-02-17,J. Robinson,Complete
+WO-10490,PCA-410,Avionics control board,Avionics,Final-Test,144,133,12,2550,2026-04-02,2026-04-12,2026-04-13,A. Patel,Complete
+WO-10491,COM-730,Communication interface card,Comms,Final-Test,96,94,3,3110,2026-03-19,2026-03-30,2026-04-02,M. Nguyen,Complete
+WO-10492,ACT-506,Electromechanical actuator,Actuation,Assembly-2,120,110,10,4680,2026-04-12,2026-04-24,2026-04-23,M. Nguyen,Complete
+WO-10493,PCA-410,Avionics control board,Avionics,SMT-1,36,34,2,2550,2026-02-15,2026-03-01,2026-03-06,M. Nguyen,Complete
+WO-10494,RLY-220,Power relay module,Power,Assembly-2,120,121,0,1325,2026-03-08,2026-03-20,2026-03-20,M. Nguyen,Complete
+WO-10495,SEN-118,Pressure sensor assembly,Sensors,SMT-1,144,142,2,875,2026-01-24,2026-02-02,2026-02-08,J. Robinson,Complete
+WO-10496,COM-730,Communication interface card,Comms,SMT-2,144,140,4,3110,2026-05-15,2026-05-26,2026-05-27,M. Nguyen,Complete
+WO-10497,PCA-410,Avionics control board,Avionics,Final-Test,48,48,2,2550,2026-01-06,2026-01-13,2026-01-14,M. Nguyen,Complete
+WO-10498,RLY-220,Power relay module,Power,Final-Test,72,69,5,1325,2026-06-16,2026-06-24,2026-06-23,K. Shah,Complete
+WO-10499,PCA-410,Avionics control board,Avionics,Assembly-1,36,34,3,2550,2026-04-28,2026-05-12,2026-05-14,J. Robinson,Complete
+WO-10500,SEN-118,Pressure sensor assembly,Sensors,SMT-1,72,69,5,875,2026-05-31,2026-06-14,2026-06-12,A. Patel,Open
+WO-10501,SEN-118,Pressure sensor assembly,Sensors,Final-Test,24,23,3,875,2026-05-27,2026-06-08,2026-06-08,J. Robinson,Open
+WO-10502,ACT-506,Electromechanical actuator,Actuation,SMT-1,48,44,4,4680,2026-05-08,2026-05-12,2026-05-14,K. Shah,Complete
+WO-10503,COM-730,Communication interface card,Comms,SMT-1,24,24,0,3110,2026-01-21,2026-02-08,2026-02-07,K. Shah,Complete
+WO-10504,PCA-410,Avionics control board,Avionics,SMT-1,24,23,2,2550,2026-02-28,2026-03-10,2026-03-09,K. Shah,Complete
+WO-10505,PSU-155,Embedded power supply,Power,Final-Test,120,119,2,1960,2026-03-21,2026-04-06,2026-04-05,J. Robinson,Complete
+WO-10506,COM-730,Communication interface card,Comms,SMT-1,24,23,1,3110,2026-04-20,2026-05-01,2026-04-30,J. Robinson,Complete
+WO-10507,COM-730,Communication interface card,Comms,SMT-1,36,35,1,3110,2026-03-13,2026-03-31,2026-04-02,J. Robinson,Complete
+WO-10508,RLY-220,Power relay module,Power,Final-Test,48,48,0,1325,2026-05-09,2026-05-14,2026-05-18,A. Patel,Complete
+WO-10509,RLY-220,Power relay module,Power,Assembly-1,144,138,6,1325,2026-01-08,2026-01-18,2026-01-18,K. Shah,Complete
+WO-10510,SEN-118,Pressure sensor assembly,Sensors,Final-Test,144,139,7,875,2026-01-07,2026-01-15,2026-01-14,A. Patel,Complete
+WO-10511,PCA-410,Avionics control board,Avionics,Assembly-2,72,71,1,2550,2026-02-03,2026-02-11,2026-02-09,K. Shah,Complete
+WO-10512,SEN-118,Pressure sensor assembly,Sensors,Assembly-2,72,64,8,875,2026-03-26,2026-04-04,2026-04-02,A. Patel,Hold
+WO-10513,SEN-118,Pressure sensor assembly,Sensors,SMT-1,36,34,2,875,2026-05-04,2026-05-13,2026-05-15,K. Shah,Complete
+WO-10514,PSU-155,Embedded power supply,Power,Final-Test,60,54,7,1960,2026-04-20,2026-05-06,2026-05-04,K. Shah,Complete
+WO-10515,PSU-155,Embedded power supply,Power,Assembly-1,24,24,0,1960,2026-06-27,2026-07-02,2026-07-01,J. Robinson,Complete
+WO-10516,COM-730,Communication interface card,Comms,SMT-2,96,91,5,3110,2026-04-17,2026-04-22,2026-04-22,M. Nguyen,Hold
+WO-10517,PSU-155,Embedded power supply,Power,SMT-2,72,72,0,1960,2026-02-09,2026-02-21,2026-02-22,A. Patel,Complete
+WO-10518,RLY-220,Power relay module,Power,SMT-2,36,34,2,1325,2026-03-13,2026-03-31,2026-03-29,A. Patel,Complete
+WO-10519,COM-730,Communication interface card,Comms,Final-Test,24,23,1,3110,2026-02-05,2026-02-18,2026-02-21,A. Patel,Complete
+WO-10520,RLY-220,Power relay module,Power,SMT-2,120,120,2,1325,2026-02-01,2026-02-08,2026-02-08,K. Shah,Hold
+WO-10521,ACT-506,Electromechanical actuator,Actuation,Assembly-2,24,22,2,4680,2026-06-11,2026-06-29,2026-06-28,A. Patel,Complete
+WO-10522,COM-730,Communication interface card,Comms,SMT-2,60,56,4,3110,2026-04-07,2026-04-18,2026-04-16,M. Nguyen,Complete
+WO-10523,PSU-155,Embedded power supply,Power,SMT-1,48,46,3,1960,2026-06-14,2026-06-22,2026-06-23,J. Robinson,Complete
+WO-10524,RLY-220,Power relay module,Power,Final-Test,36,34,4,1325,2026-04-10,2026-04-26,2026-05-01,J. Robinson,Complete
+WO-10525,PCA-410,Avionics control board,Avionics,Assembly-2,144,140,5,2550,2026-02-20,2026-03-01,2026-03-01,M. Nguyen,Complete
+WO-10526,RLY-220,Power relay module,Power,Assembly-2,36,35,1,1325,2026-04-14,2026-04-17,2026-04-15,A. Patel,Complete
+WO-10527,RLY-220,Power relay module,Power,Final-Test,36,36,2,1325,2026-06-14,2026-06-29,2026-07-02,,Complete
+WO-10528,COM-730,Communication interface card,Comms,SMT-1,144,136,9,3110,2026-04-24,2026-05-01,2026-04-29,K. Shah,Complete
+WO-10529,SEN-118,Pressure sensor assembly,Sensors,Assembly-1,96,91,7,875,2026-06-17,2026-06-27,2026-06-25,J. Robinson,Complete
+WO-10530,RLY-220,Power relay module,Power,SMT-1,72,68,4,1325,2026-01-13,2026-01-17,2026-01-15,A. Patel,Complete
+WO-10531,ACT-506,Electromechanical actuator,Actuation,SMT-2,144,137,9,4680,2026-05-23,2026-06-09,2026-06-08,A. Patel,Complete
+WO-10532,SEN-118,Pressure sensor assembly,Sensors,SMT-2,144,135,9,875,2026-03-16,2026-03-27,2026-03-28,A. Patel,Complete
+WO-10533,COM-730,Communication interface card,Comms,Assembly-2,120,113,7,3110,2026-06-28,2026-07-04,2026-07-03,J. Robinson,Complete
+WO-10534,SEN-118,Pressure sensor assembly,Sensors,Assembly-2,120,111,9,875,2026-04-24,2026-05-03,2026-05-02,J. Robinson,Complete
+WO-10535,PSU-155,Embedded power supply,Power,Assembly-2,120,117,4,1960,2026-01-14,2026-01-17,2026-01-15,M. Nguyen,Complete
+WO-10536,ACT-506,Electromechanical actuator,Actuation,Final-Test,48,46,3,4680,2026-06-09,2026-06-21,2026-06-21,K. Shah,Complete
+WO-10537,ACT-506,Electromechanical actuator,Actuation,SMT-1,96,88,8,4680,2026-02-23,2026-03-05,2026-03-06,M. Nguyen,Complete
+WO-10538,ACT-506,Electromechanical actuator,Actuation,Assembly-2,72,69,4,4680,2026-03-07,2026-03-14,2026-03-14,J. Robinson,Complete
+WO-10539,RLY-220,Power relay module,Power,Assembly-2,144,142,2,1325,2026-03-27,2026-03-30,2026-03-28,A. Patel,Complete
+WO-10540,COM-730,Communication interface card,Comms,SMT-2,36,36,0,3110,2026-03-27,2026-04-09,2026-04-12,A. Patel,Complete
+WO-10541,PSU-155,Embedded power supply,Power,Final-Test,48,45,3,1960,2026-06-25,2026-07-09,2026-07-09,M. Nguyen,Complete
+WO-10542,RLY-220,Power relay module,Power,SMT-1,48,46,3,1325,2026-02-20,2026-03-06,2026-03-06,J. Robinson,Complete
+WO-10543,SEN-118,Pressure sensor assembly,Sensors,Final-Test,96,94,4,875,2026-02-24,2026-03-09,2026-03-10,K. Shah,Complete
+WO-10544,PCA-410,Avionics control board,Avionics,Assembly-1,36,35,1,2550,2026-03-24,2026-04-01,2026-04-05,,Complete
+WO-10545,PSU-155,Embedded power supply,Power,SMT-2,24,22,2,1960,2026-03-16,2026-03-26,2026-03-24,K. Shah,Complete
+WO-10546,SEN-118,Pressure sensor assembly,Sensors,Final-Test,72,70,2,875,2026-02-26,2026-03-06,2026-03-07,M. Nguyen,Complete
+WO-10547,RLY-220,Power relay module,Power,Final-Test,48,48,0,1325,2026-02-07,2026-02-20,2026-02-22,M. Nguyen,Complete
+WO-10548,PCA-410,Avionics control board,Avionics,SMT-1,60,61,0,2550,2026-06-16,2026-06-24,2026-06-28,M. Nguyen,Complete
+WO-10549,RLY-220,Power relay module,Power,Assembly-2,60,59,1,1325,2026-01-07,2026-01-15,2026-01-17,A. Patel,Complete
+WO-10550,COM-730,Communication interface card,Comms,Final-Test,36,33,3,3110,2026-01-25,2026-01-28,2026-01-31,K. Shah,Complete
+WO-10551,PCA-410,Avionics control board,Avionics,SMT-2,144,145,0,2550,2026-03-21,2026-04-01,2026-04-02,K. Shah,Complete
+WO-10552,ACT-506,Electromechanical actuator,Actuation,Final-Test,60,59,1,4680,2026-05-02,2026-05-07,2026-05-09,J. Robinson,Complete
+WO-10553,ACT-506,Electromechanical actuator,Actuation,Assembly-1,24,22,2,4680,2026-02-27,2026-03-15,2026-03-14,K. Shah,Complete
+WO-10554,RLY-220,Power relay module,Power,SMT-2,144,135,9,1325,2026-03-12,2026-03-19,2026-03-18,M. Nguyen,Complete
+WO-10555,SEN-118,Pressure sensor assembly,Sensors,Assembly-1,144,143,1,875,2026-02-11,2026-02-23,2026-02-26,A. Patel,Complete
+WO-10556,SEN-118,Pressure sensor assembly,Sensors,Assembly-2,36,35,2,875,2026-05-17,2026-05-28,2026-05-26,M. Nguyen,Complete
+WO-10557,COM-730,Communication interface card,Comms,Assembly-1,144,141,3,3110,2026-04-08,2026-04-24,2026-04-24,J. Robinson,Complete
+WO-10558,PSU-155,Embedded power supply,Power,Final-Test,24,24,1,1960,2026-04-20,2026-04-24,2026-04-28,J. Robinson,Complete
+WO-10559,SEN-118,Pressure sensor assembly,Sensors,Final-Test,120,117,4,875,2026-06-22,2026-07-06,2026-07-09,J. Robinson,Complete
+WO-10560,ACT-506,Electromechanical actuator,Actuation,Final-Test,96,92,5,4680,2026-05-14,2026-06-01,2026-06-02,K. Shah,Complete
+WO-10561,PCA-410,Avionics control board,Avionics,Assembly-1,96,98,0,2550,2026-06-13,2026-06-30,2026-06-30,A. Patel,Complete
+WO-10562,PSU-155,Embedded power supply,Power,Assembly-2,24,23,2,1960,2026-02-20,2026-02-26,2026-02-26,K. Shah,Complete
+WO-10563,ACT-506,Electromechanical actuator,Actuation,Assembly-1,60,58,3,4680,2026-01-14,2026-01-27,2026-01-26,K. Shah,Complete
+WO-10564,COM-730,Communication interface card,Comms,SMT-2,24,23,2,3110,2026-06-12,2026-06-22,2026-06-21,K. Shah,Complete
+WO-10565,SEN-118,Pressure sensor assembly,Sensors,SMT-2,144,139,5,875,2026-03-28,2026-04-15,2026-04-15,K. Shah,Complete
+WO-10566,PCA-410,Avionics control board,Avionics,SMT-1,48,48,0,2550,2026-06-26,2026-07-03,2026-07-03,,Complete
+WO-10567,ACT-506,Electromechanical actuator,Actuation,SMT-1,144,137,7,4680,2026-04-11,2026-04-18,2026-04-19,M. Nguyen,Complete
+WO-10568,RLY-220,Power relay module,Power,Assembly-2,120,120,0,1325,2026-03-01,2026-03-17,2026-03-19,K. Shah,Complete
+WO-10569,ACT-506,Electromechanical actuator,Actuation,Assembly-2,120,118,2,4680,2026-04-22,2026-05-05,2026-05-05,K. Shah,Complete
+WO-10570,PSU-155,Embedded power supply,Power,SMT-1,96,93,5,1960,2026-01-29,2026-02-12,2026-02-13,A. Patel,Complete
+WO-10571,PCA-410,Avionics control board,Avionics,SMT-2,60,58,4,2550,2026-02-26,2026-03-06,2026-03-06,K. Shah,Complete
+WO-10572,COM-730,Communication interface card,Comms,Assembly-2,144,142,2,3110,2026-04-30,2026-05-15,2026-05-18,J. Robinson,Complete
+WO-10573,COM-730,Communication interface card,Comms,Assembly-1,24,23,1,3110,2026-03-05,2026-03-22,2026-03-23,K. Shah,Complete
+WO-10574,PCA-410,Avionics control board,Avionics,Assembly-1,72,69,3,2550,2026-05-25,2026-05-29,2026-05-29,M. Nguyen,Complete
+WO-10575,RLY-220,Power relay module,Power,SMT-2,72,70,4,1325,2026-05-17,2026-05-26,2026-05-26,K. Shah,Complete
+WO-10576,SEN-118,Pressure sensor assembly,Sensors,Assembly-1,36,31,5,875,2026-06-27,2026-07-01,2026-07-01,J. Robinson,Hold
+WO-10577,PCA-410,Avionics control board,Avionics,Assembly-2,120,117,3,2550,2026-04-03,2026-04-18,2026-04-20,K. Shah,Open
+WO-10578,ACT-506,Electromechanical actuator,Actuation,SMT-2,96,88,8,4680,2026-03-29,2026-04-09,2026-04-12,A. Patel,Complete
+WO-10579,SEN-118,Pressure sensor assembly,Sensors,Assembly-2,60,58,2,875,2026-04-13,2026-04-18,2026-04-16,K. Shah,Complete
+WO-10580,SEN-118,Pressure sensor assembly,Sensors,SMT-2,96,95,3,875,2026-06-17,2026-07-01,2026-07-01,A. Patel,Complete
+WO-10581,PCA-410,Avionics control board,Avionics,Assembly-1,96,96,0,2550,2026-01-08,2026-01-21,2026-01-21,J. Robinson,Complete
+WO-10582,RLY-220,Power relay module,Power,SMT-1,144,144,0,1325,2026-02-02,2026-02-20,2026-02-19,J. Robinson,Complete
+WO-10583,COM-730,Communication interface card,Comms,Assembly-2,60,61,0,3110,2026-02-25,2026-03-08,2026-03-09,,Complete
+WO-10584,PSU-155,Embedded power supply,Power,SMT-2,48,46,4,1960,2026-03-09,2026-03-16,2026-03-15,J. Robinson,Complete
+WO-10585,SEN-118,Pressure sensor assembly,Sensors,Assembly-1,60,56,4,875,2026-05-07,2026-05-10,2026-05-14,J. Robinson,Complete
+WO-10586,SEN-118,Pressure sensor assembly,Sensors,Assembly-2,120,117,3,875,2026-05-21,2026-05-29,2026-05-27,K. Shah,Complete
+WO-10587,ACT-506,Electromechanical actuator,Actuation,Assembly-2,96,93,3,4680,2026-04-17,2026-04-28,2026-05-04,A. Patel,Complete
+WO-10588,RLY-220,Power relay module,Power,SMT-2,48,45,3,1325,2026-03-31,2026-04-07,2026-04-10,A. Patel,Complete
+WO-10589,PSU-155,Embedded power supply,Power,Final-Test,144,147,0,1960,2026-03-25,2026-04-06,2026-04-10,J. Robinson,Complete
+WO-10590,COM-730,Communication interface card,Comms,SMT-2,72,69,4,3110,2026-03-15,2026-03-20,2026-03-22,K. Shah,Complete
+WO-10591,PSU-155,Embedded power supply,Power,SMT-2,144,142,4,1960,2026-03-05,2026-03-17,2026-03-18,,Complete
+WO-10592,ACT-506,Electromechanical actuator,Actuation,Assembly-1,60,61,0,4680,2026-02-11,2026-02-22,2026-02-21,M. Nguyen,Complete
+WO-10593,RLY-220,Power relay module,Power,Assembly-1,48,45,3,1325,2026-01-26,2026-02-03,2026-02-03,K. Shah,Hold
+WO-10594,PSU-155,Embedded power supply,Power,SMT-2,72,75,0,1960,2026-01-08,2026-01-17,2026-01-19,K. Shah,Complete
+WO-10595,SEN-118,Pressure sensor assembly,Sensors,Assembly-2,96,92,4,875,2026-01-23,2026-01-31,2026-01-31,M. Nguyen,Complete
+WO-10596,SEN-118,Pressure sensor assembly,Sensors,Final-Test,24,23,1,875,2026-05-10,2026-05-17,2026-05-18,A. Patel,Complete
+WO-10597,COM-730,Communication interface card,Comms,Assembly-1,24,24,0,3110,2026-03-20,2026-03-28,2026-03-30,M. Nguyen,Hold
+WO-10598,PSU-155,Embedded power supply,Power,Assembly-1,60,59,1,1960,2026-02-26,2026-03-04,2026-03-03,A. Patel,Complete
+WO-10599,PSU-155,Embedded power supply,Power,Assembly-1,60,60,1,1960,2026-05-07,2026-05-21,2026-05-19,A. Patel,Complete
+WO-10600,PSU-155,Embedded power supply,Power,Final-Test,48,43,6,1960,2026-04-18,2026-04-23,2026-04-24,K. Shah,Complete
+WO-10601,RLY-220,Power relay module,Power,Assembly-2,48,47,1,1325,2026-02-02,2026-02-06,2026-02-08,M. Nguyen,Complete
+WO-10602,RLY-220,Power relay module,Power,Assembly-2,36,35,1,1325,2026-05-01,2026-05-16,2026-05-15,J. Robinson,Complete
+WO-10603,PSU-155,Embedded power supply,Power,SMT-2,72,69,3,1960,2026-03-31,2026-04-13,2026-04-11,A. Patel,Complete
+WO-10604,RLY-220,Power relay module,Power,SMT-2,24,22,2,1325,2026-01-11,2026-01-17,2026-01-15,K. Shah,Complete
+WO-10605,PSU-155,Embedded power supply,Power,SMT-2,96,92,4,1960,2026-04-12,2026-04-25,2026-04-26,J. Robinson,Complete
+WO-10606,ACT-506,Electromechanical actuator,Actuation,Assembly-2,60,55,6,4680,2026-05-04,2026-05-11,2026-05-13,M. Nguyen,Open
+WO-10607,COM-730,Communication interface card,Comms,Assembly-2,144,136,8,3110,2026-04-26,2026-05-08,2026-05-06,J. Robinson,Complete
+WO-10608,PSU-155,Embedded power supply,Power,SMT-2,120,118,2,1960,2026-02-05,2026-02-21,2026-02-19,K. Shah,Complete
+WO-10609,PCA-410,Avionics control board,Avionics,Assembly-1,72,69,5,2550,2026-02-28,2026-03-11,2026-03-10,K. Shah,Complete
+WO-10610,RLY-220,Power relay module,Power,Assembly-2,96,97,0,1325,2026-02-13,2026-03-02,2026-03-03,A. Patel,Hold
+WO-10611,SEN-118,Pressure sensor assembly,Sensors,SMT-1,96,98,0,875,2026-02-17,2026-02-25,2026-02-24,K. Shah,Complete
+WO-10612,PCA-410,Avionics control board,Avionics,SMT-2,72,72,0,2550,2026-01-12,2026-01-24,2026-01-23,K. Shah,Complete
+WO-10613,RLY-220,Power relay module,Power,SMT-1,72,70,2,1325,2026-03-16,2026-04-02,2026-04-02,M. Nguyen,Complete
+WO-10614,COM-730,Communication interface card,Comms,SMT-1,48,46,2,3110,2026-01-17,2026-01-27,2026-01-25,M. Nguyen,Complete
+WO-10615,SEN-118,Pressure sensor assembly,Sensors,Final-Test,72,69,5,875,2026-02-05,2026-02-12,2026-02-12,M. Nguyen,Complete
+WO-10616,SEN-118,Pressure sensor assembly,Sensors,Assembly-2,24,22,2,875,2026-03-25,2026-03-29,2026-03-30,M. Nguyen,Complete
+WO-10617,RLY-220,Power relay module,Power,SMT-2,24,24,0,1325,2026-02-19,2026-03-02,2026-03-04,M. Nguyen,Complete
+WO-10618,PCA-410,Avionics control board,Avionics,Assembly-1,48,45,3,2550,2026-06-04,2026-06-21,2026-06-21,M. Nguyen,Complete
+WO-10619,SEN-118,Pressure sensor assembly,Sensors,SMT-2,144,137,7,875,2026-06-06,2026-06-16,2026-06-15,K. Shah,Open
+WO-10620,ACT-506,Electromechanical actuator,Actuation,Assembly-2,60,59,1,4680,2026-05-05,2026-05-14,2026-05-13,A. Patel,Complete
+WO-10621,PCA-410,Avionics control board,Avionics,Assembly-2,48,49,0,2550,2026-06-19,2026-07-03,2026-07-02,K. Shah,Complete
+WO-10622,SEN-118,Pressure sensor assembly,Sensors,Assembly-2,120,120,0,875,2026-03-06,2026-03-17,2026-03-19,M. Nguyen,Complete
+WO-10623,PSU-155,Embedded power supply,Power,Final-Test,60,57,4,1960,2026-03-16,2026-03-28,2026-03-28,M. Nguyen,Complete
+WO-10624,PCA-410,Avionics control board,Avionics,SMT-1,48,46,3,2550,2026-02-27,2026-03-16,2026-03-15,A. Patel,Complete
+WO-10625,RLY-220,Power relay module,Power,Assembly-1,96,93,3,1325,2026-01-06,2026-01-10,2026-01-09,K. Shah,Complete
+WO-10626,ACT-506,Electromechanical actuator,Actuation,Final-Test,144,138,8,4680,2026-06-16,2026-07-04,2026-07-06,K. Shah,Complete
+WO-10627,ACT-506,Electromechanical actuator,Actuation,Assembly-2,60,58,2,4680,2026-04-04,2026-04-09,2026-04-08,K. Shah,Complete
+WO-10628,COM-730,Communication interface card,Comms,SMT-1,24,23,3,3110,2026-05-16,2026-05-27,2026-05-27,K. Shah,Complete
+WO-10629,RLY-220,Power relay module,Power,Assembly-1,144,134,12,1325,2026-04-23,2026-04-27,2026-04-29,M. Nguyen,Complete
+WO-10630,ACT-506,Electromechanical actuator,Actuation,SMT-2,96,90,6,4680,2026-03-02,2026-03-08,2026-03-06,M. Nguyen,Complete
+WO-10631,PSU-155,Embedded power supply,Power,Assembly-1,144,135,9,1960,2026-05-02,2026-05-14,2026-05-15,K. Shah,Complete
+WO-10632,COM-730,Communication interface card,Comms,SMT-2,144,147,0,3110,2026-06-22,2026-06-25,2026-06-27,A. Patel,Complete
+WO-10633,ACT-506,Electromechanical actuator,Actuation,SMT-2,60,56,4,4680,2026-05-25,2026-06-11,2026-06-11,M. Nguyen,Complete
+WO-10634,SEN-118,Pressure sensor assembly,Sensors,SMT-2,72,71,1,875,2026-02-25,2026-03-03,2026-03-01,M. Nguyen,Hold
+WO-10635,RLY-220,Power relay module,Power,Assembly-1,72,72,0,1325,2026-02-08,2026-02-17,2026-02-16,K. Shah,Complete
+WO-10636,PCA-410,Avionics control board,Avionics,Assembly-2,72,70,2,2550,2026-06-28,2026-07-14,2026-07-15,K. Shah,Complete
+WO-10637,RLY-220,Power relay module,Power,Final-Test,24,23,2,1325,2026-03-25,2026-03-28,2026-03-29,M. Nguyen,Complete
+WO-10638,ACT-506,Electromechanical actuator,Actuation,SMT-1,48,45,3,4680,2026-05-15,2026-05-24,2026-05-25,K. Shah,Complete
+WO-10639,ACT-506,Electromechanical actuator,Actuation,Assembly-1,36,35,1,4680,2026-03-27,2026-04-01,2026-03-30,K. Shah,Complete
+WO-10640,COM-730,Communication interface card,Comms,SMT-1,48,44,4,3110,2026-03-07,2026-03-18,2026-03-17,A. Patel,Complete
+WO-10641,COM-730,Communication interface card,Comms,SMT-1,120,110,10,3110,2026-05-26,2026-06-05,2026-06-06,K. Shah,Complete
+WO-10642,ACT-506,Electromechanical actuator,Actuation,Assembly-1,24,20,4,4680,2026-01-25,2026-02-07,2026-02-06,A. Patel,Complete
+WO-10643,PCA-410,Avionics control board,Avionics,SMT-1,60,57,3,2550,2026-03-04,2026-03-16,2026-03-15,K. Shah,Complete
+WO-10644,PCA-410,Avionics control board,Avionics,SMT-1,24,23,1,2550,2026-04-18,2026-04-24,2026-04-26,A. Patel,Complete
+WO-10645,PSU-155,Embedded power supply,Power,Assembly-1,144,147,0,1960,2026-06-06,2026-06-11,2026-06-13,K. Shah,Complete
+WO-10646,RLY-220,Power relay module,Power,Final-Test,96,92,4,1325,2026-06-08,2026-06-18,2026-06-16,K. Shah,Complete
+WO-10647,PCA-410,Avionics control board,Avionics,Final-Test,144,142,2,2550,2026-02-13,2026-02-27,2026-02-28,A. Patel,Complete
+WO-10648,PCA-410,Avionics control board,Avionics,Assembly-2,120,122,0,2550,2026-03-10,2026-03-14,2026-03-16,A. Patel,Hold
+WO-10649,ACT-506,Electromechanical actuator,Actuation,Final-Test,60,59,1,4680,2026-03-01,2026-03-07,2026-03-07,A. Patel,Complete
+WO-10650,PCA-410,Avionics control board,Avionics,Final-Test,96,93,3,2550,2026-04-01,2026-04-10,2026-04-10,J. Robinson,Complete
+WO-10651,RLY-220,Power relay module,Power,SMT-2,24,24,0,1325,2026-04-27,2026-05-07,2026-05-07,A. Patel,Complete
+WO-10652,ACT-506,Electromechanical actuator,Actuation,SMT-2,36,34,4,4680,2026-01-28,2026-02-05,2026-02-05,J. Robinson,Complete
+WO-10653,PCA-410,Avionics control board,Avionics,SMT-1,96,95,1,2550,2026-06-21,2026-06-27,2026-06-28,A. Patel,Complete
+WO-10654,ACT-506,Electromechanical actuator,Actuation,SMT-2,48,48,1,4680,2026-01-05,2026-01-20,2026-01-20,A. Patel,Complete
+WO-10655,ACT-506,Electromechanical actuator,Actuation,Assembly-2,60,59,1,4680,2026-06-22,2026-07-07,2026-07-07,J. Robinson,Complete
+WO-10656,ACT-506,Electromechanical actuator,Actuation,SMT-1,60,56,4,4680,2026-04-28,2026-05-12,2026-05-11,K. Shah,Complete
+WO-10657,RLY-220,Power relay module,Power,SMT-1,24,24,1,1325,2026-05-14,2026-05-31,2026-06-03,A. Patel,Complete
+WO-10658,SEN-118,Pressure sensor assembly,Sensors,Assembly-2,96,91,5,875,2026-05-03,2026-05-16,2026-05-14,K. Shah,Complete
+WO-10659,COM-730,Communication interface card,Comms,SMT-2,72,74,0,3110,2026-06-06,2026-06-20,2026-06-19,A. Patel,Complete
+WO-10660,PCA-410,Avionics control board,Avionics,SMT-2,60,58,4,2550,2026-04-25,2026-05-04,2026-05-09,K. Shah,Complete
+WO-10661,PSU-155,Embedded power supply,Power,Assembly-1,60,58,4,1960,2026-05-12,2026-05-19,2026-05-19,K. Shah,Complete
+WO-10662,PSU-155,Embedded power supply,Power,Assembly-1,120,115,5,1960,2026-03-24,2026-04-06,2026-04-04,J. Robinson,Complete
+WO-10663,SEN-118,Pressure sensor assembly,Sensors,Final-Test,120,122,0,875,2026-02-04,2026-02-15,2026-02-15,K. Shah,Complete
+WO-10664,COM-730,Communication interface card,Comms,SMT-2,120,111,11,3110,2026-06-10,2026-06-15,2026-06-16,A. Patel,Complete
+WO-10665,PSU-155,Embedded power supply,Power,SMT-1,144,144,0,1960,2026-06-08,2026-06-19,2026-06-22,K. Shah,Complete
+WO-10666,SEN-118,Pressure sensor assembly,Sensors,Assembly-1,72,67,6,875,2026-02-21,2026-03-10,2026-03-08,K. Shah,Complete
+WO-10667,COM-730,Communication interface card,Comms,Assembly-2,24,23,3,3110,2026-02-25,2026-03-12,2026-03-14,K. Shah,Complete
+WO-10668,RLY-220,Power relay module,Power,Assembly-2,120,114,6,1325,2026-01-23,2026-02-01,2026-01-31,M. Nguyen,Complete
+WO-10669,ACT-506,Electromechanical actuator,Actuation,Final-Test,144,135,9,4680,2026-01-23,2026-02-05,2026-02-04,A. Patel,Hold
+WO-10670,RLY-220,Power relay module,Power,Assembly-2,120,116,4,1325,2026-01-18,2026-01-21,2026-01-19,M. Nguyen,Complete
+WO-10671,PCA-410,Avionics control board,Avionics,SMT-1,120,115,5,2550,2026-05-19,2026-05-27,2026-05-27,,Complete
+WO-10672,SEN-118,Pressure sensor assembly,Sensors,Assembly-1,120,112,8,875,2026-05-14,2026-05-28,2026-05-29,K. Shah,Open
+WO-10673,ACT-506,Electromechanical actuator,Actuation,SMT-1,72,65,8,4680,2026-05-04,2026-05-13,2026-05-12,A. Patel,Complete
+WO-10674,RLY-220,Power relay module,Power,Assembly-2,144,141,3,1325,2026-06-22,2026-07-04,2026-07-05,A. Patel,Complete
+WO-10675,ACT-506,Electromechanical actuator,Actuation,SMT-2,60,61,0,4680,2026-02-10,2026-02-22,2026-02-20,M. Nguyen,Open
+WO-10676,PCA-410,Avionics control board,Avionics,Assembly-2,24,24,0,2550,2026-02-01,2026-02-10,2026-02-10,K. Shah,Complete
+WO-10677,RLY-220,Power relay module,Power,SMT-1,96,91,5,1325,2026-03-03,2026-03-14,2026-03-13,J. Robinson,Complete
+WO-10678,SEN-118,Pressure sensor assembly,Sensors,Assembly-1,144,131,13,875,2026-05-25,2026-06-04,2026-06-04,J. Robinson,Complete
+WO-10679,COM-730,Communication interface card,Comms,SMT-2,144,141,5,3110,2026-06-15,2026-06-24,2026-06-24,A. Patel,Complete
+WO-10680,PCA-410,Avionics control board,Avionics,Final-Test,144,137,7,2550,2026-05-19,2026-05-24,2026-05-27,K. Shah,Complete
+WO-10681,PCA-410,Avionics control board,Avionics,Assembly-1,24,24,0,2550,2026-06-07,2026-06-19,2026-06-17,J. Robinson,Complete
+WO-10682,RLY-220,Power relay module,Power,Assembly-2,144,136,8,1325,2026-06-23,2026-06-26,2026-07-01,J. Robinson,Complete
+WO-10683,COM-730,Communication interface card,Comms,Assembly-2,60,57,4,3110,2026-06-15,2026-07-03,2026-07-03,A. Patel,Complete
+WO-10684,ACT-506,Electromechanical actuator,Actuation,Assembly-1,96,91,5,4680,2026-05-27,2026-06-05,2026-06-05,A. Patel,Complete
+WO-10685,PSU-155,Embedded power supply,Power,Final-Test,120,113,7,1960,2026-04-12,2026-04-23,2026-04-24,J. Robinson,Complete
+WO-10686,RLY-220,Power relay module,Power,SMT-2,120,117,3,1325,2026-05-25,2026-05-31,2026-05-30,M. Nguyen,Complete
+WO-10687,PSU-155,Embedded power supply,Power,Assembly-2,144,142,2,1960,2026-05-04,2026-05-08,2026-05-07,M. Nguyen,Complete
+WO-10688,SEN-118,Pressure sensor assembly,Sensors,SMT-2,120,111,9,875,2026-05-05,2026-05-08,2026-05-06,K. Shah,Complete
+WO-10689,ACT-506,Electromechanical actuator,Actuation,SMT-2,96,92,4,4680,2026-02-26,2026-03-07,2026-03-06,K. Shah,Complete
+WO-10690,SEN-118,Pressure sensor assembly,Sensors,SMT-1,144,139,7,875,2026-03-18,2026-03-24,2026-03-23,K. Shah,Complete
+WO-10691,SEN-118,Pressure sensor assembly,Sensors,Final-Test,36,34,4,875,2026-04-18,2026-04-24,2026-04-23,K. Shah,Complete
+WO-10692,SEN-118,Pressure sensor assembly,Sensors,Final-Test,60,56,5,875,2026-04-24,2026-05-07,2026-05-08,A. Patel,Complete
+WO-10693,RLY-220,Power relay module,Power,Assembly-2,96,93,3,1325,2026-03-15,2026-03-27,2026-03-28,M. Nguyen,Complete
+WO-10694,PCA-410,Avionics control board,Avionics,Final-Test,72,63,11,2550,2026-03-15,2026-04-01,2026-04-02,A. Patel,Complete
+WO-10695,COM-730,Communication interface card,Comms,SMT-2,60,61,0,3110,2026-06-01,2026-06-11,2026-06-11,M. Nguyen,Complete
+WO-10696,PCA-410,Avionics control board,Avionics,Assembly-1,120,122,0,2550,2026-03-16,2026-03-22,2026-03-22,K. Shah,Complete
+WO-10697,RLY-220,Power relay module,Power,SMT-2,48,49,0,1325,2026-03-25,2026-04-10,2026-04-12,K. Shah,Complete
+WO-10698,RLY-220,Power relay module,Power,SMT-1,36,35,2,1325,2026-06-05,2026-06-20,2026-06-20,A. Patel,Complete
+WO-10699,PCA-410,Avionics control board,Avionics,SMT-2,120,117,3,2550,2026-04-12,2026-04-18,2026-04-19,J. Robinson,Complete
+WO-10700,COM-730,Communication interface card,Comms,Assembly-2,72,70,2,3110,2026-01-27,2026-02-12,2026-02-13,J. Robinson,Complete
+WO-10701,COM-730,Communication interface card,Comms,Assembly-2,72,73,0,3110,2026-02-09,2026-02-13,2026-02-15,M. Nguyen,Complete
+WO-10702,SEN-118,Pressure sensor assembly,Sensors,Assembly-2,144,135,10,875,2026-01-12,2026-01-29,2026-01-28,A. Patel,Complete
+WO-10703,RLY-220,Power relay module,Power,Assembly-2,24,22,2,1325,2026-04-10,2026-04-14,2026-04-13,J. Robinson,Complete
+WO-10704,COM-730,Communication interface card,Comms,SMT-2,60,60,1,3110,2026-01-30,2026-02-05,2026-02-07,J. Robinson,Complete
+WO-10705,SEN-118,Pressure sensor assembly,Sensors,Assembly-2,60,54,6,875,2026-06-28,2026-07-11,2026-07-12,M. Nguyen,Complete
+WO-10706,RLY-220,Power relay module,Power,Final-Test,96,94,4,1325,2026-06-27,2026-07-05,2026-07-04,A. Patel,Complete
+WO-10707,PCA-410,Avionics control board,Avionics,Final-Test,24,23,3,2550,2026-03-25,2026-03-28,2026-03-27,J. Robinson,Complete
+WO-10708,PCA-410,Avionics control board,Avionics,Assembly-1,60,59,1,2550,2026-02-06,2026-02-12,2026-02-12,A. Patel,Open
+WO-10709,COM-730,Communication interface card,Comms,SMT-2,72,73,1,3110,2026-02-09,2026-02-15,2026-02-14,K. Shah,Complete
+WO-10710,RLY-220,Power relay module,Power,Assembly-2,60,60,0,1325,2026-05-03,2026-05-19,2026-05-17,M. Nguyen,Complete
+WO-10711,RLY-220,Power relay module,Power,SMT-2,36,34,2,1325,2026-03-23,2026-04-09,2026-04-09,M. Nguyen,Complete
+WO-10712,SEN-118,Pressure sensor assembly,Sensors,SMT-2,72,64,8,875,2026-01-31,2026-02-04,2026-02-02,K. Shah,Complete
+WO-10713,COM-730,Communication interface card,Comms,SMT-2,120,114,6,3110,2026-02-14,2026-03-02,2026-03-05,K. Shah,Complete
+WO-10714,ACT-506,Electromechanical actuator,Actuation,Final-Test,120,120,1,4680,2026-06-19,2026-06-30,2026-06-29,,Hold
+WO-10715,ACT-506,Electromechanical actuator,Actuation,Assembly-1,120,112,8,4680,2026-06-23,2026-07-10,2026-07-10,A. Patel,Complete
+WO-10716,COM-730,Communication interface card,Comms,Assembly-2,60,61,1,3110,2026-02-06,2026-02-14,2026-02-14,J. Robinson,Complete
+WO-10717,SEN-118,Pressure sensor assembly,Sensors,Final-Test,24,22,4,875,2026-05-14,2026-05-25,2026-05-27,K. Shah,Complete
+WO-10718,ACT-506,Electromechanical actuator,Actuation,Assembly-2,72,69,4,4680,2026-06-28,2026-07-01,2026-06-30,A. Patel,Complete
+WO-10719,PCA-410,Avionics control board,Avionics,SMT-1,72,76,0,2550,2026-02-04,2026-02-12,2026-02-16,M. Nguyen,Hold
+WO-10720,RLY-220,Power relay module,Power,Assembly-1,60,56,4,1325,2026-01-11,2026-01-24,2026-01-26,J. Robinson,Complete
+WO-10098,PCA-410,Avionics control board,Avionics,Assembly-1,60,45,5,2550,2026-05-25,2026-05-30,2026-05-28,K. Shah,Duplicate extract
+WO-10012,SEN-118,Pressure sensor assembly,Sensors,SMT-1,84,70,4,875,2026-04-30,2026-05-15,2026-05-15,M. Nguyen,Duplicate extract
+WO-10206,RLY-220,Power relay module,Power,SMT-1,156,140,6,1325,2026-04-11,2026-04-22,2026-04-23,A. Patel,Duplicate extract
+WO-10477,RLY-220,Power relay module,Power,SMT-1,84,69,3,1325,2026-02-03,2026-02-12,2026-02-14,J. Robinson,Duplicate extract
+WO-10469,COM-730,Communication interface card,Comms,Assembly-2,132,119,1,3110,2026-04-01,2026-04-16,2026-04-16,K. Shah,Duplicate extract
+WO-10579,SEN-118,Pressure sensor assembly,Sensors,Assembly-2,72,58,2,875,2026-04-13,2026-04-18,2026-04-16,K. Shah,Duplicate extract
+WO-10222,PSU-155,Embedded power supply,Power,Final-Test,72,56,6,1960,2026-05-06,2026-05-20,2026-05-21,J. Robinson,Duplicate extract
+WO-10575,RLY-220,Power relay module,Power,SMT-2,84,70,4,1325,2026-05-17,2026-05-26,2026-05-26,K. Shah,Duplicate extract
+WO-10537,ACT-506,Electromechanical actuator,Actuation,SMT-1,108,88,8,4680,2026-02-23,2026-03-05,2026-03-06,M. Nguyen,Duplicate extract
+WO-10680,PCA-410,Avionics control board,Avionics,Final-Test,156,137,7,2550,2026-05-19,2026-05-24,2026-05-27,K. Shah,Duplicate extract
+WO-10151,PSU-155,Embedded power supply,Power,Final-Test,36,22,2,1960,2026-06-16,2026-06-20,2026-06-19,A. Patel,Duplicate extract
+WO-10531,ACT-506,Electromechanical actuator,Actuation,SMT-2,156,137,9,4680,2026-05-23,2026-06-09,2026-06-08,A. Patel,Duplicate extract
+WO-10130,RLY-220,Power relay module,Power,SMT-2,60,46,4,1325,2026-04-01,2026-04-07,2026-04-06,J. Robinson,Duplicate extract
+WO-10443,SEN-118,Pressure sensor assembly,Sensors,Final-Test,156,135,10,875,2026-03-16,2026-03-22,2026-03-25,J. Robinson,Duplicate extract
+WO-10015,SEN-118,Pressure sensor assembly,Sensors,Final-Test,156,140,4,875,2026-06-22,2026-06-26,2026-06-26,M. Nguyen,Duplicate extract
+WO-10359,COM-730,Communication interface card,Comms,Final-Test,156,133,11,3110,2026-02-19,2026-03-09,2026-03-07,J. Robinson,Duplicate extract
+WO-10057,COM-730,Communication interface card,Comms,Assembly-1,48,34,2,3110,2026-02-08,2026-02-19,2026-02-20,M. Nguyen,Duplicate extract
+WO-10390,PCA-410,Avionics control board,Avionics,Assembly-2,156,146,0,2550,2026-03-14,2026-03-17,2026-03-18,K. Shah,Duplicate extract

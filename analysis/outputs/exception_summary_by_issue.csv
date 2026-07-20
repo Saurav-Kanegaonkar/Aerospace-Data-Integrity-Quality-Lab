@@ -1,0 +1,11 @@
+issue_type,severity,exception_count,estimated_exposure_usd
+duplicate_work_order_key,High,36,8249400.0
+inventory_traceability_gap,High,67,2142385.0
+supplier_receipt_integrity,Medium,145,1566550.0
+supplier_receipt_integrity,High,111,1173250.0
+inventory_traceability_gap,Medium,97,998640.0
+orphan_quality_inspection,High,24,892800.0
+missing_data_owner,Medium,29,613411.2
+missing_defect_classification,Medium,34,111600.0
+accessibility_readiness_gap,Medium,2,17500.0
+accessibility_readiness_gap,High,4,15000.0

@@ -1,0 +1,1475 @@
+inspection_id,production_order_id,product_id,inspection_date,inspection_stage,inspector,inspected_qty,defect_qty,defect_mode,disposition,mrb_required
+QI-50001,WO-10252,ACT-506,2026-04-10,dock audit,L. Greene,23,2,torque drift,MRB review,Y
+QI-50002,WO-10416,SEN-118,2026-05-22,in-process,T. Hall,69,0,,Pass,N
+QI-50003,WO-10195,ACT-506,2026-03-02,dock audit,T. Hall,22,0,,Pass,N
+QI-50004,WO-10567,ACT-506,2026-04-25,dock audit,D. Singh,51,3,,Rework,N
+QI-50005,WO-10568,RLY-220,2026-03-25,incoming,T. Hall,15,0,,Pass,N
+QI-50006,WO-10533,COM-730,2026-07-04,final,D. Singh,9,0,,Pass,N
+QI-50007,WO-10452,COM-730,2026-02-18,final,D. Singh,44,1,dimensional miss,Rework,N
+QI-50008,WO-10062,ACT-506,2026-04-07,dock audit,L. Greene,30,1,solder bridge,Rework,N
+QI-50009,WO-10652,ACT-506,2026-02-05,dock audit,D. Singh,36,0,,Pass,N
+QI-50010,WO-10152,COM-730,2026-07-06,in-process,L. Greene,14,0,,Pass,N
+QI-50011,WO-10336,SEN-118,2026-01-24,dock audit,T. Hall,30,1,cosmetic finish,Rework,N
+QI-50012,WO-10705,SEN-118,2026-07-14,final,T. Hall,32,1,label mismatch,Scrap,N
+QI-50013,WO-10542,RLY-220,2026-03-10,dock audit,C. Rivera,45,2,solder bridge,Rework,N
+QI-50014,WO-10404,PSU-155,2026-04-17,in-process,L. Greene,10,0,,Pass,N
+QI-50015,WO-10698,RLY-220,2026-06-20,in-process,D. Singh,8,0,,Pass,N
+QI-50016,WO-10045,PCA-410,2026-04-08,dock audit,C. Rivera,8,0,,Pass,N
+QI-50017,WO-10114,RLY-220,2026-01-12,incoming,N. Wu,61,1,dimensional miss,MRB review,Y
+QI-50018,WO-10065,ACT-506,2026-01-19,in-process,L. Greene,58,4,torque drift,Rework,N
+QI-50019,WO-10294,COM-730,2026-07-07,in-process,C. Rivera,14,0,,Pass,N
+QI-50020,WO-10360,SEN-118,2026-02-28,incoming,C. Rivera,12,0,,Pass,N
+QI-50021,WO-10522,COM-730,2026-04-19,final,D. Singh,45,1,cosmetic finish,Rework,N
+QI-50022,WO-10090,COM-730,2026-02-04,dock audit,C. Rivera,57,1,solder bridge,Rework,N
+QI-50023,WO-10146,COM-730,2026-04-14,dock audit,L. Greene,24,0,,Pass,N
+QI-50024,WO-10182,ACT-506,2026-06-07,dock audit,N. Wu,63,2,functional fail,Use-as-is,N
+QI-50025,WO-10038,SEN-118,2026-04-22,in-process,N. Wu,11,1,functional fail,Scrap,N
+QI-50026,WO-10258,ACT-506,2026-06-06,in-process,C. Rivera,15,0,,Pass,N
+QI-50027,WO-10206,RLY-220,2026-04-25,final,N. Wu,33,1,functional fail,Use-as-is,N
+QI-50028,WO-10584,PSU-155,2026-03-15,in-process,L. Greene,30,1,solder bridge,Use-as-is,N
+QI-50029,WO-10276,ACT-506,2026-05-25,dock audit,D. Singh,40,2,solder bridge,Rework,N
+QI-50030,WO-10400,COM-730,2026-04-29,dock audit,T. Hall,11,0,,Pass,N
+QI-50031,WO-10505,PSU-155,2026-04-11,final,T. Hall,9,0,,Pass,N
+QI-50032,WO-10369,ACT-506,2026-04-11,final,C. Rivera,61,1,solder bridge,Use-as-is,N
+QI-50033,WO-10392,PSU-155,2026-04-22,in-process,N. Wu,12,1,functional fail,Rework,N
+QI-50034,WO-10212,RLY-220,2026-04-24,incoming,L. Greene,16,1,cosmetic finish,Rework,N
+QI-50035,WO-10562,PSU-155,2026-02-27,final,T. Hall,12,0,,Pass,N
+QI-50036,WO-10426,SEN-118,2026-05-02,incoming,L. Greene,38,1,torque drift,Scrap,N
+QI-50037,WO-10552,ACT-506,2026-05-13,in-process,N. Wu,26,0,,Pass,N
+QI-50038,WO-10527,RLY-220,2026-07-02,dock audit,D. Singh,9,0,,Pass,N
+QI-50039,WO-10021,SEN-118,2026-02-18,dock audit,N. Wu,34,4,cosmetic finish,Rework,N
+QI-50040,WO-10240,PSU-155,2026-02-05,dock audit,D. Singh,24,0,,Pass,N
+QI-50041,WO-10623,PSU-155,2026-04-03,in-process,L. Greene,38,2,functional fail,Rework,N
+QI-50042,WO-10577,PCA-410,2026-04-23,incoming,L. Greene,15,0,,Pass,N
+QI-50043,WO-10649,ACT-506,2026-03-07,in-process,D. Singh,46,0,,Pass,N
+QI-50044,WO-10438,SEN-118,2026-04-23,incoming,T. Hall,26,0,,Pass,N
+QI-50045,WO-10427,ACT-506,2026-07-06,final,D. Singh,13,1,cosmetic finish,Rework,N
+QI-50046,WO-10528,COM-730,2026-05-02,in-process,L. Greene,43,1,cosmetic finish,Rework,N
+QI-50047,WO-10106,RLY-220,2026-06-09,final,L. Greene,25,1,torque drift,Scrap,N
+QI-50048,WO-10301,RLY-220,2026-07-02,final,C. Rivera,33,1,torque drift,Rework,N
+QI-50049,WO-10141,PCA-410,2026-03-30,final,N. Wu,19,0,,Pass,N
+QI-50050,WO-10322,ACT-506,2026-01-27,dock audit,D. Singh,29,2,torque drift,Rework,N
+QI-50051,WO-10095,COM-730,2026-05-03,final,D. Singh,60,2,cosmetic finish,Use-as-is,N
+QI-50052,WO-10188,RLY-220,2026-02-05,dock audit,L. Greene,32,1,solder bridge,Rework,N
+QI-50053,WO-10458,RLY-220,2026-03-09,final,L. Greene,28,1,torque drift,Rework,N
+QI-50054,WO-10123,COM-730,2026-03-29,incoming,C. Rivera,16,0,,Pass,N
+QI-50055,WO-10031,PSU-155,2026-07-01,incoming,L. Greene,27,2,torque drift,Scrap,N
+QI-50056,WO-10429,PCA-410,2026-03-17,final,N. Wu,30,0,,Pass,N
+QI-50057,WO-10671,PCA-410,2026-05-30,in-process,L. Greene,10,0,,Pass,N
+QI-50058,WO-10446,PCA-410,2026-05-16,incoming,L. Greene,29,0,,Pass,N
+QI-50059,WO-10049,ACT-506,2026-02-27,dock audit,N. Wu,32,1,dimensional miss,Rework,N
+QI-50060,WO-10148,COM-730,2026-04-16,final,D. Singh,52,1,solder bridge,Scrap,N
+QI-50061,WO-10489,PCA-410,2026-02-19,dock audit,T. Hall,20,0,,Pass,N
+QI-50062,WO-10013,PCA-410,2026-02-02,final,D. Singh,17,0,,Pass,N
+QI-50063,WO-10329,SEN-118,2026-03-31,dock audit,C. Rivera,39,0,,Pass,N
+QI-50064,WO-10685,PSU-155,2026-04-28,final,N. Wu,68,0,,Pass,N
+QI-50065,WO-10628,COM-730,2026-05-31,in-process,T. Hall,11,0,,Pass,N
+QI-50066,WO-10661,PSU-155,2026-05-24,incoming,L. Greene,56,1,solder bridge,Rework,N
+QI-50067,WO-10468,PSU-155,2026-07-02,final,C. Rivera,24,0,,Pass,N
+QI-50068,WO-10230,PCA-410,2026-04-04,dock audit,N. Wu,13,1,label mismatch,MRB review,Y
+QI-50069,WO-10469,COM-730,2026-04-20,final,N. Wu,43,0,,Pass,N
+QI-50070,WO-10252,ACT-506,2026-04-10,dock audit,N. Wu,11,0,,Pass,N
+QI-50071,WO-10670,RLY-220,2026-01-21,in-process,N. Wu,43,0,,Pass,N
+QI-50072,WO-10598,PSU-155,2026-03-07,final,C. Rivera,42,1,torque drift,Scrap,N
+QI-50073,WO-10165,COM-730,2026-04-09,dock audit,T. Hall,11,0,,Pass,N
+QI-50074,WO-10285,PCA-410,2026-03-26,in-process,D. Singh,44,0,,Pass,N
+QI-50075,WO-10495,SEN-118,2026-02-11,incoming,N. Wu,60,3,functional fail,Scrap,N
+QI-50076,WO-10616,SEN-118,2026-03-30,dock audit,N. Wu,23,0,,Pass,N
+QI-50077,WO-10482,RLY-220,2026-04-22,incoming,L. Greene,41,0,,Pass,N
+QI-50078,WO-10634,SEN-118,2026-03-02,in-process,C. Rivera,31,0,,Pass,N
+QI-50079,WO-10044,COM-730,2026-05-20,incoming,D. Singh,14,0,,Pass,N
+QI-50080,WO-10043,SEN-118,2026-06-08,dock audit,N. Wu,18,0,,Pass,N
+QI-50081,WO-10073,COM-730,2026-04-27,final,T. Hall,13,0,,Pass,N
+QI-50082,WO-10606,ACT-506,2026-05-17,incoming,C. Rivera,57,1,dimensional miss,Use-as-is,N
+QI-50083,WO-10309,ACT-506,2026-06-11,dock audit,D. Singh,22,4,label mismatch,MRB review,Y
+QI-50084,WO-10334,SEN-118,2026-02-18,incoming,C. Rivera,22,3,functional fail,Use-as-is,N
+QI-50085,WO-10475,COM-730,2026-03-20,dock audit,N. Wu,41,1,dimensional miss,Scrap,N
+QI-50086,WO-10640,COM-730,2026-03-20,in-process,C. Rivera,16,0,,Pass,N
+QI-50087,WO-10382,COM-730,2026-05-20,dock audit,L. Greene,12,0,,Pass,N
+QI-50088,WO-10340,COM-730,2026-06-01,dock audit,N. Wu,13,0,,Pass,N
+QI-50089,WO-10044,COM-730,2026-05-21,incoming,L. Greene,10,0,,Pass,N
+QI-50090,WO-10453,RLY-220,2026-07-17,dock audit,N. Wu,29,0,,Pass,N
+QI-50091,WO-10252,ACT-506,2026-04-11,incoming,L. Greene,12,0,,Pass,N
+QI-50092,WO-10474,PCA-410,2026-05-01,dock audit,L. Greene,56,1,solder bridge,Rework,N
+QI-50093,WO-10397,COM-730,2026-07-21,incoming,C. Rivera,29,0,,Pass,N
+QI-50094,WO-10413,PSU-155,2026-02-05,incoming,L. Greene,25,2,dimensional miss,Rework,N
+QI-50095,WO-10709,COM-730,2026-02-20,final,L. Greene,56,2,cosmetic finish,MRB review,Y
+QI-50096,WO-10327,SEN-118,2026-04-12,in-process,D. Singh,51,2,dimensional miss,Rework,N
+QI-50097,WO-10357,SEN-118,2026-04-14,final,C. Rivera,33,1,functional fail,Scrap,N
+QI-50098,WO-10697,RLY-220,2026-04-14,dock audit,D. Singh,19,0,,Pass,N
+QI-50099,WO-10105,PCA-410,2026-01-15,final,D. Singh,38,1,dimensional miss,Scrap,N
+QI-50100,WO-10444,COM-730,2026-02-25,in-process,C. Rivera,40,0,,Pass,N
+QI-50101,WO-10502,ACT-506,2026-05-20,final,L. Greene,36,0,,Pass,N
+QI-50102,WO-10318,PSU-155,2026-03-17,incoming,L. Greene,47,1,dimensional miss,Use-as-is,N
+QI-50103,WO-10573,COM-730,2026-03-26,final,L. Greene,16,1,dimensional miss,MRB review,Y
+QI-50104,WO-10024,PCA-410,2026-05-22,dock audit,L. Greene,40,2,,MRB review,Y
+QI-50105,WO-10024,PCA-410,2026-05-23,dock audit,T. Hall,29,0,,Pass,N
+QI-50106,WO-10543,SEN-118,2026-03-14,final,C. Rivera,70,1,torque drift,Rework,N
+QI-50107,WO-10669,ACT-506,2026-02-09,final,L. Greene,61,3,torque drift,MRB review,Y
+QI-50108,WO-10522,COM-730,2026-04-19,incoming,D. Singh,47,0,,Pass,N
+QI-50109,WO-10119,ACT-506,2026-06-10,in-process,L. Greene,46,2,solder bridge,Rework,N
+QI-50110,WO-10342,PCA-410,2026-05-14,dock audit,L. Greene,22,0,,Pass,N
+QI-50111,WO-10206,RLY-220,2026-04-26,final,N. Wu,30,0,,Pass,N
+QI-50112,WO-10314,PSU-155,2026-03-27,dock audit,D. Singh,24,0,,Pass,N
+QI-50113,WO-10335,PCA-410,2026-06-20,final,C. Rivera,45,1,functional fail,MRB review,Y
+QI-50114,WO-10416,SEN-118,2026-05-21,final,T. Hall,56,0,,Pass,N
+QI-50115,WO-10318,PSU-155,2026-03-20,dock audit,L. Greene,71,0,,Pass,N
+QI-50116,WO-10339,PCA-410,2026-04-29,incoming,D. Singh,17,1,cosmetic finish,Rework,N
+QI-50117,WO-10120,PCA-410,2026-03-08,in-process,T. Hall,9,0,,Pass,N
+QI-50118,WO-10426,SEN-118,2026-04-30,dock audit,N. Wu,26,2,solder bridge,Use-as-is,N
+QI-50119,WO-10615,SEN-118,2026-02-15,final,N. Wu,44,2,solder bridge,Rework,N
+QI-50120,WO-10717,SEN-118,2026-05-31,incoming,D. Singh,23,0,,Pass,N
+QI-50121,WO-10562,PSU-155,2026-03-04,in-process,T. Hall,11,0,,Pass,N
+QI-50122,WO-10286,SEN-118,2026-04-12,in-process,D. Singh,67,0,,Pass,N
+QI-50123,WO-10635,RLY-220,2026-02-22,incoming,D. Singh,45,1,cosmetic finish,MRB review,Y
+QI-50124,WO-10321,ACT-506,2026-04-27,dock audit,D. Singh,52,2,dimensional miss,Use-as-is,N
+QI-50125,WO-10483,SEN-118,2026-04-21,dock audit,C. Rivera,68,0,,Pass,N
+QI-50126,WO-10217,COM-730,2026-06-13,in-process,L. Greene,22,1,solder bridge,Rework,N
+QI-50127,WO-10131,ACT-506,2026-02-21,final,D. Singh,61,3,label mismatch,Scrap,N
+QI-50128,WO-10431,PCA-410,2026-04-11,incoming,D. Singh,29,1,cosmetic finish,Scrap,N
+QI-50129,WO-10354,PSU-155,2026-02-20,incoming,D. Singh,12,0,,Pass,N
+QI-50130,WO-10067,PSU-155,2026-04-21,final,N. Wu,27,0,,Pass,N
+QI-50131,WO-10173,COM-730,2026-02-14,incoming,T. Hall,14,0,,Pass,N
+QI-50132,WO-10408,PCA-410,2026-05-29,in-process,N. Wu,43,0,,Pass,N
+QI-50133,WO-10121,PCA-410,2026-04-17,in-process,N. Wu,48,0,,Pass,N
+QI-50134,WO-10112,PSU-155,2026-04-17,incoming,D. Singh,58,1,solder bridge,Rework,N
+QI-50135,WO-10203,PSU-155,2026-02-18,in-process,L. Greene,15,0,,Pass,N
+QI-50136,WO-10115,PSU-155,2026-05-25,incoming,L. Greene,15,1,functional fail,MRB review,Y
+QI-50137,WO-10512,SEN-118,2026-04-07,incoming,T. Hall,22,0,,Pass,N
+QI-50138,WO-10031,PSU-155,2026-07-01,dock audit,N. Wu,57,0,,Pass,N
+QI-50139,WO-10118,RLY-220,2026-02-06,final,L. Greene,37,2,label mismatch,Use-as-is,N
+QI-50140,WO-10447,COM-730,2026-05-09,dock audit,T. Hall,13,0,,Pass,N
+QI-50141,WO-10673,ACT-506,2026-05-16,incoming,D. Singh,42,2,solder bridge,Rework,N
+QI-50142,WO-10353,RLY-220,2026-05-10,in-process,T. Hall,65,0,,Pass,N
+QI-50143,WO-10327,SEN-118,2026-04-08,incoming,C. Rivera,47,1,cosmetic finish,Rework,N
+QI-50144,WO-10519,COM-730,2026-02-26,incoming,C. Rivera,22,0,,Pass,N
+QI-50145,WO-10502,ACT-506,2026-05-16,dock audit,T. Hall,35,2,functional fail,Rework,N
+QI-50146,WO-10688,SEN-118,2026-05-12,final,D. Singh,33,0,,Pass,N
+QI-50147,WO-10535,PSU-155,2026-01-21,in-process,T. Hall,20,1,torque drift,Use-as-is,N
+QI-50148,WO-10542,RLY-220,2026-03-07,final,L. Greene,19,1,functional fail,Rework,N
+QI-50149,WO-10617,RLY-220,2026-03-05,incoming,L. Greene,11,0,,Pass,N
+QI-50150,WO-10588,RLY-220,2026-04-16,final,N. Wu,47,0,,Pass,N
+QI-50151,WO-10404,PSU-155,2026-04-14,dock audit,L. Greene,19,1,label mismatch,Scrap,N
+QI-50152,WO-10018,SEN-118,2026-04-05,in-process,T. Hall,35,2,functional fail,Use-as-is,N
+QI-50153,WO-10430,SEN-118,2026-03-04,incoming,L. Greene,53,1,cosmetic finish,Use-as-is,N
+QI-50154,WO-10237,RLY-220,2026-04-14,final,C. Rivera,32,0,,Pass,N
+QI-50155,WO-10337,ACT-506,2026-05-14,dock audit,N. Wu,14,4,cosmetic finish,Use-as-is,N
+QI-50156,WO-10212,RLY-220,2026-04-24,incoming,D. Singh,9,0,,Pass,N
+QI-50157,WO-10160,PCA-410,2026-04-29,in-process,T. Hall,21,0,,Pass,N
+QI-50158,WO-10067,PSU-155,2026-04-19,incoming,C. Rivera,48,1,torque drift,Rework,N
+QI-50159,WO-10491,COM-730,2026-04-08,incoming,C. Rivera,8,0,,Pass,N
+QI-50160,WO-10206,RLY-220,2026-04-24,in-process,N. Wu,55,1,torque drift,Rework,N
+QI-50161,WO-10342,PCA-410,2026-05-08,final,N. Wu,66,1,torque drift,Rework,N
+QI-50162,WO-10555,SEN-118,2026-02-27,in-process,C. Rivera,72,4,,Use-as-is,N
+QI-50163,WO-10142,COM-730,2026-06-24,in-process,L. Greene,21,0,,Pass,N
+QI-50164,WO-10686,RLY-220,2026-06-02,incoming,T. Hall,30,1,dimensional miss,Rework,N
+QI-50165,WO-10393,COM-730,2026-03-03,in-process,L. Greene,18,0,,Pass,N
+QI-50166,WO-10281,COM-730,2026-05-08,incoming,L. Greene,54,0,,Pass,N
+QI-50167,WO-10192,PSU-155,2026-05-13,incoming,N. Wu,67,2,label mismatch,Use-as-is,N
+QI-50168,WO-10004,PCA-410,2026-05-27,in-process,C. Rivera,27,0,,Pass,N
+QI-50169,WO-10389,COM-730,2026-07-02,dock audit,T. Hall,10,0,,Pass,N
+QI-50170,WO-10097,RLY-220,2026-02-15,incoming,T. Hall,53,2,torque drift,Rework,N
+QI-50171,WO-10453,RLY-220,2026-07-14,final,D. Singh,56,0,,Pass,N
+QI-50172,WO-10482,RLY-220,2026-04-17,dock audit,N. Wu,16,0,,Pass,N
+QI-50173,WO-10097,RLY-220,2026-02-11,dock audit,D. Singh,55,0,,Pass,N
+QI-50174,WO-10398,RLY-220,2026-03-09,incoming,L. Greene,9,0,,Pass,N
+QI-50175,WO-10240,PSU-155,2026-02-04,incoming,D. Singh,9,0,,Pass,N
+QI-50176,WO-10125,PSU-155,2026-02-03,incoming,T. Hall,53,1,functional fail,Rework,N
+QI-50177,WO-10544,PCA-410,2026-04-11,final,D. Singh,17,1,label mismatch,MRB review,Y
+QI-50178,WO-10511,PCA-410,2026-02-10,final,C. Rivera,22,0,,Pass,N
+QI-50179,WO-10186,ACT-506,2026-02-19,final,L. Greene,21,1,torque drift,Use-as-is,N
+QI-50180,WO-10230,PCA-410,2026-04-01,incoming,L. Greene,42,0,,Pass,N
+QI-50181,WO-10200,PCA-410,2026-06-24,final,D. Singh,36,0,,Pass,N
+QI-50182,WO-10665,PSU-155,2026-06-24,final,C. Rivera,72,2,label mismatch,Scrap,N
+QI-50183,WO-10718,ACT-506,2026-06-30,in-process,D. Singh,8,0,,Pass,N
+QI-50184,WO-10619,SEN-118,2026-06-21,in-process,C. Rivera,44,1,torque drift,Use-as-is,N
+QI-50185,WO-10436,COM-730,2026-03-19,final,D. Singh,22,0,,Pass,N
+QI-50186,WO-10111,PCA-410,2026-06-17,final,L. Greene,13,0,,Pass,N
+QI-50187,WO-10179,PCA-410,2026-03-24,in-process,N. Wu,71,1,solder bridge,Scrap,N
+QI-50188,WO-10581,PCA-410,2026-01-25,dock audit,T. Hall,49,0,,Pass,N
+QI-50189,WO-10652,ACT-506,2026-02-10,incoming,T. Hall,31,0,,Pass,N
+QI-50190,WO-10178,COM-730,2026-05-03,incoming,T. Hall,29,0,,Pass,N
+QI-50191,WO-10079,RLY-220,2026-04-03,incoming,L. Greene,18,0,,Pass,N
+QI-50192,WO-10498,RLY-220,2026-06-24,incoming,C. Rivera,64,0,,Pass,N
+QI-50193,WO-10088,RLY-220,2026-01-28,final,D. Singh,31,2,functional fail,Rework,N
+QI-50194,WO-10409,COM-730,2026-04-06,incoming,N. Wu,10,0,,Pass,N
+QI-50195,WO-10083,RLY-220,2026-03-28,incoming,L. Greene,70,0,,Pass,N
+QI-50196,WO-10417,ACT-506,2026-03-13,final,T. Hall,26,0,,Pass,N
+QI-50197,WO-10681,PCA-410,2026-06-19,incoming,L. Greene,10,1,solder bridge,Rework,N
+QI-50198,WO-10280,COM-730,2026-04-06,in-process,N. Wu,30,1,solder bridge,Scrap,N
+QI-50199,WO-10346,COM-730,2026-02-17,incoming,D. Singh,33,0,,Pass,N
+QI-50200,WO-10659,COM-730,2026-06-22,dock audit,C. Rivera,13,0,,Pass,N
+QI-50201,WO-10363,ACT-506,2026-02-24,in-process,L. Greene,25,3,cosmetic finish,Rework,N
+QI-50202,WO-10123,COM-730,2026-03-28,incoming,D. Singh,24,0,,Pass,N
+QI-50203,WO-10579,SEN-118,2026-04-18,dock audit,L. Greene,36,0,,Pass,N
+QI-50204,WO-10449,ACT-506,2026-01-28,incoming,D. Singh,9,0,,Pass,N
+QI-50205,WO-10531,ACT-506,2026-06-13,dock audit,N. Wu,27,2,torque drift,Scrap,N
+QI-50206,WO-10112,PSU-155,2026-04-13,final,L. Greene,62,1,dimensional miss,Use-as-is,N
+QI-50207,WO-10297,RLY-220,2026-02-06,in-process,T. Hall,23,2,cosmetic finish,MRB review,Y
+QI-50208,WO-10698,RLY-220,2026-06-23,final,T. Hall,10,0,,Pass,N
+QI-50209,WO-10320,ACT-506,2026-05-18,final,N. Wu,37,0,,Pass,N
+QI-50210,WO-10469,COM-730,2026-04-21,incoming,D. Singh,69,0,,Pass,N
+QI-50211,WO-10050,RLY-220,2026-06-10,final,D. Singh,10,0,,Pass,N
+QI-50212,WO-10542,RLY-220,2026-03-07,in-process,C. Rivera,15,0,,Pass,N
+QI-50213,WO-10510,SEN-118,2026-01-20,incoming,L. Greene,34,1,solder bridge,Rework,N
+QI-50214,WO-10486,SEN-118,2026-04-04,in-process,C. Rivera,12,0,,Pass,N
+QI-50215,WO-10280,COM-730,2026-04-02,final,N. Wu,19,0,,Pass,N
+QI-50216,WO-10308,PCA-410,2026-02-16,final,D. Singh,17,0,,Pass,N
+QI-50217,WO-10693,RLY-220,2026-04-01,dock audit,L. Greene,10,0,,Pass,N
+QI-50218,WO-10496,COM-730,2026-05-30,in-process,C. Rivera,58,1,cosmetic finish,Rework,N
+QI-50219,WO-10485,RLY-220,2026-04-01,dock audit,T. Hall,11,0,,Pass,N
+QI-50220,WO-10493,PCA-410,2026-03-07,dock audit,N. Wu,16,1,torque drift,Rework,N
+QI-50221,WO-10037,RLY-220,2026-04-08,in-process,T. Hall,32,1,functional fail,Rework,N
+QI-50222,WO-10173,COM-730,2026-02-16,incoming,T. Hall,10,0,,Pass,N
+QI-50223,WO-10410,PSU-155,2026-05-08,incoming,C. Rivera,29,0,,Pass,N
+QI-50224,WO-10512,SEN-118,2026-04-04,in-process,T. Hall,64,1,solder bridge,MRB review,Y
+QI-50225,WO-10339,PCA-410,2026-05-01,in-process,D. Singh,45,0,,Pass,N
+QI-50226,WO-10235,COM-730,2026-01-26,in-process,C. Rivera,13,0,,Pass,N
+QI-50227,WO-10680,PCA-410,2026-05-27,dock audit,L. Greene,50,0,,Pass,N
+QI-50228,WO-10272,COM-730,2026-06-10,in-process,N. Wu,66,2,dimensional miss,Rework,N
+QI-50229,WO-10196,PSU-155,2026-02-07,dock audit,L. Greene,60,4,torque drift,Rework,N
+QI-50230,WO-10621,PCA-410,2026-07-04,final,L. Greene,15,0,,Pass,N
+QI-50231,WO-10339,PCA-410,2026-04-28,final,L. Greene,24,0,,Pass,N
+QI-50232,WO-10294,COM-730,2026-07-07,final,N. Wu,20,0,,Pass,N
+QI-50233,WO-10632,COM-730,2026-06-30,dock audit,C. Rivera,39,1,label mismatch,Rework,N
+QI-50234,WO-10546,SEN-118,2026-03-10,in-process,T. Hall,58,0,,Pass,N
+QI-50235,WO-10510,SEN-118,2026-01-18,in-process,T. Hall,62,2,functional fail,Rework,N
+QI-50236,WO-10672,SEN-118,2026-05-29,incoming,C. Rivera,66,3,solder bridge,Scrap,N
+QI-50237,WO-10378,SEN-118,2026-07-07,incoming,C. Rivera,27,0,,Pass,N
+QI-50238,WO-10714,ACT-506,2026-06-30,final,C. Rivera,12,2,torque drift,Scrap,N
+QI-50239,WO-10460,SEN-118,2026-04-18,final,D. Singh,54,3,torque drift,Rework,N
+QI-50240,WO-10668,RLY-220,2026-02-05,incoming,C. Rivera,10,0,,Pass,N
+QI-50241,WO-10430,SEN-118,2026-03-08,in-process,L. Greene,46,0,,Pass,N
+QI-50242,WO-10455,PSU-155,2026-02-06,dock audit,C. Rivera,41,0,,Pass,N
+QI-50243,WO-10264,COM-730,2026-03-29,final,N. Wu,51,0,,Pass,N
+QI-50244,WO-10704,COM-730,2026-02-11,incoming,T. Hall,46,0,,Pass,N
+QI-50245,WO-10315,COM-730,2026-05-28,dock audit,T. Hall,11,0,,Pass,N
+QI-50246,WO-10002,COM-730,2026-02-11,incoming,T. Hall,41,0,,Pass,N
+QI-50247,WO-10419,RLY-220,2026-04-09,incoming,N. Wu,49,0,,Pass,N
+QI-50248,WO-10157,SEN-118,2026-04-07,incoming,C. Rivera,15,0,,Pass,N
+QI-50249,WO-10288,RLY-220,2026-01-17,dock audit,N. Wu,13,0,,Pass,N
+QI-50250,WO-10661,PSU-155,2026-05-20,final,T. Hall,18,0,,Pass,N
+QI-50251,WO-10621,PCA-410,2026-07-08,dock audit,D. Singh,39,3,dimensional miss,Rework,N
+QI-50252,WO-10555,SEN-118,2026-03-04,final,C. Rivera,17,1,dimensional miss,Use-as-is,N
+QI-50253,WO-10582,RLY-220,2026-02-21,dock audit,C. Rivera,28,1,dimensional miss,Rework,N
+QI-50254,WO-10084,PCA-410,2026-03-20,dock audit,T. Hall,36,0,,Pass,N
+QI-50255,WO-10279,PSU-155,2026-04-20,incoming,D. Singh,47,0,,Pass,N
+QI-50256,WO-10013,PCA-410,2026-02-07,in-process,T. Hall,25,0,,Pass,N
+QI-50257,WO-10044,COM-730,2026-05-16,in-process,N. Wu,41,0,,Pass,N
+QI-50258,WO-10474,PCA-410,2026-04-27,final,T. Hall,18,1,solder bridge,Rework,N
+QI-50259,WO-10683,COM-730,2026-07-04,dock audit,N. Wu,47,1,cosmetic finish,Rework,N
+QI-50260,WO-10277,RLY-220,2026-07-08,final,T. Hall,22,0,,Pass,N
+QI-50261,WO-10037,RLY-220,2026-04-07,dock audit,C. Rivera,13,0,,Pass,N
+QI-50262,WO-10048,PSU-155,2026-05-09,final,N. Wu,10,0,,Pass,N
+QI-50263,WO-10337,ACT-506,2026-05-16,final,C. Rivera,22,0,,Pass,N
+QI-50264,WO-10151,PSU-155,2026-06-25,final,N. Wu,15,0,,Pass,N
+QI-50265,WO-10007,PCA-410,2026-04-16,in-process,N. Wu,53,0,,Pass,N
+QI-50266,WO-10617,RLY-220,2026-03-05,incoming,N. Wu,15,0,,Pass,N
+QI-50267,WO-10113,ACT-506,2026-07-14,in-process,N. Wu,16,0,,Pass,N
+QI-50268,WO-10317,PCA-410,2026-06-22,final,C. Rivera,66,2,functional fail,MRB review,Y
+QI-50269,WO-10611,SEN-118,2026-02-26,final,C. Rivera,26,4,label mismatch,Rework,N
+QI-50270,WO-10313,PCA-410,2026-06-03,incoming,D. Singh,72,0,,Pass,N
+QI-50271,WO-10378,SEN-118,2026-07-12,final,L. Greene,63,1,dimensional miss,Rework,N
+QI-50272,WO-10123,COM-730,2026-04-01,in-process,N. Wu,10,0,,Pass,N
+QI-50273,WO-10330,PSU-155,2026-05-30,in-process,T. Hall,23,0,,Pass,N
+QI-50274,WO-10639,ACT-506,2026-04-04,dock audit,L. Greene,14,0,,Pass,N
+QI-50275,WO-10531,ACT-506,2026-06-11,dock audit,T. Hall,20,0,,Pass,N
+QI-50276,WO-10016,COM-730,2026-01-28,dock audit,N. Wu,15,0,,Pass,N
+QI-50277,WO-10079,RLY-220,2026-04-01,incoming,T. Hall,20,0,,Pass,N
+QI-50278,WO-10460,SEN-118,2026-04-17,incoming,D. Singh,68,1,functional fail,Use-as-is,N
+QI-50279,WO-10024,PCA-410,2026-05-21,final,L. Greene,45,1,cosmetic finish,Rework,N
+QI-50280,WO-10461,SEN-118,2026-03-16,in-process,L. Greene,60,3,dimensional miss,Rework,N
+QI-50281,WO-10339,PCA-410,2026-04-26,in-process,D. Singh,27,0,,Pass,N
+QI-50282,WO-10718,ACT-506,2026-07-02,incoming,L. Greene,69,5,dimensional miss,Use-as-is,N
+QI-50283,WO-10315,COM-730,2026-05-29,dock audit,L. Greene,62,2,,Rework,N
+QI-50284,WO-10255,RLY-220,2026-04-21,incoming,T. Hall,64,1,torque drift,Rework,N
+QI-50285,WO-10290,SEN-118,2026-07-03,final,N. Wu,39,0,,Pass,N
+QI-50286,WO-10361,PSU-155,2026-04-04,final,N. Wu,20,1,cosmetic finish,MRB review,Y
+QI-50287,WO-10334,SEN-118,2026-02-19,dock audit,T. Hall,8,0,,Pass,N
+QI-50288,WO-10447,COM-730,2026-05-12,in-process,D. Singh,32,0,,Pass,N
+QI-50289,WO-10097,RLY-220,2026-02-14,dock audit,C. Rivera,21,0,,Pass,N
+QI-50290,WO-10267,PCA-410,2026-04-25,incoming,N. Wu,70,0,,Pass,N
+QI-50291,WO-10199,COM-730,2026-01-23,dock audit,D. Singh,57,0,,Pass,N
+QI-50292,WO-10271,PCA-410,2026-05-26,in-process,L. Greene,31,0,,Pass,N
+QI-50293,WO-10672,SEN-118,2026-05-29,dock audit,N. Wu,65,3,label mismatch,Use-as-is,N
+QI-50294,WO-10384,COM-730,2026-06-12,incoming,T. Hall,40,1,dimensional miss,Rework,N
+QI-50295,WO-10386,ACT-506,2026-01-21,dock audit,N. Wu,43,0,,Pass,N
+QI-50296,WO-10385,ACT-506,2026-04-14,in-process,L. Greene,56,1,functional fail,Scrap,N
+QI-50297,WO-10627,ACT-506,2026-04-14,dock audit,L. Greene,16,0,,Pass,N
+QI-50298,WO-10078,SEN-118,2026-02-20,dock audit,T. Hall,19,0,,Pass,N
+QI-50299,WO-10512,SEN-118,2026-04-03,dock audit,C. Rivera,25,1,solder bridge,Use-as-is,N
+QI-50300,WO-10692,SEN-118,2026-05-14,incoming,D. Singh,50,2,,Rework,N
+QI-50301,WO-10387,COM-730,2026-04-08,final,T. Hall,20,0,,Pass,N
+QI-50302,WO-10430,SEN-118,2026-03-09,incoming,C. Rivera,15,0,,Pass,N
+QI-50303,WO-10237,RLY-220,2026-04-11,incoming,N. Wu,40,1,functional fail,Use-as-is,N
+QI-50304,WO-10090,COM-730,2026-01-31,in-process,T. Hall,29,1,label mismatch,Scrap,N
+QI-50305,WO-10206,RLY-220,2026-04-28,final,D. Singh,13,1,solder bridge,Rework,N
+QI-50306,WO-10276,ACT-506,2026-05-22,incoming,N. Wu,43,0,,Pass,N
+QI-50307,WO-10021,SEN-118,2026-02-23,incoming,D. Singh,10,0,,Pass,N
+QI-50308,WO-10005,PSU-155,2026-02-04,incoming,T. Hall,61,1,functional fail,Use-as-is,N
+QI-50309,WO-10294,COM-730,2026-07-08,incoming,C. Rivera,14,0,,Pass,N
+QI-50310,WO-10594,PSU-155,2026-01-25,dock audit,L. Greene,16,0,,Pass,N
+QI-50311,WO-10040,PSU-155,2026-07-12,incoming,C. Rivera,43,1,functional fail,Rework,N
+QI-50312,WO-10398,RLY-220,2026-03-06,in-process,T. Hall,32,3,solder bridge,Use-as-is,N
+QI-50313,WO-10120,PCA-410,2026-03-08,dock audit,N. Wu,63,1,functional fail,Rework,N
+QI-50314,WO-10386,ACT-506,2026-01-22,final,T. Hall,48,2,,Rework,N
+QI-50315,WO-10485,RLY-220,2026-03-30,final,C. Rivera,13,0,,Pass,N
+QI-50316,WO-10090,COM-730,2026-01-30,incoming,N. Wu,41,0,,Pass,N
+QI-50317,WO-10378,SEN-118,2026-07-08,in-process,N. Wu,30,1,torque drift,Use-as-is,N
+QI-50318,WO-10315,COM-730,2026-05-26,final,C. Rivera,23,0,,Pass,N
+QI-50319,WO-10271,PCA-410,2026-05-27,final,D. Singh,32,0,,Pass,N
+QI-50320,WO-10434,ACT-506,2026-03-10,final,C. Rivera,45,2,cosmetic finish,Rework,N
+QI-50321,WO-10452,COM-730,2026-02-18,final,N. Wu,23,0,,Pass,N
+QI-50322,WO-10692,SEN-118,2026-05-13,incoming,T. Hall,37,0,,Pass,N
+QI-50323,WO-10225,SEN-118,2026-05-17,incoming,D. Singh,30,0,,Pass,N
+QI-50324,WO-10540,COM-730,2026-04-18,in-process,L. Greene,8,0,,Pass,N
+QI-50325,WO-10254,RLY-220,2026-05-03,dock audit,T. Hall,21,0,,Pass,N
+QI-50326,WO-10192,PSU-155,2026-05-15,final,L. Greene,22,0,,Pass,N
+QI-50327,WO-10101,RLY-220,2026-03-05,final,L. Greene,31,0,,Pass,N
+QI-50328,WO-10192,PSU-155,2026-05-17,in-process,T. Hall,36,2,cosmetic finish,MRB review,Y
+QI-50329,WO-10709,COM-730,2026-02-19,incoming,L. Greene,8,0,,Pass,N
+QI-50330,WO-10113,ACT-506,2026-07-12,dock audit,T. Hall,35,4,label mismatch,MRB review,Y
+QI-50331,WO-10667,COM-730,2026-03-17,final,C. Rivera,24,0,,Pass,N
+QI-50332,WO-10149,SEN-118,2026-02-24,in-process,N. Wu,32,1,cosmetic finish,Rework,N
+QI-50333,WO-10683,COM-730,2026-07-09,incoming,N. Wu,37,0,,Pass,N
+QI-50334,WO-10034,SEN-118,2026-02-03,final,C. Rivera,18,0,,Pass,N
+QI-50335,WO-10219,RLY-220,2026-06-14,incoming,D. Singh,70,1,cosmetic finish,Rework,N
+QI-50336,WO-10425,PCA-410,2026-04-04,dock audit,L. Greene,45,0,,Pass,N
+QI-50337,WO-10104,COM-730,2026-04-19,dock audit,L. Greene,30,1,torque drift,MRB review,Y
+QI-50338,WO-10400,COM-730,2026-04-29,in-process,D. Singh,22,0,,Pass,N
+QI-50339,WO-10459,RLY-220,2026-05-11,in-process,C. Rivera,15,0,,Pass,N
+QI-50340,WO-10519,COM-730,2026-02-24,incoming,N. Wu,15,0,,Pass,N
+QI-50341,WO-10632,COM-730,2026-06-29,final,C. Rivera,52,0,,Pass,N
+QI-50342,WO-10266,RLY-220,2026-03-29,incoming,C. Rivera,14,0,,Pass,N
+QI-50343,WO-10195,ACT-506,2026-02-26,in-process,N. Wu,43,0,,Pass,N
+QI-50344,WO-10336,SEN-118,2026-01-26,dock audit,T. Hall,15,1,functional fail,Rework,N
+QI-50345,WO-10175,COM-730,2026-03-29,final,L. Greene,42,1,label mismatch,Scrap,N
+QI-50346,WO-10689,ACT-506,2026-03-08,in-process,C. Rivera,58,1,torque drift,Use-as-is,N
+QI-50347,WO-10469,COM-730,2026-04-20,final,L. Greene,71,0,,Pass,N
+QI-50348,WO-10709,COM-730,2026-02-16,in-process,C. Rivera,55,0,,Pass,N
+QI-50349,WO-10265,RLY-220,2026-07-14,final,L. Greene,31,0,,Pass,N
+QI-50350,WO-10489,PCA-410,2026-02-19,incoming,D. Singh,63,1,cosmetic finish,MRB review,Y
+QI-50351,WO-10575,RLY-220,2026-05-26,incoming,T. Hall,21,0,,Pass,N
+QI-50352,WO-10136,RLY-220,2026-05-19,dock audit,C. Rivera,70,3,label mismatch,Rework,N
+QI-50353,WO-10633,ACT-506,2026-06-17,in-process,C. Rivera,33,2,solder bridge,Rework,N
+QI-50354,WO-10421,SEN-118,2026-05-30,incoming,L. Greene,23,0,,Pass,N
+QI-50355,WO-10436,COM-730,2026-03-19,final,D. Singh,10,1,functional fail,Rework,N
+QI-50356,WO-10671,PCA-410,2026-05-30,in-process,N. Wu,65,2,torque drift,MRB review,Y
+QI-50357,WO-10557,COM-730,2026-04-30,final,T. Hall,11,0,,Pass,N
+QI-50358,WO-10557,COM-730,2026-04-27,incoming,L. Greene,17,0,,Pass,N
+QI-50359,WO-10059,SEN-118,2026-04-11,incoming,C. Rivera,15,0,,Pass,N
+QI-50360,WO-10668,RLY-220,2026-02-04,final,D. Singh,52,1,solder bridge,MRB review,Y
+QI-50361,WO-10521,ACT-506,2026-07-04,final,L. Greene,12,4,,Scrap,N
+QI-50362,WO-10157,SEN-118,2026-04-08,dock audit,D. Singh,12,1,dimensional miss,Rework,N
+QI-50363,WO-10284,PSU-155,2026-05-18,incoming,N. Wu,26,3,torque drift,Scrap,N
+QI-50364,WO-10640,COM-730,2026-03-23,final,T. Hall,33,0,,Pass,N
+QI-50365,WO-10425,PCA-410,2026-04-02,in-process,L. Greene,24,0,,Pass,N
+QI-50366,WO-10373,PSU-155,2026-01-27,incoming,C. Rivera,19,1,functional fail,Rework,N
+QI-50367,WO-10417,ACT-506,2026-03-15,in-process,L. Greene,70,3,solder bridge,Rework,N
+QI-50368,WO-10355,RLY-220,2026-03-11,dock audit,L. Greene,23,1,torque drift,Use-as-is,N
+QI-50369,WO-10150,SEN-118,2026-07-10,incoming,T. Hall,59,0,,Pass,N
+QI-50370,WO-10086,SEN-118,2026-03-31,final,T. Hall,24,1,label mismatch,Rework,N
+QI-50371,WO-10328,ACT-506,2026-05-22,final,D. Singh,16,1,dimensional miss,Rework,N
+QI-50372,WO-10519,COM-730,2026-02-25,incoming,L. Greene,20,0,,Pass,N
+QI-50373,WO-10677,RLY-220,2026-03-19,in-process,L. Greene,51,1,cosmetic finish,Use-as-is,N
+QI-50374,WO-10425,PCA-410,2026-03-29,dock audit,L. Greene,57,0,,Pass,N
+QI-50375,WO-10162,PSU-155,2026-06-18,final,D. Singh,36,1,dimensional miss,Rework,N
+QI-50376,WO-10704,COM-730,2026-02-08,incoming,T. Hall,18,0,,Pass,N
+QI-50377,WO-10606,ACT-506,2026-05-16,final,N. Wu,20,0,,Pass,N
+QI-50378,WO-10375,SEN-118,2026-03-14,final,N. Wu,46,2,dimensional miss,Rework,N
+QI-50379,WO-10685,PSU-155,2026-04-25,final,C. Rivera,20,1,torque drift,Rework,N
+QI-50380,WO-10435,COM-730,2026-05-18,in-process,C. Rivera,20,0,,Pass,N
+QI-50381,WO-10573,COM-730,2026-03-23,incoming,D. Singh,24,0,,Pass,N
+QI-50382,WO-10483,SEN-118,2026-04-22,in-process,N. Wu,53,2,torque drift,Rework,N
+QI-50383,WO-10303,RLY-220,2026-02-13,in-process,N. Wu,45,0,,Pass,N
+QI-50384,WO-10421,SEN-118,2026-05-31,final,C. Rivera,62,4,,Rework,N
+QI-50385,WO-10023,PCA-410,2026-03-03,final,L. Greene,42,0,,Pass,N
+QI-50386,WO-10370,PSU-155,2026-02-14,incoming,T. Hall,59,1,cosmetic finish,Scrap,N
+QI-50387,WO-10238,PSU-155,2026-01-14,dock audit,T. Hall,20,0,,Pass,N
+QI-50388,WO-10519,COM-730,2026-02-26,incoming,L. Greene,15,0,,Pass,N
+QI-50389,WO-10186,ACT-506,2026-02-18,in-process,C. Rivera,28,1,dimensional miss,Rework,N
+QI-50390,WO-10701,COM-730,2026-02-21,incoming,D. Singh,24,0,,Pass,N
+QI-50391,WO-10710,RLY-220,2026-05-17,incoming,D. Singh,38,0,,Pass,N
+QI-50392,WO-10643,PCA-410,2026-03-19,incoming,D. Singh,12,1,dimensional miss,Use-as-is,N
+QI-50393,WO-10708,PCA-410,2026-02-17,in-process,L. Greene,8,0,,Pass,N
+QI-50394,WO-10112,PSU-155,2026-04-14,dock audit,L. Greene,69,2,dimensional miss,Scrap,N
+QI-50395,WO-10336,SEN-118,2026-01-20,in-process,T. Hall,27,0,,Pass,N
+QI-50396,WO-10688,SEN-118,2026-05-11,incoming,C. Rivera,66,3,cosmetic finish,Rework,N
+QI-50397,WO-10061,SEN-118,2026-04-01,dock audit,T. Hall,65,2,solder bridge,Use-as-is,N
+QI-50398,WO-10465,ACT-506,2026-03-16,in-process,L. Greene,63,1,dimensional miss,MRB review,Y
+QI-50399,WO-10055,SEN-118,2026-03-02,in-process,T. Hall,67,0,,Pass,N
+QI-50400,WO-10030,PCA-410,2026-03-25,in-process,D. Singh,62,0,,Pass,N
+QI-50401,WO-10598,PSU-155,2026-03-04,incoming,L. Greene,47,0,,Pass,N
+QI-50402,WO-10661,PSU-155,2026-05-22,final,C. Rivera,27,0,,Pass,N
+QI-50403,WO-10179,PCA-410,2026-03-25,in-process,N. Wu,48,0,,Pass,N
+QI-50404,WO-10192,PSU-155,2026-05-13,incoming,T. Hall,29,2,functional fail,Use-as-is,N
+QI-50405,WO-10309,ACT-506,2026-06-10,in-process,N. Wu,33,0,,Pass,N
+QI-50406,WO-10528,COM-730,2026-05-05,final,D. Singh,47,0,,Pass,N
+QI-50407,WO-10624,PCA-410,2026-03-15,final,T. Hall,33,0,,Pass,N
+QI-50408,WO-10693,RLY-220,2026-04-01,in-process,D. Singh,52,2,dimensional miss,Scrap,N
+QI-50409,WO-10261,SEN-118,2026-05-06,in-process,C. Rivera,68,4,dimensional miss,Rework,N
+QI-50410,WO-10407,COM-730,2026-03-01,final,N. Wu,11,1,torque drift,Rework,N
+QI-50411,WO-10222,PSU-155,2026-05-21,dock audit,D. Singh,20,0,,Pass,N
+QI-50412,WO-10441,SEN-118,2026-07-14,final,N. Wu,16,0,,Pass,N
+QI-50413,WO-10456,COM-730,2026-07-03,final,T. Hall,24,0,,Pass,N
+QI-50414,WO-10007,PCA-410,2026-04-16,dock audit,N. Wu,30,0,,Pass,N
+QI-50415,WO-10660,PCA-410,2026-05-12,incoming,C. Rivera,48,0,,Pass,N
+QI-50416,WO-10238,PSU-155,2026-01-15,incoming,D. Singh,10,0,,Pass,N
+QI-50417,WO-10626,ACT-506,2026-07-06,incoming,T. Hall,49,2,torque drift,MRB review,Y
+QI-50418,WO-10067,PSU-155,2026-04-19,dock audit,C. Rivera,48,2,dimensional miss,Rework,N
+QI-50419,WO-10100,COM-730,2026-07-03,dock audit,L. Greene,10,0,,Pass,N
+QI-50420,WO-10486,SEN-118,2026-04-09,final,N. Wu,62,1,torque drift,MRB review,Y
+QI-50421,WO-10148,COM-730,2026-04-16,final,T. Hall,15,0,,Pass,N
+QI-50422,WO-10200,PCA-410,2026-06-23,final,N. Wu,24,0,,Pass,N
+QI-50423,WO-10608,PSU-155,2026-02-21,final,T. Hall,8,0,,Pass,N
+QI-50424,WO-10244,COM-730,2026-02-17,in-process,T. Hall,44,1,solder bridge,Rework,N
+QI-50425,WO-10332,PCA-410,2026-04-14,in-process,D. Singh,66,1,dimensional miss,MRB review,Y
+QI-50426,WO-10383,COM-730,2026-01-31,in-process,D. Singh,54,1,label mismatch,Rework,N
+QI-50427,WO-10647,PCA-410,2026-02-28,dock audit,L. Greene,9,0,,Pass,N
+QI-50428,WO-10040,PSU-155,2026-07-13,in-process,T. Hall,56,1,solder bridge,Rework,N
+QI-50429,WO-10639,ACT-506,2026-04-05,dock audit,L. Greene,31,0,,Pass,N
+QI-50430,WO-10132,ACT-506,2026-07-13,dock audit,T. Hall,52,2,solder bridge,Rework,N
+QI-50431,WO-10276,ACT-506,2026-05-21,in-process,C. Rivera,23,0,,Pass,N
+QI-50432,WO-10107,RLY-220,2026-05-27,incoming,T. Hall,36,0,,Pass,N
+QI-50433,WO-10340,COM-730,2026-06-05,in-process,T. Hall,34,2,torque drift,Use-as-is,N
+QI-50434,WO-10514,PSU-155,2026-05-05,dock audit,N. Wu,13,1,dimensional miss,Rework,N
+QI-50435,WO-10013,PCA-410,2026-02-04,in-process,T. Hall,10,0,,Pass,N
+QI-50436,WO-10515,PSU-155,2026-07-02,in-process,L. Greene,11,0,,Pass,N
+QI-50437,WO-10682,RLY-220,2026-07-02,in-process,L. Greene,71,2,label mismatch,Rework,N
+QI-50438,WO-10202,PCA-410,2026-07-05,incoming,D. Singh,34,1,functional fail,Rework,N
+QI-50439,WO-10465,ACT-506,2026-03-12,final,C. Rivera,26,1,label mismatch,MRB review,Y
+QI-50440,WO-10525,PCA-410,2026-03-02,dock audit,N. Wu,18,0,,Pass,N
+QI-50441,WO-10474,PCA-410,2026-04-28,final,T. Hall,20,0,,Pass,N
+QI-50442,WO-10062,ACT-506,2026-04-09,dock audit,C. Rivera,17,0,,Pass,N
+QI-50443,WO-10613,RLY-220,2026-04-02,final,N. Wu,60,0,,Pass,N
+QI-50444,WO-10065,ACT-506,2026-01-17,incoming,D. Singh,67,3,solder bridge,Use-as-is,N
+QI-50445,WO-10579,SEN-118,2026-04-21,final,N. Wu,58,3,solder bridge,Scrap,N
+QI-50446,WO-10708,PCA-410,2026-02-17,incoming,T. Hall,46,0,,Pass,N
+QI-50447,WO-10357,SEN-118,2026-04-14,final,L. Greene,45,0,,Pass,N
+QI-50448,WO-10152,COM-730,2026-07-06,in-process,N. Wu,33,2,,Scrap,N
+QI-50449,WO-10335,PCA-410,2026-06-25,incoming,L. Greene,27,0,,Pass,N
+QI-50450,WO-10319,SEN-118,2026-03-02,dock audit,N. Wu,13,1,torque drift,Scrap,N
+QI-50451,WO-10240,PSU-155,2026-02-04,in-process,C. Rivera,14,0,,Pass,N
+QI-50452,WO-10068,PCA-410,2026-06-09,in-process,T. Hall,39,0,,Pass,N
+QI-50453,WO-10544,PCA-410,2026-04-07,incoming,D. Singh,36,0,,Pass,N
+QI-50454,WO-10627,ACT-506,2026-04-12,in-process,N. Wu,17,1,dimensional miss,Scrap,N
+QI-50455,WO-10671,PCA-410,2026-06-02,in-process,C. Rivera,55,0,,Pass,N
+QI-50456,WO-10584,PSU-155,2026-03-20,in-process,L. Greene,29,0,,Pass,N
+QI-50457,WO-10093,PCA-410,2026-02-28,final,C. Rivera,17,0,,Pass,N
+QI-50458,WO-10699,PCA-410,2026-04-22,incoming,N. Wu,56,1,solder bridge,MRB review,Y
+QI-50459,WO-10466,COM-730,2026-02-17,final,N. Wu,49,1,label mismatch,MRB review,Y
+QI-50460,WO-10615,SEN-118,2026-02-17,in-process,C. Rivera,47,4,torque drift,Use-as-is,N
+QI-50461,WO-10183,PCA-410,2026-05-20,in-process,T. Hall,30,0,,Pass,N
+QI-50462,WO-10024,PCA-410,2026-05-25,final,D. Singh,17,0,,Pass,N
+QI-50463,WO-10188,RLY-220,2026-01-30,incoming,L. Greene,33,1,cosmetic finish,Rework,N
+QI-50464,WO-10520,RLY-220,2026-02-12,in-process,C. Rivera,26,1,torque drift,MRB review,Y
+QI-50465,WO-10512,SEN-118,2026-04-05,in-process,T. Hall,38,1,cosmetic finish,Rework,N
+QI-50466,WO-10600,PSU-155,2026-04-29,incoming,T. Hall,44,2,solder bridge,MRB review,Y
+QI-50467,WO-10655,ACT-506,2026-07-08,dock audit,T. Hall,44,2,functional fail,Rework,N
+QI-50468,WO-10620,ACT-506,2026-05-14,final,N. Wu,18,0,,Pass,N
+QI-50469,WO-10594,PSU-155,2026-01-23,dock audit,L. Greene,50,1,torque drift,Scrap,N
+QI-50470,WO-10546,SEN-118,2026-03-13,final,D. Singh,16,0,,Pass,N
+QI-50471,WO-10126,COM-730,2026-04-30,in-process,N. Wu,8,0,,Pass,N
+QI-50472,WO-10176,RLY-220,2026-06-14,dock audit,L. Greene,19,0,,Pass,N
+QI-50473,WO-10506,COM-730,2026-05-05,final,L. Greene,10,0,,Pass,N
+QI-50474,WO-10239,PSU-155,2026-03-12,final,N. Wu,20,1,torque drift,MRB review,Y
+QI-50475,WO-10482,RLY-220,2026-04-21,incoming,C. Rivera,45,1,dimensional miss,MRB review,Y
+QI-50476,WO-10025,SEN-118,2026-03-13,in-process,T. Hall,54,0,,Pass,N
+QI-50477,WO-10446,PCA-410,2026-05-15,dock audit,C. Rivera,8,0,,Pass,N
+QI-50478,WO-10311,COM-730,2026-04-24,final,L. Greene,9,0,,Pass,N
+QI-50479,WO-10017,ACT-506,2026-04-14,incoming,D. Singh,63,2,solder bridge,Scrap,N
+QI-50480,WO-10667,COM-730,2026-03-18,dock audit,T. Hall,9,0,,Pass,N
+QI-50481,WO-10664,COM-730,2026-06-21,dock audit,C. Rivera,18,0,,Pass,N
+QI-50482,WO-10285,PCA-410,2026-03-24,dock audit,N. Wu,36,1,label mismatch,MRB review,Y
+QI-50483,WO-10468,PSU-155,2026-07-07,in-process,D. Singh,31,2,cosmetic finish,Use-as-is,N
+QI-50484,WO-10425,PCA-410,2026-04-02,in-process,D. Singh,23,0,,Pass,N
+QI-50485,WO-10290,SEN-118,2026-07-04,final,C. Rivera,18,4,label mismatch,Use-as-is,N
+QI-50486,WO-10228,RLY-220,2026-02-26,incoming,D. Singh,11,1,solder bridge,Rework,N
+QI-50487,WO-10068,PCA-410,2026-06-09,in-process,D. Singh,20,1,torque drift,Rework,N
+QI-50488,WO-10346,COM-730,2026-02-13,in-process,D. Singh,56,1,label mismatch,Rework,N
+QI-50489,WO-10023,PCA-410,2026-03-03,incoming,N. Wu,18,0,,Pass,N
+QI-50490,WO-10638,ACT-506,2026-05-30,in-process,C. Rivera,33,5,functional fail,Scrap,N
+QI-50491,WO-10060,SEN-118,2026-05-21,incoming,T. Hall,25,0,,Pass,N
+QI-50492,WO-10017,ACT-506,2026-04-12,dock audit,L. Greene,21,1,label mismatch,Use-as-is,N
+QI-50493,WO-10527,RLY-220,2026-07-08,dock audit,N. Wu,13,0,,Pass,N
+QI-50494,WO-10687,PSU-155,2026-05-10,in-process,N. Wu,58,3,cosmetic finish,Rework,N
+QI-50495,WO-10305,PCA-410,2026-05-18,final,L. Greene,11,1,dimensional miss,Rework,N
+QI-50496,WO-10155,PCA-410,2026-04-01,in-process,T. Hall,14,0,,Pass,N
+QI-50497,WO-10477,RLY-220,2026-02-17,in-process,N. Wu,34,1,,Use-as-is,N
+QI-50498,WO-10344,PCA-410,2026-02-27,incoming,C. Rivera,12,0,,Pass,N
+QI-50499,WO-10590,COM-730,2026-03-22,dock audit,L. Greene,40,0,,Pass,N
+QI-50500,WO-10079,RLY-220,2026-04-03,incoming,N. Wu,13,0,,Pass,N
+QI-50501,WO-10461,SEN-118,2026-03-17,incoming,D. Singh,10,0,,Pass,N
+QI-50502,WO-10386,ACT-506,2026-01-21,in-process,C. Rivera,40,6,solder bridge,Rework,N
+QI-50503,WO-10551,PCA-410,2026-04-05,in-process,L. Greene,29,0,,Pass,N
+QI-50504,WO-10671,PCA-410,2026-05-31,in-process,D. Singh,15,0,,Pass,N
+QI-50505,WO-10100,COM-730,2026-07-03,in-process,D. Singh,34,0,,Pass,N
+QI-50506,WO-10160,PCA-410,2026-04-30,incoming,D. Singh,20,0,,Pass,N
+QI-50507,WO-10654,ACT-506,2026-01-23,incoming,L. Greene,34,3,label mismatch,MRB review,Y
+QI-50508,WO-10417,ACT-506,2026-03-13,in-process,T. Hall,8,0,,Pass,N
+QI-50509,WO-10701,COM-730,2026-02-17,dock audit,D. Singh,51,3,functional fail,Scrap,N
+QI-50510,WO-10215,COM-730,2026-04-21,final,N. Wu,8,1,dimensional miss,Rework,N
+QI-50511,WO-10399,PSU-155,2026-06-11,final,N. Wu,50,1,cosmetic finish,Use-as-is,N
+QI-50512,WO-10652,ACT-506,2026-02-05,final,C. Rivera,23,1,label mismatch,Use-as-is,N
+QI-50513,WO-10067,PSU-155,2026-04-16,dock audit,D. Singh,58,2,solder bridge,Use-as-is,N
+QI-50514,WO-10458,RLY-220,2026-03-12,incoming,T. Hall,27,0,,Pass,N
+QI-50515,WO-10426,SEN-118,2026-05-02,dock audit,C. Rivera,26,1,label mismatch,Use-as-is,N
+QI-50516,WO-10172,COM-730,2026-03-25,dock audit,T. Hall,13,0,,Pass,N
+QI-50517,WO-10316,SEN-118,2026-02-22,in-process,L. Greene,25,2,functional fail,MRB review,Y
+QI-50518,WO-10400,COM-730,2026-04-30,in-process,D. Singh,12,0,,Pass,N
+QI-50519,WO-10187,ACT-506,2026-05-25,in-process,C. Rivera,26,0,,Pass,N
+QI-50520,WO-10268,RLY-220,2026-06-15,in-process,N. Wu,69,1,label mismatch,Rework,N
+QI-50521,WO-10425,PCA-410,2026-03-30,incoming,T. Hall,47,1,torque drift,MRB review,Y
+QI-50522,WO-10632,COM-730,2026-06-27,final,C. Rivera,67,4,label mismatch,Rework,N
+QI-50523,WO-10010,PSU-155,2026-05-27,dock audit,N. Wu,67,2,label mismatch,Rework,N
+QI-50524,WO-10337,ACT-506,2026-05-14,incoming,L. Greene,26,0,,Pass,N
+QI-50525,WO-10539,RLY-220,2026-03-28,in-process,N. Wu,52,0,,Pass,N
+QI-50526,WO-10238,PSU-155,2026-01-18,in-process,L. Greene,17,0,,Pass,N
+QI-50527,WO-10561,PCA-410,2026-07-01,incoming,N. Wu,9,0,,Pass,N
+QI-50528,WO-10530,RLY-220,2026-01-15,final,T. Hall,34,0,,Pass,N
+QI-50529,WO-10485,RLY-220,2026-04-05,final,T. Hall,18,0,,Pass,N
+QI-50530,WO-10588,RLY-220,2026-04-13,in-process,L. Greene,44,0,,Pass,N
+QI-50531,WO-10492,ACT-506,2026-04-26,in-process,C. Rivera,19,1,torque drift,Scrap,N
+QI-50532,WO-10399,PSU-155,2026-06-11,dock audit,T. Hall,49,0,,Pass,N
+QI-50533,WO-10319,SEN-118,2026-03-02,in-process,D. Singh,20,0,,Pass,N
+QI-50534,WO-10171,PSU-155,2026-06-25,incoming,D. Singh,68,1,torque drift,Rework,N
+QI-50535,WO-10106,RLY-220,2026-06-09,dock audit,N. Wu,9,0,,Pass,N
+QI-50536,WO-10216,SEN-118,2026-01-25,in-process,D. Singh,24,1,functional fail,Rework,N
+QI-50537,WO-10709,COM-730,2026-02-18,final,D. Singh,58,1,cosmetic finish,Rework,N
+QI-50538,WO-10173,COM-730,2026-02-17,in-process,N. Wu,16,0,,Pass,N
+QI-50539,WO-10664,COM-730,2026-06-22,final,T. Hall,44,0,,Pass,N
+QI-50540,WO-10425,PCA-410,2026-03-29,incoming,C. Rivera,13,0,,Pass,N
+QI-50541,WO-10682,RLY-220,2026-07-02,final,T. Hall,19,0,,Pass,N
+QI-50542,WO-10555,SEN-118,2026-03-03,in-process,D. Singh,53,3,torque drift,MRB review,Y
+QI-50543,WO-10379,PCA-410,2026-05-12,dock audit,C. Rivera,61,0,,Pass,N
+QI-50544,WO-10384,COM-730,2026-06-11,in-process,L. Greene,40,0,,Pass,N
+QI-50545,WO-10143,PCA-410,2026-05-12,dock audit,L. Greene,17,1,,Rework,N
+QI-50546,WO-10563,ACT-506,2026-01-30,incoming,D. Singh,47,3,solder bridge,Rework,N
+QI-50547,WO-10234,SEN-118,2026-04-28,incoming,L. Greene,68,1,dimensional miss,Rework,N
+QI-50548,WO-10106,RLY-220,2026-06-10,in-process,C. Rivera,10,1,solder bridge,MRB review,Y
+QI-50549,WO-10454,PSU-155,2026-05-01,in-process,C. Rivera,13,0,,Pass,N
+QI-50550,WO-10673,ACT-506,2026-05-13,dock audit,T. Hall,10,0,,Pass,N
+QI-50551,WO-10674,RLY-220,2026-07-07,in-process,D. Singh,18,1,solder bridge,Rework,N
+QI-50552,WO-10522,COM-730,2026-04-16,dock audit,L. Greene,14,0,,Pass,N
+QI-50553,WO-10391,PSU-155,2026-04-03,final,L. Greene,9,0,,Pass,N
+QI-50554,WO-10383,COM-730,2026-02-01,incoming,N. Wu,69,1,dimensional miss,Rework,N
+QI-50555,WO-10116,SEN-118,2026-02-10,incoming,L. Greene,52,0,,Pass,N
+QI-50556,WO-10525,PCA-410,2026-03-04,incoming,L. Greene,63,2,torque drift,MRB review,Y
+QI-50557,WO-10484,PSU-155,2026-02-23,in-process,C. Rivera,20,1,,Rework,N
+QI-50558,WO-10681,PCA-410,2026-06-20,final,T. Hall,16,0,,Pass,N
+QI-50559,WO-10475,COM-730,2026-03-24,incoming,T. Hall,60,0,,Pass,N
+QI-50560,WO-10503,COM-730,2026-02-10,incoming,L. Greene,21,1,functional fail,Scrap,N
+QI-50561,WO-10186,ACT-506,2026-02-21,final,L. Greene,30,1,torque drift,MRB review,Y
+QI-50562,WO-10479,PCA-410,2026-05-01,dock audit,C. Rivera,34,0,,Pass,N
+QI-50563,WO-10331,RLY-220,2026-05-14,in-process,L. Greene,24,1,cosmetic finish,MRB review,Y
+QI-50564,WO-10472,SEN-118,2026-05-11,dock audit,N. Wu,10,0,,Pass,N
+QI-50565,WO-10482,RLY-220,2026-04-20,in-process,N. Wu,31,0,,Pass,N
+QI-50566,WO-10404,PSU-155,2026-04-14,incoming,L. Greene,28,1,cosmetic finish,Use-as-is,N
+QI-50567,WO-10674,RLY-220,2026-07-11,dock audit,C. Rivera,47,0,,Pass,N
+QI-50568,WO-10698,RLY-220,2026-06-21,in-process,T. Hall,17,0,,Pass,N
+QI-50569,WO-10056,PSU-155,2026-06-26,incoming,T. Hall,43,1,functional fail,Rework,N
+QI-50570,WO-10554,RLY-220,2026-03-18,incoming,N. Wu,10,0,,Pass,N
+QI-50571,WO-10445,PSU-155,2026-03-11,incoming,C. Rivera,39,2,label mismatch,Rework,N
+QI-50572,WO-10614,COM-730,2026-01-28,dock audit,C. Rivera,19,0,,Pass,N
+QI-50573,WO-10222,PSU-155,2026-05-27,dock audit,L. Greene,41,0,,Pass,N
+QI-50574,WO-10285,PCA-410,2026-03-22,in-process,T. Hall,12,0,,Pass,N
+QI-50575,WO-10110,RLY-220,2026-04-14,in-process,T. Hall,18,1,cosmetic finish,Scrap,N
+QI-50576,WO-10457,RLY-220,2026-04-22,dock audit,D. Singh,21,1,solder bridge,MRB review,Y
+QI-50577,WO-10341,COM-730,2026-07-11,final,D. Singh,27,0,,Pass,N
+QI-50578,WO-10274,COM-730,2026-06-10,in-process,T. Hall,11,0,,Pass,N
+QI-50579,WO-10628,COM-730,2026-05-30,in-process,D. Singh,20,0,,Pass,N
+QI-50580,WO-10459,RLY-220,2026-05-12,final,C. Rivera,11,0,,Pass,N
+QI-50581,WO-10451,PSU-155,2026-06-30,dock audit,C. Rivera,18,0,,Pass,N
+QI-50582,WO-10657,RLY-220,2026-06-03,in-process,L. Greene,24,0,,Pass,N
+QI-50583,WO-10184,COM-730,2026-02-26,incoming,D. Singh,64,1,label mismatch,Rework,N
+QI-50584,WO-10616,SEN-118,2026-04-05,dock audit,C. Rivera,12,0,,Pass,N
+QI-50585,WO-10191,RLY-220,2026-01-15,incoming,N. Wu,29,3,label mismatch,Rework,N
+QI-50586,WO-10574,PCA-410,2026-06-01,incoming,D. Singh,8,0,,Pass,N
+QI-50587,WO-10455,PSU-155,2026-02-06,incoming,D. Singh,38,0,,Pass,N
+QI-50588,WO-10185,SEN-118,2026-03-11,final,L. Greene,53,0,,Pass,N
+QI-50589,WO-10313,PCA-410,2026-05-29,in-process,L. Greene,52,0,,Pass,N
+QI-50590,WO-10162,PSU-155,2026-06-18,in-process,T. Hall,24,0,,Pass,N
+QI-50591,WO-10680,PCA-410,2026-05-28,incoming,N. Wu,11,1,functional fail,Rework,N
+QI-50592,WO-10701,COM-730,2026-02-20,incoming,L. Greene,61,0,,Pass,N
+QI-50593,WO-10181,PSU-155,2026-03-16,in-process,D. Singh,40,0,,Pass,N
+QI-50594,WO-10093,PCA-410,2026-02-28,in-process,L. Greene,21,0,,Pass,N
+QI-50595,WO-10569,ACT-506,2026-05-06,incoming,D. Singh,25,0,,Pass,N
+QI-50596,WO-10486,SEN-118,2026-04-04,final,T. Hall,12,0,,Pass,N
+QI-50597,WO-10514,PSU-155,2026-05-04,in-process,T. Hall,43,0,,Pass,N
+QI-50598,WO-10449,ACT-506,2026-01-29,final,D. Singh,55,2,label mismatch,Scrap,N
+QI-50599,WO-10606,ACT-506,2026-05-15,in-process,N. Wu,60,1,cosmetic finish,Rework,N
+QI-50600,WO-10562,PSU-155,2026-03-01,incoming,L. Greene,17,1,functional fail,Scrap,N
+QI-50601,WO-10096,PSU-155,2026-07-13,dock audit,T. Hall,63,2,dimensional miss,Scrap,N
+QI-50602,WO-10407,COM-730,2026-03-01,in-process,L. Greene,19,1,dimensional miss,Rework,N
+QI-50603,WO-10690,SEN-118,2026-03-27,in-process,C. Rivera,32,4,solder bridge,Use-as-is,N
+QI-50604,WO-10674,RLY-220,2026-07-11,in-process,N. Wu,20,1,label mismatch,Scrap,N
+QI-50605,WO-10362,RLY-220,2026-04-11,incoming,L. Greene,14,0,,Pass,N
+QI-50606,WO-10072,PSU-155,2026-03-21,dock audit,C. Rivera,12,0,,Pass,N
+QI-50607,WO-10019,PCA-410,2026-04-13,final,T. Hall,21,1,cosmetic finish,Rework,N
+QI-50608,WO-10260,ACT-506,2026-05-22,in-process,C. Rivera,8,0,,Pass,N
+QI-50609,WO-10696,PCA-410,2026-03-27,in-process,C. Rivera,36,0,,Pass,N
+QI-50610,WO-10695,COM-730,2026-06-14,in-process,D. Singh,47,0,,Pass,N
+QI-50611,WO-10574,PCA-410,2026-06-03,dock audit,C. Rivera,71,0,,Pass,N
+QI-50612,WO-10622,SEN-118,2026-03-19,incoming,L. Greene,65,1,label mismatch,MRB review,Y
+QI-50613,WO-10520,RLY-220,2026-02-09,incoming,L. Greene,29,2,torque drift,MRB review,Y
+QI-50614,WO-10446,PCA-410,2026-05-15,dock audit,C. Rivera,23,0,,Pass,N
+QI-50615,WO-10213,COM-730,2026-07-02,final,N. Wu,32,0,,Pass,N
+QI-50616,WO-10244,COM-730,2026-02-17,final,D. Singh,23,1,label mismatch,Rework,N
+QI-50617,WO-10585,SEN-118,2026-05-15,in-process,D. Singh,27,0,,Pass,N
+QI-50618,WO-10338,PSU-155,2026-04-06,in-process,T. Hall,16,0,,Pass,N
+QI-50619,WO-10181,PSU-155,2026-03-21,dock audit,T. Hall,39,1,dimensional miss,Rework,N
+QI-50620,WO-10517,PSU-155,2026-02-28,in-process,C. Rivera,49,1,solder bridge,Rework,N
+QI-50621,WO-10656,ACT-506,2026-05-12,in-process,D. Singh,27,0,,Pass,N
+QI-50622,WO-10211,RLY-220,2026-06-07,in-process,L. Greene,30,1,torque drift,MRB review,Y
+QI-50623,WO-10435,COM-730,2026-05-18,dock audit,D. Singh,31,1,solder bridge,Rework,N
+QI-50624,WO-10503,COM-730,2026-02-13,incoming,N. Wu,23,0,,Pass,N
+QI-50625,WO-10469,COM-730,2026-04-20,dock audit,C. Rivera,47,0,,Pass,N
+QI-50626,WO-10323,PCA-410,2026-05-18,incoming,T. Hall,48,3,functional fail,Scrap,N
+QI-50627,WO-10170,PSU-155,2026-02-14,incoming,D. Singh,17,0,,Pass,N
+QI-50628,WO-10571,PCA-410,2026-03-12,in-process,C. Rivera,18,1,dimensional miss,Scrap,N
+QI-50629,WO-10388,PSU-155,2026-06-10,final,D. Singh,24,1,label mismatch,MRB review,Y
+QI-50630,WO-10386,ACT-506,2026-01-19,final,T. Hall,56,0,,Pass,N
+QI-50631,WO-10494,RLY-220,2026-03-26,final,T. Hall,16,0,,Pass,N
+QI-50632,WO-10578,ACT-506,2026-04-15,dock audit,L. Greene,49,2,cosmetic finish,Rework,N
+QI-50633,WO-10570,PSU-155,2026-02-17,incoming,D. Singh,31,1,dimensional miss,Use-as-is,N
+QI-50634,WO-10111,PCA-410,2026-06-18,final,L. Greene,27,0,,Pass,N
+QI-50635,WO-10243,COM-730,2026-03-24,in-process,T. Hall,22,1,torque drift,Rework,N
+QI-50636,WO-10406,PCA-410,2026-06-11,final,N. Wu,62,0,,Pass,N
+QI-50637,WO-10533,COM-730,2026-07-03,dock audit,D. Singh,35,1,dimensional miss,Use-as-is,N
+QI-50638,WO-10273,ACT-506,2026-03-02,incoming,D. Singh,41,3,dimensional miss,Rework,N
+QI-50639,WO-10691,SEN-118,2026-04-29,final,N. Wu,30,1,solder bridge,Scrap,N
+QI-50640,WO-10272,COM-730,2026-06-07,dock audit,C. Rivera,12,0,,Pass,N
+QI-50641,WO-10116,SEN-118,2026-02-13,incoming,T. Hall,25,1,cosmetic finish,Use-as-is,N
+QI-50642,WO-10288,RLY-220,2026-01-13,dock audit,N. Wu,8,0,,Pass,N
+QI-50643,WO-10477,RLY-220,2026-02-18,incoming,L. Greene,47,3,torque drift,Rework,N
+QI-50644,WO-10615,SEN-118,2026-02-17,incoming,D. Singh,64,0,,Pass,N
+QI-50645,WO-10430,SEN-118,2026-03-09,in-process,C. Rivera,18,3,solder bridge,Rework,N
+QI-50646,WO-10376,SEN-118,2026-03-05,in-process,L. Greene,61,0,,Pass,N
+QI-50647,WO-10376,SEN-118,2026-03-05,final,C. Rivera,48,4,label mismatch,MRB review,Y
+QI-50648,WO-10044,COM-730,2026-05-18,dock audit,D. Singh,16,1,label mismatch,Rework,N
+QI-50649,WO-10580,SEN-118,2026-07-05,incoming,L. Greene,12,2,functional fail,Rework,N
+QI-50650,WO-10145,COM-730,2026-05-23,final,T. Hall,26,0,,Pass,N
+QI-50651,WO-10441,SEN-118,2026-07-15,dock audit,C. Rivera,9,0,,Pass,N
+QI-50652,WO-10303,RLY-220,2026-02-13,in-process,C. Rivera,17,1,cosmetic finish,MRB review,Y
+QI-50653,WO-10231,SEN-118,2026-03-27,dock audit,D. Singh,57,4,label mismatch,Rework,N
+QI-50654,WO-10234,SEN-118,2026-05-01,dock audit,D. Singh,69,1,cosmetic finish,Use-as-is,N
+QI-50655,WO-10507,COM-730,2026-04-03,in-process,D. Singh,34,1,dimensional miss,Rework,N
+QI-50656,WO-10302,SEN-118,2026-02-04,incoming,D. Singh,46,2,functional fail,Use-as-is,N
+QI-50657,WO-10535,PSU-155,2026-01-19,dock audit,C. Rivera,43,2,functional fail,Rework,N
+QI-50658,WO-10568,RLY-220,2026-03-21,dock audit,D. Singh,28,0,,Pass,N
+QI-50659,WO-10438,SEN-118,2026-04-24,in-process,N. Wu,9,0,,Pass,N
+QI-50660,WO-10204,COM-730,2026-04-19,dock audit,L. Greene,69,3,label mismatch,MRB review,Y
+QI-50661,WO-10275,PCA-410,2026-06-07,incoming,C. Rivera,21,1,solder bridge,Scrap,N
+QI-50662,WO-10326,PCA-410,2026-05-23,incoming,D. Singh,63,0,,Pass,N
+QI-50663,WO-10187,ACT-506,2026-05-25,in-process,C. Rivera,15,0,,Pass,N
+QI-50664,WO-10419,RLY-220,2026-04-11,in-process,N. Wu,54,1,torque drift,Use-as-is,N
+QI-50665,WO-10177,RLY-220,2026-05-14,in-process,N. Wu,9,0,,Pass,N
+QI-50666,WO-10501,SEN-118,2026-06-12,dock audit,D. Singh,21,0,,Pass,N
+QI-50667,WO-10681,PCA-410,2026-06-17,dock audit,N. Wu,24,1,functional fail,Rework,N
+QI-50668,WO-10436,COM-730,2026-03-16,incoming,T. Hall,24,1,,Rework,N
+QI-50669,WO-10351,PCA-410,2026-05-13,dock audit,C. Rivera,18,0,,Pass,N
+QI-50670,WO-10015,SEN-118,2026-06-28,dock audit,D. Singh,50,3,torque drift,Scrap,N
+QI-50671,WO-10715,ACT-506,2026-07-13,dock audit,N. Wu,31,0,,Pass,N
+QI-50672,WO-10001,RLY-220,2026-04-18,incoming,C. Rivera,11,1,functional fail,MRB review,Y
+QI-50673,WO-10589,PSU-155,2026-04-16,dock audit,C. Rivera,38,2,solder bridge,Rework,N
+QI-50674,WO-10137,ACT-506,2026-03-17,final,D. Singh,55,3,solder bridge,Rework,N
+QI-50675,WO-10068,PCA-410,2026-06-07,incoming,D. Singh,16,0,,Pass,N
+QI-50676,WO-10235,COM-730,2026-01-28,in-process,L. Greene,17,0,,Pass,N
+QI-50677,WO-10706,RLY-220,2026-07-05,incoming,D. Singh,56,2,solder bridge,Rework,N
+QI-50678,WO-10470,ACT-506,2026-04-22,in-process,D. Singh,18,5,solder bridge,MRB review,Y
+QI-50679,WO-10546,SEN-118,2026-03-08,dock audit,L. Greene,66,0,,Pass,N
+QI-50680,WO-10544,PCA-410,2026-04-07,incoming,L. Greene,34,0,,Pass,N
+QI-50681,WO-10046,SEN-118,2026-03-08,dock audit,N. Wu,44,2,functional fail,Rework,N
+QI-50682,WO-10510,SEN-118,2026-01-16,in-process,D. Singh,10,2,functional fail,Rework,N
+QI-50683,WO-10639,ACT-506,2026-04-05,dock audit,N. Wu,30,1,torque drift,Rework,N
+QI-50684,WO-10147,ACT-506,2026-06-24,final,T. Hall,54,3,label mismatch,Use-as-is,N
+QI-50685,WO-10232,RLY-220,2026-01-22,final,T. Hall,16,0,,Pass,N
+QI-50686,WO-10258,ACT-506,2026-06-07,dock audit,D. Singh,11,2,functional fail,Rework,N
+QI-50687,WO-10655,ACT-506,2026-07-13,final,N. Wu,39,0,,Pass,N
+QI-50688,WO-10279,PSU-155,2026-04-19,final,N. Wu,8,0,,Pass,N
+QI-50689,WO-10443,SEN-118,2026-03-28,in-process,C. Rivera,27,1,cosmetic finish,MRB review,Y
+QI-50690,WO-10428,RLY-220,2026-04-21,final,C. Rivera,34,0,,Pass,N
+QI-50691,WO-10584,PSU-155,2026-03-17,incoming,D. Singh,39,0,,Pass,N
+QI-50692,WO-10077,SEN-118,2026-05-23,dock audit,N. Wu,20,2,cosmetic finish,Use-as-is,N
+QI-50693,WO-10685,PSU-155,2026-04-28,incoming,C. Rivera,42,0,,Pass,N
+QI-50694,WO-10444,COM-730,2026-02-26,incoming,T. Hall,39,1,dimensional miss,Rework,N
+QI-50695,WO-10029,ACT-506,2026-05-19,dock audit,C. Rivera,12,1,dimensional miss,Rework,N
+QI-50696,WO-10599,PSU-155,2026-05-21,incoming,L. Greene,23,0,,Pass,N
+QI-50697,WO-10301,RLY-220,2026-06-30,final,L. Greene,59,1,functional fail,Rework,N
+QI-50698,WO-10427,ACT-506,2026-07-03,final,L. Greene,42,2,functional fail,Use-as-is,N
+QI-50699,WO-10299,PSU-155,2026-03-24,incoming,L. Greene,18,0,,Pass,N
+QI-50700,WO-10257,PSU-155,2026-05-18,final,N. Wu,44,1,dimensional miss,Rework,N
+QI-50701,WO-10048,PSU-155,2026-05-07,in-process,C. Rivera,24,1,cosmetic finish,Rework,N
+QI-50702,WO-10315,COM-730,2026-05-31,dock audit,C. Rivera,68,1,dimensional miss,MRB review,Y
+QI-50703,WO-10345,COM-730,2026-06-04,in-process,N. Wu,25,1,torque drift,Rework,N
+QI-50704,WO-10495,SEN-118,2026-02-08,dock audit,C. Rivera,53,0,,Pass,N
+QI-50705,WO-10653,PCA-410,2026-06-29,incoming,T. Hall,69,1,functional fail,Scrap,N
+QI-50706,WO-10444,COM-730,2026-02-26,final,C. Rivera,71,0,,Pass,N
+QI-50707,WO-10195,ACT-506,2026-02-27,dock audit,D. Singh,48,1,dimensional miss,Rework,N
+QI-50708,WO-10080,PSU-155,2026-01-16,in-process,T. Hall,52,0,,Pass,N
+QI-50709,WO-10072,PSU-155,2026-03-20,incoming,T. Hall,13,0,,Pass,N
+QI-50710,WO-10398,RLY-220,2026-03-08,in-process,D. Singh,69,1,label mismatch,Rework,N
+QI-50711,WO-10610,RLY-220,2026-03-04,final,D. Singh,10,0,,Pass,N
+QI-50712,WO-10162,PSU-155,2026-06-21,in-process,D. Singh,37,1,torque drift,Rework,N
+QI-50713,WO-10378,SEN-118,2026-07-10,incoming,N. Wu,50,4,functional fail,Use-as-is,N
+QI-50714,WO-10538,ACT-506,2026-03-20,in-process,D. Singh,45,0,,Pass,N
+QI-50715,WO-10191,RLY-220,2026-01-20,final,C. Rivera,27,0,,Pass,N
+QI-50716,WO-10181,PSU-155,2026-03-21,final,D. Singh,43,1,functional fail,Use-as-is,N
+QI-50717,WO-10302,SEN-118,2026-02-08,incoming,N. Wu,40,1,solder bridge,Scrap,N
+QI-50718,WO-10569,ACT-506,2026-05-07,dock audit,T. Hall,30,2,torque drift,MRB review,Y
+QI-50719,WO-10541,PSU-155,2026-07-12,incoming,C. Rivera,40,1,cosmetic finish,MRB review,Y
+QI-50720,WO-10532,SEN-118,2026-03-31,final,T. Hall,24,0,,Pass,N
+QI-50721,WO-10603,PSU-155,2026-04-12,in-process,L. Greene,56,1,,MRB review,Y
+QI-50722,WO-10030,PCA-410,2026-03-25,in-process,L. Greene,32,0,,Pass,N
+QI-50723,WO-10693,RLY-220,2026-04-03,incoming,T. Hall,8,1,functional fail,MRB review,Y
+QI-50724,WO-10344,PCA-410,2026-02-27,in-process,N. Wu,13,0,,Pass,N
+QI-50725,WO-10549,RLY-220,2026-01-18,in-process,L. Greene,38,1,torque drift,Use-as-is,N
+QI-50726,WO-10134,SEN-118,2026-04-06,final,L. Greene,44,1,torque drift,Use-as-is,N
+QI-50727,WO-10717,SEN-118,2026-05-31,incoming,D. Singh,21,1,dimensional miss,Scrap,N
+QI-50728,WO-10062,ACT-506,2026-04-08,in-process,D. Singh,30,1,functional fail,Use-as-is,N
+QI-50729,WO-10304,SEN-118,2026-03-19,in-process,N. Wu,29,1,dimensional miss,Rework,N
+QI-50730,WO-10465,ACT-506,2026-03-12,dock audit,C. Rivera,60,3,cosmetic finish,Use-as-is,N
+QI-50731,WO-10595,SEN-118,2026-02-05,final,C. Rivera,19,1,label mismatch,Use-as-is,N
+QI-50732,WO-10535,PSU-155,2026-01-16,dock audit,L. Greene,36,0,,Pass,N
+QI-50733,WO-10608,PSU-155,2026-02-25,final,D. Singh,37,2,dimensional miss,Use-as-is,N
+QI-50734,WO-10304,SEN-118,2026-03-16,incoming,N. Wu,37,3,solder bridge,MRB review,Y
+QI-50735,WO-10324,PCA-410,2026-05-26,dock audit,D. Singh,41,0,,Pass,N
+QI-50736,WO-10691,SEN-118,2026-04-28,in-process,N. Wu,10,1,cosmetic finish,Rework,N
+QI-50737,WO-10475,COM-730,2026-03-19,in-process,L. Greene,22,0,,Pass,N
+QI-50738,WO-10387,COM-730,2026-04-07,dock audit,T. Hall,32,0,,Pass,N
+QI-50739,WO-10050,RLY-220,2026-06-05,in-process,N. Wu,19,0,,Pass,N
+QI-50740,WO-10037,RLY-220,2026-04-08,final,N. Wu,60,2,torque drift,Use-as-is,N
+QI-50741,WO-10573,COM-730,2026-03-29,incoming,D. Singh,15,0,,Pass,N
+QI-50742,WO-10417,ACT-506,2026-03-11,final,N. Wu,13,2,functional fail,Rework,N
+QI-50743,WO-10464,RLY-220,2026-03-24,incoming,D. Singh,33,0,,Pass,N
+QI-50744,WO-10688,SEN-118,2026-05-06,dock audit,C. Rivera,64,1,label mismatch,Use-as-is,N
+QI-50745,WO-10086,SEN-118,2026-04-06,final,C. Rivera,18,1,solder bridge,Rework,N
+QI-50746,WO-10098,PCA-410,2026-05-29,final,T. Hall,16,0,,Pass,N
+QI-50747,WO-10200,PCA-410,2026-06-24,final,N. Wu,31,1,dimensional miss,Rework,N
+QI-50748,WO-10672,SEN-118,2026-06-02,incoming,L. Greene,20,0,,Pass,N
+QI-50749,WO-10139,PSU-155,2026-06-05,final,L. Greene,17,0,,Pass,N
+QI-50750,WO-10365,COM-730,2026-05-17,dock audit,C. Rivera,33,0,,Pass,N
+QI-50751,WO-10026,RLY-220,2026-06-16,dock audit,C. Rivera,32,0,,Pass,N
+QI-50752,WO-10222,PSU-155,2026-05-22,final,D. Singh,17,0,,Pass,N
+QI-50753,WO-10720,RLY-220,2026-01-30,in-process,C. Rivera,15,0,,Pass,N
+QI-50754,WO-10202,PCA-410,2026-07-03,dock audit,D. Singh,35,0,,Pass,N
+QI-50755,WO-10428,RLY-220,2026-04-24,incoming,L. Greene,55,1,functional fail,Scrap,N
+QI-50756,WO-10345,COM-730,2026-06-06,in-process,D. Singh,26,0,,Pass,N
+QI-50757,WO-10503,COM-730,2026-02-13,incoming,L. Greene,9,0,,Pass,N
+QI-50758,WO-10664,COM-730,2026-06-22,incoming,T. Hall,21,0,,Pass,N
+QI-50759,WO-10578,ACT-506,2026-04-17,final,N. Wu,13,2,torque drift,Rework,N
+QI-50760,WO-10104,COM-730,2026-04-19,final,D. Singh,43,0,,Pass,N
+QI-50761,WO-10161,COM-730,2026-05-31,final,L. Greene,19,0,,Pass,N
+QI-50762,WO-10356,ACT-506,2026-04-29,incoming,D. Singh,42,1,cosmetic finish,MRB review,Y
+QI-50763,WO-10247,ACT-506,2026-01-22,incoming,L. Greene,34,1,solder bridge,Scrap,N
+QI-50764,WO-10572,COM-730,2026-05-23,final,C. Rivera,10,0,,Pass,N
+QI-50765,WO-10454,PSU-155,2026-04-30,incoming,L. Greene,32,0,,Pass,N
+QI-50766,WO-10065,ACT-506,2026-01-18,incoming,T. Hall,42,0,,Pass,N
+QI-50767,WO-10028,PCA-410,2026-05-01,incoming,C. Rivera,19,0,,Pass,N
+QI-50768,WO-10213,COM-730,2026-06-28,in-process,D. Singh,58,2,label mismatch,Rework,N
+QI-50769,WO-10107,RLY-220,2026-05-30,final,T. Hall,25,0,,Pass,N
+QI-50770,WO-10384,COM-730,2026-06-13,in-process,C. Rivera,9,0,,Pass,N
+QI-50771,WO-10106,RLY-220,2026-06-12,dock audit,L. Greene,23,1,solder bridge,Rework,N
+QI-50772,WO-10318,PSU-155,2026-03-19,dock audit,T. Hall,51,1,torque drift,Use-as-is,N
+QI-50773,WO-10565,SEN-118,2026-04-21,final,T. Hall,23,0,,Pass,N
+QI-50774,WO-10367,PSU-155,2026-03-02,dock audit,N. Wu,23,0,,Pass,N
+QI-50775,WO-10524,RLY-220,2026-05-05,in-process,C. Rivera,30,0,,Pass,N
+QI-50776,WO-10143,PCA-410,2026-05-16,final,N. Wu,17,0,,Pass,N
+QI-50777,WO-10207,ACT-506,2026-05-02,incoming,T. Hall,57,4,solder bridge,Scrap,N
+QI-50778,WO-10410,PSU-155,2026-05-02,in-process,D. Singh,9,0,,Pass,N
+QI-50779,WO-10597,COM-730,2026-04-04,incoming,L. Greene,22,0,,Pass,N
+QI-50780,WO-10646,RLY-220,2026-06-18,in-process,L. Greene,37,0,,Pass,N
+QI-50781,WO-10203,PSU-155,2026-02-18,incoming,L. Greene,8,0,,Pass,N
+QI-50782,WO-10234,SEN-118,2026-04-28,incoming,D. Singh,68,3,cosmetic finish,Rework,N
+QI-50783,WO-10048,PSU-155,2026-05-06,in-process,L. Greene,23,0,,Pass,N
+QI-50784,WO-10424,PSU-155,2026-02-21,incoming,N. Wu,56,4,label mismatch,Rework,N
+QI-50785,WO-10672,SEN-118,2026-06-03,incoming,C. Rivera,62,2,solder bridge,Rework,N
+QI-50786,WO-10181,PSU-155,2026-03-21,in-process,T. Hall,20,0,,Pass,N
+QI-50787,WO-10389,COM-730,2026-07-04,dock audit,T. Hall,57,0,,Pass,N
+QI-50788,WO-10360,SEN-118,2026-03-02,dock audit,C. Rivera,22,0,,Pass,N
+QI-50789,WO-10082,PSU-155,2026-06-23,dock audit,L. Greene,31,2,functional fail,Rework,N
+QI-50790,WO-10034,SEN-118,2026-02-03,final,N. Wu,28,1,solder bridge,Rework,N
+QI-50791,WO-10179,PCA-410,2026-03-27,incoming,D. Singh,49,0,,Pass,N
+QI-50792,WO-10477,RLY-220,2026-02-14,in-process,L. Greene,64,4,functional fail,MRB review,Y
+QI-50793,WO-10007,PCA-410,2026-04-11,in-process,L. Greene,35,0,,Pass,N
+QI-50794,WO-10051,COM-730,2026-05-01,in-process,C. Rivera,9,0,,Pass,N
+QI-50795,WO-10343,PCA-410,2026-05-10,in-process,L. Greene,23,0,,Pass,N
+QI-50796,WO-10164,PSU-155,2026-03-09,final,T. Hall,14,0,,Pass,N
+QI-50797,WO-10226,ACT-506,2026-03-27,dock audit,D. Singh,68,2,,Scrap,N
+QI-50798,WO-10164,PSU-155,2026-03-12,dock audit,C. Rivera,43,0,,Pass,N
+QI-50799,WO-10145,COM-730,2026-05-22,dock audit,L. Greene,43,1,functional fail,MRB review,Y
+QI-50800,WO-10441,SEN-118,2026-07-12,in-process,T. Hall,14,0,,Pass,N
+QI-50801,WO-10274,COM-730,2026-06-09,in-process,L. Greene,12,0,,Pass,N
+QI-50802,WO-10713,COM-730,2026-03-05,in-process,L. Greene,67,0,,Pass,N
+QI-50803,WO-10171,PSU-155,2026-06-24,dock audit,T. Hall,41,0,,Pass,N
+QI-50804,WO-10699,PCA-410,2026-04-20,final,T. Hall,72,1,cosmetic finish,Rework,N
+QI-50805,WO-10114,RLY-220,2026-01-12,incoming,L. Greene,47,1,dimensional miss,Rework,N
+QI-50806,WO-10435,COM-730,2026-05-15,dock audit,C. Rivera,44,0,,Pass,N
+QI-50807,WO-10277,RLY-220,2026-07-08,final,D. Singh,56,1,torque drift,Rework,N
+QI-50808,WO-10217,COM-730,2026-06-10,incoming,T. Hall,10,0,,Pass,N
+QI-50809,WO-10140,COM-730,2026-04-03,in-process,D. Singh,27,1,label mismatch,Rework,N
+QI-50810,WO-10308,PCA-410,2026-02-16,dock audit,T. Hall,18,0,,Pass,N
+QI-50811,WO-10020,PSU-155,2026-05-28,incoming,L. Greene,23,1,dimensional miss,Rework,N
+QI-50812,WO-10654,ACT-506,2026-01-26,incoming,N. Wu,39,3,solder bridge,Rework,N
+QI-50813,WO-10349,RLY-220,2026-03-21,final,D. Singh,35,0,,Pass,N
+QI-50814,WO-10354,PSU-155,2026-02-17,incoming,T. Hall,23,0,,Pass,N
+QI-50815,WO-10174,PCA-410,2026-04-30,incoming,T. Hall,12,0,,Pass,N
+QI-50816,WO-10035,PCA-410,2026-04-19,incoming,L. Greene,17,1,label mismatch,Rework,N
+QI-50817,WO-10056,PSU-155,2026-06-22,incoming,L. Greene,17,1,torque drift,Rework,N
+QI-50818,WO-10159,SEN-118,2026-03-03,incoming,L. Greene,24,1,dimensional miss,MRB review,Y
+QI-50819,WO-10188,RLY-220,2026-02-05,incoming,T. Hall,36,2,label mismatch,Rework,N
+QI-50820,WO-10676,PCA-410,2026-02-10,incoming,T. Hall,24,0,,Pass,N
+QI-50821,WO-10605,PSU-155,2026-04-26,in-process,C. Rivera,13,0,,Pass,N
+QI-50822,WO-10362,RLY-220,2026-04-09,incoming,T. Hall,11,0,,Pass,N
+QI-50823,WO-10426,SEN-118,2026-05-05,dock audit,D. Singh,63,1,cosmetic finish,Rework,N
+QI-50824,WO-10192,PSU-155,2026-05-15,dock audit,D. Singh,43,2,solder bridge,Rework,N
+QI-50825,WO-10276,ACT-506,2026-05-24,dock audit,T. Hall,25,1,solder bridge,Rework,N
+QI-50826,WO-10347,SEN-118,2026-06-12,dock audit,D. Singh,18,3,torque drift,Rework,N
+QI-50827,WO-10603,PSU-155,2026-04-11,dock audit,T. Hall,52,1,label mismatch,Scrap,N
+QI-50828,WO-10505,PSU-155,2026-04-05,final,C. Rivera,68,2,label mismatch,Use-as-is,N
+QI-50829,WO-10434,ACT-506,2026-03-08,incoming,N. Wu,48,2,torque drift,Rework,N
+QI-50830,WO-10707,PCA-410,2026-03-31,dock audit,N. Wu,21,0,,Pass,N
+QI-50831,WO-10368,SEN-118,2026-04-14,dock audit,T. Hall,40,3,functional fail,MRB review,Y
+QI-50832,WO-10207,ACT-506,2026-05-04,final,D. Singh,35,1,dimensional miss,MRB review,Y
+QI-50833,WO-10248,SEN-118,2026-04-20,dock audit,L. Greene,8,2,cosmetic finish,Rework,N
+QI-50834,WO-10660,PCA-410,2026-05-10,incoming,C. Rivera,37,0,,Pass,N
+QI-50835,WO-10597,COM-730,2026-04-01,final,T. Hall,17,0,,Pass,N
+QI-50836,WO-10416,SEN-118,2026-05-18,dock audit,T. Hall,67,2,dimensional miss,MRB review,Y
+QI-50837,WO-10505,PSU-155,2026-04-10,in-process,C. Rivera,72,1,cosmetic finish,Rework,N
+QI-50838,WO-10456,COM-730,2026-06-30,in-process,N. Wu,30,0,,Pass,N
+QI-50839,WO-10221,SEN-118,2026-02-09,incoming,L. Greene,28,0,,Pass,N
+QI-50840,WO-10604,RLY-220,2026-01-15,dock audit,N. Wu,18,0,,Pass,N
+QI-50841,WO-10470,ACT-506,2026-04-19,final,L. Greene,11,0,,Pass,N
+QI-50842,WO-10220,RLY-220,2026-02-22,in-process,D. Singh,59,1,cosmetic finish,MRB review,Y
+QI-50843,WO-10265,RLY-220,2026-07-13,incoming,N. Wu,48,1,cosmetic finish,Rework,N
+QI-50844,WO-10215,COM-730,2026-04-20,in-process,N. Wu,46,0,,Pass,N
+QI-50845,WO-10433,RLY-220,2026-04-07,final,L. Greene,40,0,,Pass,N
+QI-50846,WO-10613,RLY-220,2026-04-04,in-process,D. Singh,34,0,,Pass,N
+QI-50847,WO-10466,COM-730,2026-02-19,incoming,N. Wu,25,0,,Pass,N
+QI-50848,WO-10226,ACT-506,2026-03-29,in-process,C. Rivera,37,2,dimensional miss,Use-as-is,N
+QI-50849,WO-10030,PCA-410,2026-03-25,final,T. Hall,68,0,,Pass,N
+QI-50850,WO-10438,SEN-118,2026-04-18,final,C. Rivera,9,0,,Pass,N
+QI-50851,WO-10620,ACT-506,2026-05-19,incoming,C. Rivera,45,1,torque drift,Use-as-is,N
+QI-50852,WO-10315,COM-730,2026-05-30,incoming,N. Wu,12,0,,Pass,N
+QI-50853,WO-10618,PCA-410,2026-06-23,dock audit,C. Rivera,48,1,cosmetic finish,Rework,N
+QI-50854,WO-10492,ACT-506,2026-04-27,dock audit,L. Greene,72,3,solder bridge,Use-as-is,N
+QI-50855,WO-10234,SEN-118,2026-04-28,dock audit,N. Wu,21,0,,Pass,N
+QI-50856,WO-10715,ACT-506,2026-07-12,incoming,C. Rivera,22,3,functional fail,MRB review,Y
+QI-50857,WO-10339,PCA-410,2026-04-27,dock audit,L. Greene,24,2,torque drift,Rework,N
+QI-50858,WO-10140,COM-730,2026-03-29,dock audit,C. Rivera,48,1,solder bridge,Rework,N
+QI-50859,WO-10137,ACT-506,2026-03-17,incoming,D. Singh,8,0,,Pass,N
+QI-50860,WO-10609,PCA-410,2026-03-12,incoming,C. Rivera,43,1,solder bridge,Rework,N
+QI-50861,WO-10141,PCA-410,2026-04-01,in-process,C. Rivera,12,0,,Pass,N
+QI-50862,WO-10413,PSU-155,2026-02-06,final,D. Singh,27,1,torque drift,MRB review,Y
+QI-50863,WO-10107,RLY-220,2026-05-27,dock audit,C. Rivera,34,0,,Pass,N
+QI-50864,WO-10582,RLY-220,2026-02-19,in-process,L. Greene,24,1,functional fail,Rework,N
+QI-50865,WO-10389,COM-730,2026-06-30,in-process,C. Rivera,12,0,,Pass,N
+QI-50866,WO-10089,PSU-155,2026-01-23,dock audit,L. Greene,15,0,,Pass,N
+QI-50867,WO-10444,COM-730,2026-02-24,in-process,D. Singh,44,1,label mismatch,MRB review,Y
+QI-50868,WO-10595,SEN-118,2026-02-01,dock audit,T. Hall,9,1,solder bridge,MRB review,Y
+QI-50869,WO-10059,SEN-118,2026-04-11,dock audit,C. Rivera,19,3,dimensional miss,Use-as-is,N
+QI-50870,WO-10017,ACT-506,2026-04-14,incoming,C. Rivera,43,1,cosmetic finish,Scrap,N
+QI-50871,WO-10559,SEN-118,2026-07-11,in-process,N. Wu,65,1,cosmetic finish,Rework,N
+QI-50872,WO-10589,PSU-155,2026-04-10,final,N. Wu,20,0,,Pass,N
+QI-50873,WO-10497,PCA-410,2026-01-15,dock audit,L. Greene,43,0,,Pass,N
+QI-50874,WO-10632,COM-730,2026-06-28,final,D. Singh,65,1,functional fail,Rework,N
+QI-50875,WO-10251,PSU-155,2026-03-12,incoming,N. Wu,14,0,,Pass,N
+QI-50876,WO-10556,SEN-118,2026-05-26,dock audit,T. Hall,21,1,label mismatch,Rework,N
+QI-50877,WO-10521,ACT-506,2026-07-04,in-process,L. Greene,8,0,,Pass,N
+QI-50878,WO-10282,ACT-506,2026-03-28,incoming,C. Rivera,62,1,solder bridge,Rework,N
+QI-50879,WO-10318,PSU-155,2026-03-16,dock audit,T. Hall,22,0,,Pass,N
+QI-50880,WO-10189,PSU-155,2026-01-24,in-process,L. Greene,29,0,,Pass,N
+QI-50881,WO-10144,RLY-220,2026-04-22,in-process,C. Rivera,27,0,,Pass,N
+QI-50882,WO-10093,PCA-410,2026-03-04,incoming,D. Singh,9,0,,Pass,N
+QI-50883,WO-10640,COM-730,2026-03-17,dock audit,T. Hall,29,0,,Pass,N
+QI-50884,WO-10278,ACT-506,2026-02-09,incoming,N. Wu,60,2,torque drift,Scrap,N
+QI-50885,WO-10220,RLY-220,2026-02-24,final,T. Hall,37,2,cosmetic finish,Rework,N
+QI-50886,WO-10201,ACT-506,2026-05-08,incoming,D. Singh,16,2,solder bridge,Rework,N
+QI-50887,WO-10616,SEN-118,2026-04-05,final,L. Greene,16,0,,Pass,N
+QI-50888,WO-10181,PSU-155,2026-03-19,in-process,T. Hall,9,0,,Pass,N
+QI-50889,WO-10408,PCA-410,2026-05-29,dock audit,T. Hall,45,0,,Pass,N
+QI-50890,WO-10320,ACT-506,2026-05-17,in-process,L. Greene,58,5,functional fail,Rework,N
+QI-50891,WO-10406,PCA-410,2026-06-11,in-process,T. Hall,21,0,,Pass,N
+QI-50892,WO-10685,PSU-155,2026-04-24,in-process,D. Singh,69,1,label mismatch,Scrap,N
+QI-50893,WO-10020,PSU-155,2026-06-01,dock audit,C. Rivera,45,1,cosmetic finish,Rework,N
+QI-50894,WO-10695,COM-730,2026-06-13,incoming,L. Greene,27,0,,Pass,N
+QI-50895,WO-10635,RLY-220,2026-02-16,incoming,L. Greene,10,0,,Pass,N
+QI-50896,WO-10238,PSU-155,2026-01-15,dock audit,T. Hall,20,0,,Pass,N
+QI-50897,WO-10469,COM-730,2026-04-20,incoming,N. Wu,42,1,label mismatch,Rework,N
+QI-50898,WO-10695,COM-730,2026-06-12,incoming,N. Wu,28,0,,Pass,N
+QI-50899,WO-10639,ACT-506,2026-04-02,incoming,N. Wu,15,2,cosmetic finish,Rework,N
+QI-50900,WO-10461,SEN-118,2026-03-17,final,N. Wu,68,0,,Pass,N
+QI-50901,WO-10109,PCA-410,2026-07-02,incoming,N. Wu,13,0,,Pass,N
+QI-50902,WO-10054,SEN-118,2026-02-02,final,C. Rivera,16,0,,Pass,N
+QI-50903,WO-10410,PSU-155,2026-05-03,dock audit,T. Hall,29,0,,Pass,N
+QI-50904,WO-10054,SEN-118,2026-01-31,incoming,D. Singh,14,0,,Pass,N
+QI-50905,WO-10621,PCA-410,2026-07-03,in-process,N. Wu,27,0,,Pass,N
+QI-50906,WO-10656,ACT-506,2026-05-15,final,T. Hall,43,1,label mismatch,Use-as-is,N
+QI-50907,WO-10471,SEN-118,2026-02-01,in-process,D. Singh,10,0,,Pass,N
+QI-50908,WO-10709,COM-730,2026-02-20,in-process,N. Wu,35,1,torque drift,Rework,N
+QI-50909,WO-10382,COM-730,2026-05-14,dock audit,D. Singh,22,0,,Pass,N
+QI-50910,WO-10642,ACT-506,2026-02-09,incoming,D. Singh,12,0,,Pass,N
+QI-50911,WO-10662,PSU-155,2026-04-05,in-process,T. Hall,46,1,solder bridge,Scrap,N
+QI-50912,WO-10682,RLY-220,2026-07-07,dock audit,C. Rivera,21,1,dimensional miss,Rework,N
+QI-50913,WO-10385,ACT-506,2026-04-11,final,T. Hall,15,2,solder bridge,Scrap,N
+QI-50914,WO-10082,PSU-155,2026-06-21,incoming,T. Hall,33,1,dimensional miss,Scrap,N
+QI-50915,WO-10709,COM-730,2026-02-15,dock audit,C. Rivera,61,3,cosmetic finish,Rework,N
+QI-50916,WO-10021,SEN-118,2026-02-23,dock audit,D. Singh,36,1,solder bridge,Rework,N
+QI-50917,WO-10282,ACT-506,2026-03-27,incoming,T. Hall,42,1,dimensional miss,Use-as-is,N
+QI-50918,WO-10275,PCA-410,2026-06-06,in-process,L. Greene,46,1,label mismatch,Rework,N
+QI-50919,WO-10168,COM-730,2026-01-30,dock audit,L. Greene,56,1,solder bridge,Rework,N
+QI-50920,WO-10241,PCA-410,2026-04-29,final,T. Hall,30,1,torque drift,Scrap,N
+QI-50921,WO-10577,PCA-410,2026-04-24,in-process,L. Greene,40,1,dimensional miss,Rework,N
+QI-50922,WO-10537,ACT-506,2026-03-12,dock audit,N. Wu,9,0,,Pass,N
+QI-50923,WO-10602,RLY-220,2026-05-16,incoming,T. Hall,23,0,,Pass,N
+QI-50924,WO-10446,PCA-410,2026-05-16,dock audit,D. Singh,46,0,,Pass,N
+QI-50925,WO-10218,ACT-506,2026-05-28,incoming,L. Greene,13,2,solder bridge,Use-as-is,N
+QI-50926,WO-10659,COM-730,2026-06-21,incoming,C. Rivera,10,0,,Pass,N
+QI-50927,WO-10007,PCA-410,2026-04-11,in-process,T. Hall,16,0,,Pass,N
+QI-50928,WO-10231,SEN-118,2026-03-24,final,T. Hall,17,2,label mismatch,Rework,N
+QI-50929,WO-10434,ACT-506,2026-03-11,final,T. Hall,40,1,torque drift,MRB review,Y
+QI-50930,WO-10443,SEN-118,2026-03-25,incoming,L. Greene,59,0,,Pass,N
+QI-50931,WO-10162,PSU-155,2026-06-21,in-process,L. Greene,64,1,,MRB review,Y
+QI-50932,WO-10482,RLY-220,2026-04-19,dock audit,T. Hall,34,0,,Pass,N
+QI-50933,WO-10297,RLY-220,2026-02-07,in-process,D. Singh,46,0,,Pass,N
+QI-50934,WO-10418,PCA-410,2026-02-11,incoming,T. Hall,33,0,,Pass,N
+QI-50935,WO-10067,PSU-155,2026-04-18,final,D. Singh,31,3,functional fail,Rework,N
+QI-50936,WO-10260,ACT-506,2026-05-27,in-process,C. Rivera,43,0,,Pass,N
+QI-50937,WO-10170,PSU-155,2026-02-10,incoming,L. Greene,24,0,,Pass,N
+QI-50938,WO-10075,PCA-410,2026-02-15,in-process,N. Wu,47,1,torque drift,MRB review,Y
+QI-50939,WO-10557,COM-730,2026-04-25,incoming,C. Rivera,9,1,cosmetic finish,Use-as-is,N
+QI-50940,WO-10149,SEN-118,2026-02-21,incoming,L. Greene,40,5,dimensional miss,Rework,N
+QI-50941,WO-10465,ACT-506,2026-03-12,in-process,D. Singh,42,1,solder bridge,Rework,N
+QI-50942,WO-10378,SEN-118,2026-07-10,final,C. Rivera,46,2,cosmetic finish,Rework,N
+QI-50943,WO-10063,RLY-220,2026-02-20,in-process,D. Singh,48,0,,Pass,N
+QI-50944,WO-10448,PCA-410,2026-04-29,final,N. Wu,59,1,functional fail,MRB review,Y
+QI-50945,WO-10464,RLY-220,2026-03-23,in-process,C. Rivera,30,0,,Pass,N
+QI-50946,WO-10143,PCA-410,2026-05-15,in-process,L. Greene,9,0,,Pass,N
+QI-50947,WO-10274,COM-730,2026-06-15,dock audit,D. Singh,18,0,,Pass,N
+QI-50948,WO-10139,PSU-155,2026-06-03,incoming,N. Wu,65,3,cosmetic finish,MRB review,Y
+QI-50949,WO-10604,RLY-220,2026-01-17,incoming,L. Greene,20,0,,Pass,N
+QI-50950,WO-10695,COM-730,2026-06-15,in-process,C. Rivera,34,0,,Pass,N
+QI-50951,WO-10196,PSU-155,2026-02-07,incoming,N. Wu,18,1,,Scrap,N
+QI-50952,WO-10170,PSU-155,2026-02-12,in-process,N. Wu,12,0,,Pass,N
+QI-50953,WO-10093,PCA-410,2026-03-05,incoming,N. Wu,18,0,,Pass,N
+QI-50954,WO-10412,ACT-506,2026-03-29,final,D. Singh,63,1,cosmetic finish,Rework,N
+QI-50955,WO-10529,SEN-118,2026-06-30,final,T. Hall,22,6,cosmetic finish,Rework,N
+QI-50956,WO-10251,PSU-155,2026-03-16,in-process,C. Rivera,20,1,dimensional miss,Rework,N
+QI-50957,WO-10102,RLY-220,2026-04-26,in-process,D. Singh,53,1,functional fail,Rework,N
+QI-50958,WO-10216,SEN-118,2026-01-21,final,L. Greene,46,3,solder bridge,Use-as-is,N
+QI-50959,WO-10176,RLY-220,2026-06-15,incoming,T. Hall,44,1,torque drift,Scrap,N
+QI-50960,WO-10500,SEN-118,2026-06-16,in-process,D. Singh,69,0,,Pass,N
+QI-50961,WO-10142,COM-730,2026-06-23,incoming,D. Singh,12,0,,Pass,N
+QI-50962,WO-10614,COM-730,2026-01-30,dock audit,L. Greene,10,0,,Pass,N
+QI-50963,WO-10651,RLY-220,2026-05-08,in-process,T. Hall,17,0,,Pass,N
+QI-50964,WO-10630,ACT-506,2026-03-09,final,L. Greene,9,1,solder bridge,Rework,N
+QI-50965,WO-10651,RLY-220,2026-05-08,incoming,L. Greene,10,0,,Pass,N
+QI-50966,WO-10358,COM-730,2026-04-15,in-process,L. Greene,9,0,,Pass,N
+QI-50967,WO-10697,RLY-220,2026-04-12,final,T. Hall,30,1,label mismatch,Scrap,N
+QI-50968,WO-10113,ACT-506,2026-07-12,dock audit,L. Greene,47,0,,Pass,N
+QI-50969,WO-10383,COM-730,2026-01-30,dock audit,D. Singh,41,0,,Pass,N
+QI-50970,WO-10176,RLY-220,2026-06-12,incoming,L. Greene,56,0,,Pass,N
+QI-50971,WO-10627,ACT-506,2026-04-12,in-process,N. Wu,25,0,,Pass,N
+QI-50972,WO-10607,COM-730,2026-05-07,dock audit,D. Singh,32,0,,Pass,N
+QI-50973,WO-10053,RLY-220,2026-02-15,final,N. Wu,9,1,solder bridge,Use-as-is,N
+QI-50974,WO-10125,PSU-155,2026-02-05,incoming,T. Hall,64,1,torque drift,Rework,N
+QI-50975,WO-10040,PSU-155,2026-07-09,final,N. Wu,59,1,torque drift,Scrap,N
+QI-50976,WO-10645,PSU-155,2026-06-14,in-process,D. Singh,56,0,,Pass,N
+QI-50977,WO-10073,COM-730,2026-04-24,in-process,D. Singh,12,0,,Pass,N
+QI-50978,WO-10306,PSU-155,2026-04-07,dock audit,T. Hall,66,1,solder bridge,Scrap,N
+QI-50979,WO-10230,PCA-410,2026-04-03,final,D. Singh,14,0,,Pass,N
+QI-50980,WO-10127,COM-730,2026-03-27,in-process,L. Greene,56,0,,Pass,N
+QI-50981,WO-10378,SEN-118,2026-07-10,dock audit,N. Wu,47,1,torque drift,Scrap,N
+QI-50982,WO-10237,RLY-220,2026-04-14,dock audit,L. Greene,20,1,solder bridge,Rework,N
+QI-50983,WO-10129,PSU-155,2026-05-13,final,N. Wu,43,1,torque drift,Rework,N
+QI-50984,WO-10245,RLY-220,2026-03-07,incoming,D. Singh,30,0,,Pass,N
+QI-50985,WO-10012,SEN-118,2026-05-15,final,C. Rivera,12,0,,Pass,N
+QI-50986,WO-10700,COM-730,2026-02-17,in-process,L. Greene,41,1,label mismatch,MRB review,Y
+QI-50987,WO-10498,RLY-220,2026-06-27,in-process,T. Hall,60,2,torque drift,Rework,N
+QI-50988,WO-10294,COM-730,2026-07-07,in-process,L. Greene,37,1,dimensional miss,Scrap,N
+QI-50989,WO-10073,COM-730,2026-04-27,incoming,L. Greene,24,0,,Pass,N
+QI-50990,WO-10543,SEN-118,2026-03-13,incoming,N. Wu,51,1,dimensional miss,Rework,N
+QI-50991,WO-10468,PSU-155,2026-07-07,dock audit,T. Hall,15,0,,Pass,N
+QI-50992,WO-10578,ACT-506,2026-04-12,incoming,T. Hall,67,2,functional fail,Use-as-is,N
+QI-50993,WO-10355,RLY-220,2026-03-12,incoming,L. Greene,14,0,,Pass,N
+QI-50994,WO-10179,PCA-410,2026-03-22,final,C. Rivera,22,0,,Pass,N
+QI-50995,WO-10676,PCA-410,2026-02-11,in-process,T. Hall,23,0,,Pass,N
+QI-50996,WO-10671,PCA-410,2026-05-27,dock audit,D. Singh,35,0,,Pass,N
+QI-50997,WO-10475,COM-730,2026-03-18,dock audit,C. Rivera,28,0,,Pass,N
+QI-50998,WO-10670,RLY-220,2026-01-20,final,N. Wu,44,2,label mismatch,Use-as-is,N
+QI-50999,WO-10238,PSU-155,2026-01-17,final,L. Greene,18,1,functional fail,Rework,N
+QI-51000,WO-10120,PCA-410,2026-03-06,in-process,N. Wu,65,0,,Pass,N
+QI-51001,WO-10692,SEN-118,2026-05-10,in-process,L. Greene,56,0,,Pass,N
+QI-51002,WO-10450,PSU-155,2026-06-29,in-process,C. Rivera,45,0,,Pass,N
+QI-51003,WO-10634,SEN-118,2026-03-06,dock audit,L. Greene,72,3,dimensional miss,Rework,N
+QI-51004,WO-10676,PCA-410,2026-02-13,dock audit,N. Wu,20,0,,Pass,N
+QI-51005,WO-10578,ACT-506,2026-04-13,incoming,N. Wu,62,5,torque drift,Rework,N
+QI-51006,WO-10401,ACT-506,2026-07-13,incoming,D. Singh,19,5,cosmetic finish,MRB review,Y
+QI-51007,WO-10097,RLY-220,2026-02-14,incoming,C. Rivera,23,1,solder bridge,Use-as-is,N
+QI-51008,WO-10524,RLY-220,2026-05-05,dock audit,L. Greene,36,0,,Pass,N
+QI-51009,WO-10693,RLY-220,2026-04-01,incoming,N. Wu,52,1,cosmetic finish,Rework,N
+QI-51010,WO-10689,ACT-506,2026-03-06,in-process,T. Hall,63,3,cosmetic finish,Use-as-is,N
+QI-51011,WO-10042,PCA-410,2026-05-14,in-process,L. Greene,62,0,,Pass,N
+QI-51012,WO-10587,ACT-506,2026-05-04,dock audit,T. Hall,40,1,cosmetic finish,Use-as-is,N
+QI-51013,WO-10246,COM-730,2026-02-06,in-process,T. Hall,56,2,cosmetic finish,Rework,N
+QI-51014,WO-10315,COM-730,2026-05-27,incoming,C. Rivera,51,1,label mismatch,Rework,N
+QI-51015,WO-10666,SEN-118,2026-03-09,incoming,C. Rivera,38,0,,Pass,N
+QI-51016,WO-10462,COM-730,2026-02-23,final,L. Greene,30,2,dimensional miss,MRB review,Y
+QI-51017,WO-10322,ACT-506,2026-01-26,incoming,C. Rivera,9,0,,Pass,N
+QI-51018,WO-10664,COM-730,2026-06-20,dock audit,D. Singh,28,1,torque drift,Scrap,N
+QI-51019,WO-10570,PSU-155,2026-02-18,dock audit,N. Wu,60,1,dimensional miss,Rework,N
+QI-51020,WO-10380,SEN-118,2026-03-07,in-process,N. Wu,21,0,,Pass,N
+QI-51021,WO-10503,COM-730,2026-02-11,in-process,T. Hall,12,1,functional fail,MRB review,Y
+QI-51022,WO-10302,SEN-118,2026-02-04,final,C. Rivera,41,1,dimensional miss,Rework,N
+QI-51023,WO-10347,SEN-118,2026-06-10,dock audit,N. Wu,29,1,torque drift,Use-as-is,N
+QI-51024,WO-10539,RLY-220,2026-03-29,final,L. Greene,51,0,,Pass,N
+QI-51025,WO-10267,PCA-410,2026-04-29,dock audit,T. Hall,47,0,,Pass,N
+QI-51026,WO-10636,PCA-410,2026-07-15,dock audit,D. Singh,59,1,,Use-as-is,N
+QI-51027,WO-10212,RLY-220,2026-04-27,final,D. Singh,69,1,torque drift,Rework,N
+QI-51028,WO-10396,COM-730,2026-04-15,incoming,C. Rivera,8,0,,Pass,N
+QI-51029,WO-10464,RLY-220,2026-03-22,in-process,C. Rivera,20,0,,Pass,N
+QI-51030,WO-10007,PCA-410,2026-04-13,dock audit,C. Rivera,15,1,dimensional miss,Use-as-is,N
+QI-51031,WO-10005,PSU-155,2026-02-04,dock audit,L. Greene,17,0,,Pass,N
+QI-51032,WO-10009,SEN-118,2026-04-22,final,C. Rivera,36,3,label mismatch,Rework,N
+QI-51033,WO-10310,PCA-410,2026-01-14,incoming,N. Wu,8,0,,Pass,N
+QI-51034,WO-10015,SEN-118,2026-06-28,final,N. Wu,68,3,torque drift,Use-as-is,N
+QI-51035,WO-10710,RLY-220,2026-05-21,dock audit,N. Wu,13,0,,Pass,N
+QI-51036,WO-10111,PCA-410,2026-06-17,dock audit,T. Hall,34,0,,Pass,N
+QI-51037,WO-10586,SEN-118,2026-05-29,in-process,T. Hall,54,3,torque drift,Rework,N
+QI-51038,WO-10343,PCA-410,2026-05-11,dock audit,D. Singh,8,0,,Pass,N
+QI-51039,WO-10230,PCA-410,2026-04-03,in-process,D. Singh,14,0,,Pass,N
+QI-51040,WO-10562,PSU-155,2026-02-26,incoming,C. Rivera,19,1,label mismatch,Scrap,N
+QI-51041,WO-10600,PSU-155,2026-04-27,in-process,N. Wu,44,1,torque drift,Rework,N
+QI-51042,WO-10103,PCA-410,2026-03-01,dock audit,N. Wu,18,1,dimensional miss,MRB review,Y
+QI-51043,WO-10368,SEN-118,2026-04-15,incoming,T. Hall,46,4,label mismatch,Rework,N
+QI-51044,WO-10688,SEN-118,2026-05-10,final,L. Greene,18,0,,Pass,N
+QI-51045,WO-10174,PCA-410,2026-05-03,dock audit,C. Rivera,10,0,,Pass,N
+QI-51046,WO-10678,SEN-118,2026-06-05,dock audit,L. Greene,62,2,torque drift,Rework,N
+QI-51047,WO-10427,ACT-506,2026-06-30,in-process,C. Rivera,21,1,cosmetic finish,Use-as-is,N
+QI-51048,WO-10638,ACT-506,2026-05-31,incoming,C. Rivera,29,0,,Pass,N
+QI-51049,WO-10345,COM-730,2026-06-04,in-process,N. Wu,56,1,dimensional miss,Rework,N
+QI-51050,WO-10503,COM-730,2026-02-13,final,T. Hall,8,0,,Pass,N
+QI-51051,WO-10194,SEN-118,2026-04-29,final,D. Singh,65,2,label mismatch,Rework,N
+QI-51052,WO-10154,RLY-220,2026-04-04,in-process,D. Singh,53,2,dimensional miss,Rework,N
+QI-51053,WO-10361,PSU-155,2026-03-31,incoming,T. Hall,65,0,,Pass,N
+QI-51054,WO-10377,PSU-155,2026-06-08,dock audit,T. Hall,31,0,,Pass,N
+QI-51055,WO-10222,PSU-155,2026-05-26,dock audit,D. Singh,48,0,,Pass,N
+QI-51056,WO-10176,RLY-220,2026-06-16,final,C. Rivera,55,1,cosmetic finish,MRB review,Y
+QI-51057,WO-10115,PSU-155,2026-05-25,incoming,L. Greene,68,1,label mismatch,Rework,N
+QI-51058,WO-10475,COM-730,2026-03-19,final,D. Singh,42,0,,Pass,N
+QI-51059,WO-10321,ACT-506,2026-04-23,dock audit,D. Singh,54,2,cosmetic finish,Rework,N
+QI-51060,WO-10610,RLY-220,2026-03-04,final,T. Hall,9,0,,Pass,N
+QI-51061,WO-10553,ACT-506,2026-03-18,incoming,C. Rivera,17,0,,Pass,N
+QI-51062,WO-10398,RLY-220,2026-03-06,incoming,T. Hall,49,1,dimensional miss,Rework,N
+QI-51063,WO-10674,RLY-220,2026-07-10,final,N. Wu,52,2,label mismatch,Scrap,N
+QI-51064,WO-10043,SEN-118,2026-06-12,final,L. Greene,45,1,,Rework,N
+QI-51065,WO-10457,RLY-220,2026-04-21,final,C. Rivera,17,3,cosmetic finish,MRB review,Y
+QI-51066,WO-10699,PCA-410,2026-04-23,incoming,L. Greene,46,0,,Pass,N
+QI-51067,WO-10508,RLY-220,2026-05-24,final,L. Greene,17,0,,Pass,N
+QI-51068,WO-10699,PCA-410,2026-04-21,final,C. Rivera,34,0,,Pass,N
+QI-51069,WO-10674,RLY-220,2026-07-09,dock audit,N. Wu,57,0,,Pass,N
+QI-51070,WO-10581,PCA-410,2026-01-21,in-process,D. Singh,43,1,cosmetic finish,Rework,N
+QI-51071,WO-10675,ACT-506,2026-02-26,incoming,L. Greene,21,0,,Pass,N
+QI-51072,WO-10417,ACT-506,2026-03-12,dock audit,N. Wu,10,0,,Pass,N
+QI-51073,WO-10412,ACT-506,2026-03-26,in-process,N. Wu,67,2,functional fail,Rework,N
+QI-51074,WO-10075,PCA-410,2026-02-13,final,L. Greene,25,0,,Pass,N
+QI-51075,WO-10390,PCA-410,2026-03-20,dock audit,N. Wu,57,1,label mismatch,Rework,N
+QI-51076,WO-10579,SEN-118,2026-04-18,incoming,N. Wu,29,1,label mismatch,Rework,N
+QI-51077,WO-10205,RLY-220,2026-03-21,in-process,C. Rivera,46,0,,Pass,N
+QI-51078,WO-10301,RLY-220,2026-07-03,final,D. Singh,37,1,,Rework,N
+QI-51079,WO-10052,ACT-506,2026-07-03,in-process,N. Wu,38,0,,Pass,N
+QI-51080,WO-10546,SEN-118,2026-03-09,dock audit,N. Wu,24,0,,Pass,N
+QI-51081,WO-10513,SEN-118,2026-05-20,in-process,N. Wu,27,1,torque drift,Rework,N
+QI-51082,WO-10057,COM-730,2026-02-23,in-process,N. Wu,36,1,,Rework,N
+QI-51083,WO-10500,SEN-118,2026-06-12,incoming,T. Hall,11,0,,Pass,N
+QI-51084,WO-10326,PCA-410,2026-05-28,final,N. Wu,59,0,,Pass,N
+QI-51085,WO-10433,RLY-220,2026-04-11,final,L. Greene,9,0,,Pass,N
+QI-51086,WO-10613,RLY-220,2026-04-03,in-process,C. Rivera,44,1,functional fail,Use-as-is,N
+QI-51087,WO-10638,ACT-506,2026-05-25,dock audit,L. Greene,23,2,torque drift,Use-as-is,N
+QI-51088,WO-10567,ACT-506,2026-04-24,final,L. Greene,51,0,,Pass,N
+QI-51089,WO-10161,COM-730,2026-06-03,incoming,L. Greene,33,0,,Pass,N
+QI-51090,WO-10521,ACT-506,2026-07-03,incoming,D. Singh,16,0,,Pass,N
+QI-51091,WO-10062,ACT-506,2026-04-07,final,T. Hall,22,0,,Pass,N
+QI-51092,WO-10108,PSU-155,2026-02-06,dock audit,T. Hall,8,0,,Pass,N
+QI-51093,WO-10635,RLY-220,2026-02-18,incoming,L. Greene,51,0,,Pass,N
+QI-51094,WO-10221,SEN-118,2026-02-07,incoming,L. Greene,46,2,solder bridge,Use-as-is,N
+QI-51095,WO-10307,PCA-410,2026-02-03,in-process,N. Wu,69,2,solder bridge,Rework,N
+QI-51096,WO-10384,COM-730,2026-06-15,dock audit,C. Rivera,36,0,,Pass,N
+QI-51097,WO-10640,COM-730,2026-03-17,final,T. Hall,9,0,,Pass,N
+QI-51098,WO-10215,COM-730,2026-04-24,incoming,N. Wu,38,1,cosmetic finish,MRB review,Y
+QI-51099,WO-10229,RLY-220,2026-06-04,incoming,T. Hall,19,1,solder bridge,Rework,N
+QI-51100,WO-10214,COM-730,2026-04-23,dock audit,N. Wu,23,0,,Pass,N
+QI-51101,WO-10552,ACT-506,2026-05-10,dock audit,N. Wu,36,2,torque drift,MRB review,Y
+QI-51102,WO-10317,PCA-410,2026-06-23,in-process,D. Singh,15,0,,Pass,N
+QI-51103,WO-10717,SEN-118,2026-06-01,in-process,D. Singh,12,4,label mismatch,Scrap,N
+QI-51104,WO-10436,COM-730,2026-03-14,final,N. Wu,8,0,,Pass,N
+QI-51105,WO-10106,RLY-220,2026-06-09,incoming,N. Wu,26,1,cosmetic finish,MRB review,Y
+QI-51106,WO-10455,PSU-155,2026-02-05,dock audit,D. Singh,23,0,,Pass,N
+QI-51107,WO-10247,ACT-506,2026-01-21,incoming,D. Singh,44,2,solder bridge,Rework,N
+QI-51108,WO-10572,COM-730,2026-05-19,final,N. Wu,33,1,functional fail,Rework,N
+QI-51109,WO-10301,RLY-220,2026-07-03,incoming,C. Rivera,24,0,,Pass,N
+QI-51110,WO-10673,ACT-506,2026-05-16,incoming,N. Wu,64,1,functional fail,Rework,N
+QI-51111,WO-10415,RLY-220,2026-05-01,final,D. Singh,16,1,solder bridge,Rework,N
+QI-51112,WO-10322,ACT-506,2026-01-26,dock audit,D. Singh,18,0,,Pass,N
+QI-51113,WO-10488,ACT-506,2026-02-24,incoming,D. Singh,13,1,dimensional miss,Rework,N
+QI-51114,WO-10408,PCA-410,2026-05-24,dock audit,C. Rivera,30,0,,Pass,N
+QI-51115,WO-10183,PCA-410,2026-05-14,dock audit,C. Rivera,41,0,,Pass,N
+QI-51116,WO-10134,SEN-118,2026-04-03,final,T. Hall,64,1,torque drift,Rework,N
+QI-51117,WO-10325,PCA-410,2026-04-23,incoming,C. Rivera,18,0,,Pass,N
+QI-51118,WO-10109,PCA-410,2026-06-27,in-process,C. Rivera,39,1,solder bridge,Use-as-is,N
+QI-51119,WO-10392,PSU-155,2026-04-26,incoming,L. Greene,45,0,,Pass,N
+QI-51120,WO-10255,RLY-220,2026-04-20,incoming,N. Wu,17,0,,Pass,N
+QI-51121,WO-10045,PCA-410,2026-04-14,dock audit,N. Wu,10,0,,Pass,N
+QI-51122,WO-10642,ACT-506,2026-02-08,incoming,T. Hall,12,0,,Pass,N
+QI-51123,WO-10617,RLY-220,2026-03-08,incoming,L. Greene,24,1,solder bridge,Rework,N
+QI-51124,WO-10361,PSU-155,2026-04-01,incoming,C. Rivera,59,1,,Rework,N
+QI-51125,WO-10392,PSU-155,2026-04-26,in-process,L. Greene,34,1,functional fail,Rework,N
+QI-51126,WO-10411,ACT-506,2026-02-23,final,L. Greene,56,2,,Rework,N
+QI-51127,WO-10095,COM-730,2026-05-07,in-process,L. Greene,56,0,,Pass,N
+QI-51128,WO-10118,RLY-220,2026-02-04,in-process,N. Wu,23,0,,Pass,N
+QI-51129,WO-10719,PCA-410,2026-02-16,final,L. Greene,14,0,,Pass,N
+QI-51130,WO-10246,COM-730,2026-02-02,dock audit,N. Wu,19,1,label mismatch,Rework,N
+QI-51131,WO-10366,COM-730,2026-06-13,in-process,T. Hall,45,0,,Pass,N
+QI-51132,WO-10413,PSU-155,2026-02-07,incoming,L. Greene,14,0,,Pass,N
+QI-51133,WO-10532,SEN-118,2026-03-30,final,N. Wu,17,0,,Pass,N
+QI-51134,WO-10548,PCA-410,2026-06-28,final,D. Singh,49,1,label mismatch,Scrap,N
+QI-51135,WO-10463,COM-730,2026-03-07,final,T. Hall,42,0,,Pass,N
+QI-51136,WO-10282,ACT-506,2026-03-27,final,L. Greene,33,2,label mismatch,MRB review,Y
+QI-51137,WO-10717,SEN-118,2026-05-30,incoming,D. Singh,19,0,,Pass,N
+QI-51138,WO-10361,PSU-155,2026-04-03,in-process,N. Wu,60,0,,Pass,N
+QI-51139,WO-10410,PSU-155,2026-05-05,final,L. Greene,47,0,,Pass,N
+QI-51140,WO-10178,COM-730,2026-05-04,incoming,C. Rivera,9,0,,Pass,N
+QI-51141,WO-10603,PSU-155,2026-04-13,incoming,N. Wu,61,2,label mismatch,Scrap,N
+QI-51142,WO-10650,PCA-410,2026-04-11,in-process,D. Singh,34,2,cosmetic finish,Rework,N
+QI-51143,WO-10377,PSU-155,2026-06-11,in-process,C. Rivera,38,1,label mismatch,Rework,N
+QI-51144,WO-10471,SEN-118,2026-02-05,incoming,C. Rivera,13,2,torque drift,MRB review,Y
+QI-51145,WO-10650,PCA-410,2026-04-14,incoming,D. Singh,31,0,,Pass,N
+QI-51146,WO-10129,PSU-155,2026-05-10,in-process,L. Greene,42,3,label mismatch,Rework,N
+QI-51147,WO-10063,RLY-220,2026-02-24,incoming,T. Hall,37,0,,Pass,N
+QI-51148,WO-10461,SEN-118,2026-03-17,dock audit,T. Hall,64,1,torque drift,Scrap,N
+QI-51149,WO-10592,ACT-506,2026-02-21,final,L. Greene,48,3,label mismatch,Rework,N
+QI-51150,WO-10393,COM-730,2026-03-03,in-process,L. Greene,56,1,label mismatch,Scrap,N
+QI-51151,WO-10431,PCA-410,2026-04-07,incoming,L. Greene,35,2,dimensional miss,Rework,N
+QI-51152,WO-10228,RLY-220,2026-02-24,final,N. Wu,33,0,,Pass,N
+QI-51153,WO-10303,RLY-220,2026-02-09,incoming,T. Hall,59,0,,Pass,N
+QI-51154,WO-10539,RLY-220,2026-04-02,in-process,C. Rivera,33,1,cosmetic finish,Scrap,N
+QI-51155,WO-10648,PCA-410,2026-03-19,in-process,D. Singh,9,0,,Pass,N
+QI-51156,WO-10146,COM-730,2026-04-16,dock audit,C. Rivera,24,1,label mismatch,MRB review,Y
+QI-51157,WO-10658,SEN-118,2026-05-14,incoming,T. Hall,28,3,dimensional miss,MRB review,Y
+QI-51158,WO-10518,RLY-220,2026-03-29,in-process,N. Wu,16,1,torque drift,Rework,N
+QI-51159,WO-10082,PSU-155,2026-06-27,incoming,T. Hall,19,2,label mismatch,Rework,N
+QI-51160,WO-10309,ACT-506,2026-06-08,incoming,T. Hall,22,0,,Pass,N
+QI-51161,WO-10338,PSU-155,2026-04-08,in-process,T. Hall,27,0,,Pass,N
+QI-51162,WO-10398,RLY-220,2026-03-09,incoming,N. Wu,19,0,,Pass,N
+QI-51163,WO-10468,PSU-155,2026-07-01,final,T. Hall,32,1,torque drift,Scrap,N
+QI-51164,WO-10416,SEN-118,2026-05-19,dock audit,L. Greene,16,4,functional fail,Rework,N
+QI-51165,WO-10300,SEN-118,2026-01-29,dock audit,T. Hall,24,0,,Pass,N
+QI-51166,WO-10636,PCA-410,2026-07-16,in-process,C. Rivera,71,1,cosmetic finish,Rework,N
+QI-51167,WO-10029,ACT-506,2026-05-18,dock audit,C. Rivera,20,1,solder bridge,Scrap,N
+QI-51168,WO-10474,PCA-410,2026-04-30,dock audit,D. Singh,47,0,,Pass,N
+QI-51169,WO-10167,RLY-220,2026-03-18,final,D. Singh,22,0,,Pass,N
+QI-51170,WO-10579,SEN-118,2026-04-16,incoming,D. Singh,45,0,,Pass,N
+QI-51171,WO-10424,PSU-155,2026-02-25,dock audit,N. Wu,57,2,torque drift,Use-as-is,N
+QI-51172,WO-10043,SEN-118,2026-06-11,dock audit,T. Hall,67,3,torque drift,Rework,N
+QI-51173,WO-10058,RLY-220,2026-02-19,final,D. Singh,66,0,,Pass,N
+QI-51174,WO-10599,PSU-155,2026-05-22,in-process,L. Greene,14,0,,Pass,N
+QI-51175,WO-10551,PCA-410,2026-04-05,dock audit,T. Hall,18,0,,Pass,N
+QI-51176,WO-10119,ACT-506,2026-06-12,in-process,N. Wu,53,2,,Rework,N
+QI-51177,WO-10253,ACT-506,2026-04-14,incoming,T. Hall,11,6,label mismatch,Use-as-is,N
+QI-51178,WO-10112,PSU-155,2026-04-15,incoming,C. Rivera,21,0,,Pass,N
+QI-51179,WO-10284,PSU-155,2026-05-20,final,N. Wu,34,1,dimensional miss,Use-as-is,N
+QI-51180,WO-10247,ACT-506,2026-01-23,final,L. Greene,21,0,,Pass,N
+QI-51181,WO-10494,RLY-220,2026-03-20,incoming,C. Rivera,27,0,,Pass,N
+QI-51182,WO-10010,PSU-155,2026-05-22,dock audit,T. Hall,39,0,,Pass,N
+QI-51183,WO-10531,ACT-506,2026-06-12,final,L. Greene,60,0,,Pass,N
+QI-51184,WO-10202,PCA-410,2026-06-30,in-process,C. Rivera,38,0,,Pass,N
+QI-51185,WO-10574,PCA-410,2026-06-03,incoming,N. Wu,37,0,,Pass,N
+QI-51186,WO-10658,SEN-118,2026-05-17,dock audit,L. Greene,38,2,,MRB review,Y
+QI-51187,WO-10247,ACT-506,2026-01-23,incoming,D. Singh,19,1,dimensional miss,Rework,N
+QI-51188,WO-10262,PSU-155,2026-05-30,dock audit,T. Hall,45,1,solder bridge,Rework,N
+QI-51189,WO-10647,PCA-410,2026-03-06,incoming,N. Wu,67,1,dimensional miss,Rework,N
+QI-51190,WO-10103,PCA-410,2026-02-27,dock audit,L. Greene,40,0,,Pass,N
+QI-51191,WO-10100,COM-730,2026-07-07,dock audit,T. Hall,31,0,,Pass,N
+QI-51192,WO-10715,ACT-506,2026-07-14,incoming,D. Singh,50,2,label mismatch,Rework,N
+QI-51193,WO-10121,PCA-410,2026-04-16,in-process,T. Hall,11,0,,Pass,N
+QI-51194,WO-10127,COM-730,2026-04-01,incoming,T. Hall,37,2,dimensional miss,MRB review,Y
+QI-51195,WO-10408,PCA-410,2026-05-27,incoming,N. Wu,49,1,cosmetic finish,Scrap,N
+QI-51196,WO-10146,COM-730,2026-04-20,in-process,L. Greene,12,0,,Pass,N
+QI-51197,WO-10265,RLY-220,2026-07-10,incoming,N. Wu,28,1,functional fail,Rework,N
+QI-51198,WO-10215,COM-730,2026-04-21,dock audit,D. Singh,14,0,,Pass,N
+QI-51199,WO-10629,RLY-220,2026-04-29,in-process,T. Hall,65,1,label mismatch,Scrap,N
+QI-51200,WO-10524,RLY-220,2026-05-06,final,D. Singh,9,0,,Pass,N
+QI-51201,WO-10231,SEN-118,2026-03-26,final,L. Greene,70,2,functional fail,Rework,N
+QI-51202,WO-10532,SEN-118,2026-03-31,dock audit,L. Greene,65,1,torque drift,MRB review,Y
+QI-51203,WO-10425,PCA-410,2026-04-02,in-process,C. Rivera,14,0,,Pass,N
+QI-51204,WO-10495,SEN-118,2026-02-12,in-process,T. Hall,60,2,torque drift,Rework,N
+QI-51205,WO-10604,RLY-220,2026-01-15,incoming,T. Hall,11,0,,Pass,N
+QI-51206,WO-10599,PSU-155,2026-05-20,final,N. Wu,59,2,solder bridge,MRB review,Y
+QI-51207,WO-10410,PSU-155,2026-05-06,in-process,N. Wu,19,1,functional fail,Scrap,N
+QI-51208,WO-10162,PSU-155,2026-06-21,dock audit,D. Singh,29,3,solder bridge,Scrap,N
+QI-51209,WO-10617,RLY-220,2026-03-08,final,T. Hall,19,1,solder bridge,Use-as-is,N
+QI-51210,WO-10687,PSU-155,2026-05-08,in-process,C. Rivera,62,2,functional fail,MRB review,Y
+QI-51211,WO-10525,PCA-410,2026-03-03,dock audit,L. Greene,55,0,,Pass,N
+QI-51212,WO-10484,PSU-155,2026-02-21,final,N. Wu,37,0,,Pass,N
+QI-51213,WO-10239,PSU-155,2026-03-11,final,C. Rivera,13,0,,Pass,N
+QI-51214,WO-10058,RLY-220,2026-02-24,dock audit,D. Singh,27,0,,Pass,N
+QI-51215,WO-10674,RLY-220,2026-07-08,final,C. Rivera,44,0,,Pass,N
+QI-51216,WO-10404,PSU-155,2026-04-14,final,C. Rivera,14,0,,Pass,N
+QI-51217,WO-10098,PCA-410,2026-06-02,incoming,C. Rivera,16,1,functional fail,Scrap,N
+QI-51218,WO-10536,ACT-506,2026-06-22,final,C. Rivera,20,0,,Pass,N
+QI-51219,WO-10191,RLY-220,2026-01-15,in-process,D. Singh,17,1,functional fail,Scrap,N
+QI-51220,WO-10486,SEN-118,2026-04-05,dock audit,D. Singh,12,0,,Pass,N
+QI-51221,WO-10519,COM-730,2026-02-23,incoming,D. Singh,13,0,,Pass,N
+QI-51222,WO-10299,PSU-155,2026-03-24,in-process,T. Hall,27,0,,Pass,N
+QI-51223,WO-10360,SEN-118,2026-03-01,in-process,T. Hall,17,2,dimensional miss,Rework,N
+QI-51224,WO-10498,RLY-220,2026-06-29,dock audit,D. Singh,41,1,functional fail,Use-as-is,N
+QI-51225,WO-10607,COM-730,2026-05-09,incoming,T. Hall,57,0,,Pass,N
+QI-51226,WO-10719,PCA-410,2026-02-19,incoming,N. Wu,23,0,,Pass,N
+QI-51227,WO-10063,RLY-220,2026-02-21,dock audit,L. Greene,72,0,,Pass,N
+QI-51228,WO-10044,COM-730,2026-05-17,final,L. Greene,27,0,,Pass,N
+QI-51229,WO-10625,RLY-220,2026-01-09,incoming,C. Rivera,14,0,,Pass,N
+QI-51230,WO-10436,COM-730,2026-03-19,dock audit,L. Greene,28,1,label mismatch,Rework,N
+QI-51231,WO-10373,PSU-155,2026-02-02,incoming,C. Rivera,17,0,,Pass,N
+QI-51232,WO-10315,COM-730,2026-05-28,incoming,L. Greene,53,0,,Pass,N
+QI-51233,WO-10486,SEN-118,2026-04-05,dock audit,C. Rivera,22,1,torque drift,Scrap,N
+QI-51234,WO-10426,SEN-118,2026-05-01,final,L. Greene,64,1,cosmetic finish,Scrap,N
+QI-51235,WO-10523,PSU-155,2026-06-25,in-process,T. Hall,10,0,,Pass,N
+QI-51236,WO-10582,RLY-220,2026-02-24,dock audit,D. Singh,49,2,,Rework,N
+QI-51237,WO-10419,RLY-220,2026-04-09,dock audit,C. Rivera,14,0,,Pass,N
+QI-51238,WO-10079,RLY-220,2026-04-01,in-process,D. Singh,14,0,,Pass,N
+QI-51239,WO-10438,SEN-118,2026-04-21,incoming,D. Singh,30,0,,Pass,N
+QI-51240,WO-10206,RLY-220,2026-04-27,incoming,L. Greene,32,0,,Pass,N
+QI-51241,WO-10643,PCA-410,2026-03-18,final,L. Greene,51,0,,Pass,N
+QI-51242,WO-10282,ACT-506,2026-03-28,dock audit,T. Hall,52,0,,Pass,N
+QI-51243,WO-10626,ACT-506,2026-07-12,dock audit,T. Hall,25,0,,Pass,N
+QI-51244,WO-10538,ACT-506,2026-03-15,incoming,D. Singh,72,2,cosmetic finish,Rework,N
+QI-51245,WO-10017,ACT-506,2026-04-12,final,D. Singh,45,0,,Pass,N
+QI-51246,WO-10433,RLY-220,2026-04-11,incoming,L. Greene,16,0,,Pass,N
+QI-51247,WO-10642,ACT-506,2026-02-07,in-process,T. Hall,20,0,,Pass,N
+QI-51248,WO-10080,PSU-155,2026-01-17,dock audit,N. Wu,57,1,torque drift,Scrap,N
+QI-51249,WO-10320,ACT-506,2026-05-18,in-process,C. Rivera,54,3,label mismatch,Rework,N
+QI-51250,WO-10442,PSU-155,2026-05-06,in-process,D. Singh,64,2,torque drift,Rework,N
+QI-51251,WO-10114,RLY-220,2026-01-13,final,T. Hall,66,2,functional fail,Scrap,N
+QI-51252,WO-10719,PCA-410,2026-02-19,final,C. Rivera,51,1,cosmetic finish,Use-as-is,N
+QI-51253,WO-10434,ACT-506,2026-03-14,incoming,L. Greene,54,0,,Pass,N
+QI-51254,WO-10126,COM-730,2026-05-02,final,D. Singh,18,0,,Pass,N
+QI-51255,WO-10596,SEN-118,2026-05-20,in-process,C. Rivera,12,0,,Pass,N
+QI-51256,WO-10604,RLY-220,2026-01-21,in-process,N. Wu,19,1,,Rework,N
+QI-51257,WO-10181,PSU-155,2026-03-18,dock audit,T. Hall,8,0,,Pass,N
+QI-51258,WO-10007,PCA-410,2026-04-15,incoming,D. Singh,21,0,,Pass,N
+QI-51259,WO-10564,COM-730,2026-06-22,incoming,L. Greene,21,0,,Pass,N
+QI-51260,WO-10110,RLY-220,2026-04-15,in-process,C. Rivera,19,0,,Pass,N
+QI-51261,WO-10441,SEN-118,2026-07-13,in-process,L. Greene,24,0,,Pass,N
+QI-51262,WO-10541,PSU-155,2026-07-10,in-process,N. Wu,39,0,,Pass,N
+QI-51263,WO-10391,PSU-155,2026-04-02,dock audit,L. Greene,20,2,cosmetic finish,Scrap,N
+QI-51264,WO-10362,RLY-220,2026-04-13,final,N. Wu,22,2,functional fail,Rework,N
+QI-51265,WO-10036,PSU-155,2026-05-14,dock audit,T. Hall,22,1,solder bridge,Use-as-is,N
+QI-51266,WO-10018,SEN-118,2026-04-09,final,L. Greene,38,2,cosmetic finish,Use-as-is,N
+QI-51267,WO-10590,COM-730,2026-03-27,in-process,D. Singh,48,1,label mismatch,MRB review,Y
+QI-51268,WO-10305,PCA-410,2026-05-17,incoming,D. Singh,25,0,,Pass,N
+QI-51269,WO-10618,PCA-410,2026-06-26,incoming,C. Rivera,34,1,torque drift,Rework,N
+QI-51270,WO-10567,ACT-506,2026-04-19,final,D. Singh,43,1,functional fail,Rework,N
+QI-51271,WO-10451,PSU-155,2026-07-03,incoming,T. Hall,8,0,,Pass,N
+QI-51272,WO-10072,PSU-155,2026-03-22,final,C. Rivera,63,3,cosmetic finish,Rework,N
+QI-51273,WO-10102,RLY-220,2026-05-01,final,C. Rivera,12,1,cosmetic finish,Rework,N
+QI-51274,WO-10514,PSU-155,2026-05-04,final,N. Wu,8,0,,Pass,N
+QI-51275,WO-10070,SEN-118,2026-03-22,final,N. Wu,8,3,label mismatch,Rework,N
+QI-51276,WO-10632,COM-730,2026-06-27,dock audit,N. Wu,70,1,,Rework,N
+QI-51277,WO-10697,RLY-220,2026-04-17,dock audit,D. Singh,17,0,,Pass,N
+QI-51278,WO-10676,PCA-410,2026-02-11,incoming,L. Greene,12,0,,Pass,N
+QI-51279,WO-10093,PCA-410,2026-02-28,dock audit,D. Singh,11,0,,Pass,N
+QI-51280,WO-10422,COM-730,2026-04-05,dock audit,N. Wu,41,2,torque drift,Rework,N
+QI-51281,WO-10038,SEN-118,2026-04-22,incoming,T. Hall,59,2,label mismatch,Use-as-is,N
+QI-51282,WO-10043,SEN-118,2026-06-10,dock audit,L. Greene,34,1,dimensional miss,Scrap,N
+QI-51283,WO-10069,COM-730,2026-06-26,in-process,C. Rivera,26,1,solder bridge,MRB review,Y
+QI-51284,WO-10480,ACT-506,2026-04-04,final,T. Hall,48,2,label mismatch,Rework,N
+QI-51285,WO-10242,COM-730,2026-01-25,in-process,C. Rivera,9,0,,Pass,N
+QI-51286,WO-10447,COM-730,2026-05-08,in-process,N. Wu,33,0,,Pass,N
+QI-51287,WO-10707,PCA-410,2026-03-30,in-process,T. Hall,11,0,,Pass,N
+QI-51288,WO-10204,COM-730,2026-04-17,dock audit,L. Greene,22,0,,Pass,N
+QI-51289,WO-10148,COM-730,2026-04-19,final,L. Greene,43,1,label mismatch,MRB review,Y
+QI-51290,WO-10581,PCA-410,2026-01-25,dock audit,L. Greene,17,2,functional fail,Rework,N
+QI-51291,WO-10150,SEN-118,2026-07-09,final,N. Wu,20,0,,Pass,N
+QI-51292,WO-10667,COM-730,2026-03-17,in-process,T. Hall,14,0,,Pass,N
+QI-51293,WO-10236,COM-730,2026-05-10,incoming,N. Wu,29,1,cosmetic finish,Rework,N
+QI-51294,WO-10108,PSU-155,2026-02-04,in-process,D. Singh,19,1,torque drift,Rework,N
+QI-51295,WO-10408,PCA-410,2026-05-24,in-process,N. Wu,39,0,,Pass,N
+QI-51296,WO-10047,RLY-220,2026-04-01,dock audit,T. Hall,15,0,,Pass,N
+QI-51297,WO-10472,SEN-118,2026-05-16,final,L. Greene,20,0,,Pass,N
+QI-51298,WO-10146,COM-730,2026-04-17,incoming,D. Singh,20,0,,Pass,N
+QI-51299,WO-10473,ACT-506,2026-06-04,dock audit,T. Hall,23,0,,Pass,N
+QI-51300,WO-10330,PSU-155,2026-05-30,incoming,N. Wu,11,0,,Pass,N
+QI-51301,WO-10388,PSU-155,2026-06-09,in-process,L. Greene,33,2,cosmetic finish,Rework,N
+QI-51302,WO-10681,PCA-410,2026-06-23,in-process,C. Rivera,21,0,,Pass,N
+QI-51303,WO-10479,PCA-410,2026-04-29,incoming,T. Hall,59,0,,Pass,N
+QI-51304,WO-10170,PSU-155,2026-02-14,final,C. Rivera,17,0,,Pass,N
+QI-51305,WO-10178,COM-730,2026-05-05,dock audit,L. Greene,13,0,,Pass,N
+QI-51306,WO-10303,RLY-220,2026-02-08,incoming,C. Rivera,31,0,,Pass,N
+QI-51307,WO-10519,COM-730,2026-02-27,in-process,L. Greene,8,0,,Pass,N
+QI-51308,WO-10551,PCA-410,2026-04-08,incoming,C. Rivera,20,0,,Pass,N
+QI-51309,WO-10625,RLY-220,2026-01-10,incoming,L. Greene,54,1,dimensional miss,Rework,N
+QI-51310,WO-10642,ACT-506,2026-02-08,incoming,C. Rivera,19,1,torque drift,Scrap,N
+QI-51311,WO-10514,PSU-155,2026-05-04,in-process,C. Rivera,22,1,label mismatch,Rework,N
+QI-51312,WO-10031,PSU-155,2026-07-01,dock audit,L. Greene,15,0,,Pass,N
+QI-51313,WO-10222,PSU-155,2026-05-24,in-process,D. Singh,35,1,torque drift,Scrap,N
+QI-51314,WO-10029,ACT-506,2026-05-19,dock audit,N. Wu,27,1,cosmetic finish,Use-as-is,N
+QI-51315,WO-10681,PCA-410,2026-06-18,dock audit,N. Wu,17,0,,Pass,N
+QI-51316,WO-10223,ACT-506,2026-05-12,dock audit,T. Hall,27,1,cosmetic finish,Rework,N
+QI-51317,WO-10125,PSU-155,2026-02-05,final,N. Wu,68,3,cosmetic finish,Scrap,N
+QI-51318,WO-10647,PCA-410,2026-03-05,dock audit,C. Rivera,23,0,,Pass,N
+QI-51319,WO-10663,SEN-118,2026-02-17,dock audit,T. Hall,12,1,dimensional miss,Rework,N
+QI-51320,WO-10091,PCA-410,2026-04-04,incoming,C. Rivera,9,0,,Pass,N
+QI-51321,WO-10522,COM-730,2026-04-22,in-process,N. Wu,49,3,functional fail,Rework,N
+QI-51322,WO-10612,PCA-410,2026-01-28,dock audit,D. Singh,26,1,dimensional miss,MRB review,Y
+QI-51323,WO-10353,RLY-220,2026-05-07,in-process,L. Greene,60,4,dimensional miss,Scrap,N
+QI-51324,WO-10523,PSU-155,2026-06-24,dock audit,T. Hall,38,1,functional fail,Rework,N
+QI-51325,WO-10356,ACT-506,2026-05-01,dock audit,L. Greene,43,3,,Rework,N
+QI-51326,WO-10210,RLY-220,2026-04-13,incoming,N. Wu,28,2,functional fail,Scrap,N
+QI-51327,WO-10626,ACT-506,2026-07-10,final,T. Hall,68,3,label mismatch,Rework,N
+QI-51328,WO-10488,ACT-506,2026-02-24,incoming,T. Hall,54,1,label mismatch,MRB review,Y
+QI-51329,WO-10433,RLY-220,2026-04-08,dock audit,D. Singh,20,0,,Pass,N
+QI-51330,WO-10650,PCA-410,2026-04-13,in-process,L. Greene,32,1,solder bridge,Rework,N
+QI-51331,WO-10031,PSU-155,2026-07-03,dock audit,L. Greene,62,1,label mismatch,MRB review,Y
+QI-51332,WO-10214,COM-730,2026-04-20,dock audit,D. Singh,23,1,cosmetic finish,MRB review,Y
+QI-51333,WO-10580,SEN-118,2026-07-03,dock audit,C. Rivera,67,4,torque drift,Rework,N
+QI-51334,WO-10404,PSU-155,2026-04-11,in-process,T. Hall,26,1,solder bridge,Rework,N
+QI-51335,WO-10149,SEN-118,2026-02-23,dock audit,D. Singh,8,0,,Pass,N
+QI-51336,WO-10286,SEN-118,2026-04-08,dock audit,D. Singh,11,0,,Pass,N
+QI-51337,WO-10005,PSU-155,2026-02-06,incoming,N. Wu,42,0,,Pass,N
+QI-51338,WO-10295,COM-730,2026-06-03,final,L. Greene,29,0,,Pass,N
+QI-51339,WO-10556,SEN-118,2026-05-27,in-process,L. Greene,20,1,,Use-as-is,N
+QI-51340,WO-10602,RLY-220,2026-05-20,final,T. Hall,24,0,,Pass,N
+QI-51341,WO-10487,COM-730,2026-07-16,dock audit,N. Wu,11,1,functional fail,Rework,N
+QI-51342,WO-10129,PSU-155,2026-05-10,in-process,C. Rivera,16,0,,Pass,N
+QI-51343,WO-10524,RLY-220,2026-05-06,final,L. Greene,24,0,,Pass,N
+QI-51344,WO-10620,ACT-506,2026-05-13,incoming,N. Wu,16,0,,Pass,N
+QI-51345,WO-10272,COM-730,2026-06-09,incoming,D. Singh,34,1,torque drift,Rework,N
+QI-51346,WO-10228,RLY-220,2026-02-25,incoming,C. Rivera,14,0,,Pass,N
+QI-51347,WO-10318,PSU-155,2026-03-19,dock audit,C. Rivera,59,0,,Pass,N
+QI-51348,WO-10586,SEN-118,2026-05-28,dock audit,C. Rivera,37,2,solder bridge,Rework,N
+QI-51349,WO-10440,ACT-506,2026-01-28,final,N. Wu,43,2,torque drift,Use-as-is,N
+QI-51350,WO-10342,PCA-410,2026-05-10,final,T. Hall,30,0,,Pass,N
+QI-51351,WO-10588,RLY-220,2026-04-10,dock audit,N. Wu,29,1,solder bridge,Scrap,N
+QI-51352,WO-10057,COM-730,2026-02-25,dock audit,C. Rivera,12,1,dimensional miss,Rework,N
+QI-51353,WO-10707,PCA-410,2026-03-27,dock audit,D. Singh,18,0,,Pass,N
+QI-51354,WO-10678,SEN-118,2026-06-06,dock audit,D. Singh,51,3,torque drift,Rework,N
+QI-51355,WO-10679,COM-730,2026-06-25,final,C. Rivera,72,0,,Pass,N
+QI-51356,WO-10134,SEN-118,2026-04-04,dock audit,L. Greene,12,4,label mismatch,Rework,N
+QI-51357,WO-10153,COM-730,2026-04-17,final,T. Hall,31,0,,Pass,N
+QI-51358,WO-10511,PCA-410,2026-02-14,dock audit,T. Hall,28,0,,Pass,N
+QI-51359,WO-10022,COM-730,2026-01-20,final,N. Wu,24,0,,Pass,N
+QI-51360,WO-10667,COM-730,2026-03-18,incoming,T. Hall,10,0,,Pass,N
+QI-51361,WO-10517,PSU-155,2026-02-24,final,T. Hall,67,0,,Pass,N
+QI-51362,WO-10031,PSU-155,2026-07-05,dock audit,N. Wu,26,1,cosmetic finish,Rework,N
+QI-51363,WO-10325,PCA-410,2026-04-25,final,C. Rivera,35,0,,Pass,N
+QI-51364,WO-10145,COM-730,2026-05-24,final,N. Wu,22,0,,Pass,N
+QI-51365,WO-10263,PCA-410,2026-04-06,incoming,C. Rivera,37,1,torque drift,Rework,N
+QI-51366,WO-10632,COM-730,2026-06-28,incoming,C. Rivera,72,0,,Pass,N
+QI-51367,WO-10314,PSU-155,2026-04-02,dock audit,C. Rivera,20,1,torque drift,Rework,N
+QI-51368,WO-10311,COM-730,2026-04-24,incoming,N. Wu,20,0,,Pass,N
+QI-51369,WO-10385,ACT-506,2026-04-10,final,N. Wu,63,3,cosmetic finish,Rework,N
+QI-51370,WO-10705,SEN-118,2026-07-18,final,N. Wu,38,0,,Pass,N
+QI-51371,WO-10060,SEN-118,2026-05-21,final,T. Hall,51,4,,Use-as-is,N
+QI-51372,WO-10168,COM-730,2026-01-28,final,N. Wu,52,1,label mismatch,Rework,N
+QI-51373,WO-10651,RLY-220,2026-05-12,final,N. Wu,21,1,cosmetic finish,MRB review,Y
+QI-51374,WO-10275,PCA-410,2026-06-03,in-process,T. Hall,43,1,torque drift,Use-as-is,N
+QI-51375,WO-10315,COM-730,2026-05-28,dock audit,L. Greene,29,1,dimensional miss,MRB review,Y
+QI-51376,WO-10373,PSU-155,2026-01-27,final,T. Hall,55,0,,Pass,N
+QI-51377,WO-10111,PCA-410,2026-06-18,dock audit,D. Singh,33,0,,Pass,N
+QI-51378,WO-10512,SEN-118,2026-04-04,dock audit,D. Singh,57,2,dimensional miss,Use-as-is,N
+QI-51379,WO-10261,SEN-118,2026-05-08,incoming,D. Singh,69,1,cosmetic finish,Use-as-is,N
+QI-51380,WO-10632,COM-730,2026-06-29,incoming,T. Hall,11,2,solder bridge,Rework,N
+QI-51381,WO-10194,SEN-118,2026-05-01,incoming,D. Singh,14,0,,Pass,N
+QI-51382,WO-10572,COM-730,2026-05-20,incoming,D. Singh,63,0,,Pass,N
+QI-51383,WO-10422,COM-730,2026-04-04,incoming,N. Wu,60,2,cosmetic finish,Rework,N
+QI-51384,WO-10305,PCA-410,2026-05-17,in-process,L. Greene,26,0,,Pass,N
+QI-51385,WO-10319,SEN-118,2026-02-27,incoming,L. Greene,24,1,cosmetic finish,Rework,N
+QI-51386,WO-10267,PCA-410,2026-04-25,dock audit,C. Rivera,12,0,,Pass,N
+QI-51387,WO-10043,SEN-118,2026-06-13,in-process,L. Greene,49,0,,Pass,N
+QI-51388,WO-10170,PSU-155,2026-02-13,in-process,T. Hall,36,0,,Pass,N
+QI-51389,WO-10220,RLY-220,2026-02-24,final,N. Wu,32,1,solder bridge,MRB review,Y
+QI-51390,WO-10233,PSU-155,2026-01-31,final,C. Rivera,38,1,label mismatch,Rework,N
+QI-51391,WO-10065,ACT-506,2026-01-15,final,L. Greene,30,0,,Pass,N
+QI-51392,WO-10201,ACT-506,2026-05-04,incoming,N. Wu,12,1,label mismatch,Rework,N
+QI-51393,WO-10675,ACT-506,2026-02-26,incoming,T. Hall,28,2,torque drift,Rework,N
+QI-51394,WO-10710,RLY-220,2026-05-18,dock audit,D. Singh,46,3,functional fail,Rework,N
+QI-51395,WO-10051,COM-730,2026-04-27,final,D. Singh,23,0,,Pass,N
+QI-51396,WO-10530,RLY-220,2026-01-20,dock audit,C. Rivera,52,1,label mismatch,Rework,N
+QI-51397,WO-10052,ACT-506,2026-07-06,in-process,T. Hall,36,4,solder bridge,Use-as-is,N
+QI-51398,WO-10296,COM-730,2026-05-31,final,L. Greene,35,0,,Pass,N
+QI-51399,WO-10399,PSU-155,2026-06-05,incoming,N. Wu,32,0,,Pass,N
+QI-51400,WO-10181,PSU-155,2026-03-21,final,L. Greene,11,0,,Pass,N
+QI-51401,WO-10696,PCA-410,2026-03-28,incoming,L. Greene,46,0,,Pass,N
+QI-51402,WO-10674,RLY-220,2026-07-07,in-process,L. Greene,68,2,dimensional miss,Rework,N
+QI-51403,WO-10437,SEN-118,2026-06-29,final,D. Singh,46,2,solder bridge,Rework,N
+QI-51404,WO-10617,RLY-220,2026-03-06,dock audit,T. Hall,18,1,torque drift,Rework,N
+QI-51405,WO-10420,SEN-118,2026-02-17,in-process,N. Wu,42,6,torque drift,Rework,N
+QI-51406,WO-10086,SEN-118,2026-04-04,incoming,L. Greene,14,0,,Pass,N
+QI-51407,WO-10448,PCA-410,2026-04-26,final,N. Wu,71,0,,Pass,N
+QI-51408,WO-10115,PSU-155,2026-05-26,dock audit,L. Greene,28,0,,Pass,N
+QI-51409,WO-10398,RLY-220,2026-03-05,in-process,T. Hall,9,1,dimensional miss,Scrap,N
+QI-51410,WO-10106,RLY-220,2026-06-09,in-process,D. Singh,15,0,,Pass,N
+QI-51411,WO-10576,SEN-118,2026-07-04,dock audit,D. Singh,23,2,solder bridge,MRB review,Y
+QI-51412,WO-10072,PSU-155,2026-03-18,final,T. Hall,63,1,solder bridge,Use-as-is,N
+QI-51413,WO-10385,ACT-506,2026-04-13,in-process,C. Rivera,64,2,functional fail,Scrap,N
+QI-51414,WO-10565,SEN-118,2026-04-20,in-process,C. Rivera,15,1,,Rework,N
+QI-51415,WO-10585,SEN-118,2026-05-18,dock audit,C. Rivera,25,1,functional fail,Use-as-is,N
+QI-51416,WO-10711,RLY-220,2026-04-09,incoming,L. Greene,24,0,,Pass,N
+QI-51417,WO-10272,COM-730,2026-06-08,dock audit,T. Hall,67,1,cosmetic finish,Use-as-is,N
+QI-51418,WO-10031,PSU-155,2026-06-30,incoming,C. Rivera,28,1,functional fail,Rework,N
+QI-51419,WO-10088,RLY-220,2026-01-28,in-process,C. Rivera,47,1,torque drift,Scrap,N
+QI-51420,WO-10387,COM-730,2026-04-04,in-process,N. Wu,42,0,,Pass,N
+QI-51421,WO-10216,SEN-118,2026-01-23,incoming,C. Rivera,45,6,functional fail,Use-as-is,N
+QI-51422,WO-10457,RLY-220,2026-04-20,incoming,D. Singh,16,0,,Pass,N
+QI-51423,WO-10351,PCA-410,2026-05-10,final,L. Greene,38,0,,Pass,N
+QI-51424,WO-10406,PCA-410,2026-06-15,in-process,D. Singh,69,1,cosmetic finish,Scrap,N
+QI-51425,WO-10110,RLY-220,2026-04-16,incoming,L. Greene,11,2,torque drift,Rework,N
+QI-51426,WO-10573,COM-730,2026-03-28,final,L. Greene,24,0,,Pass,N
+QI-51427,WO-10083,RLY-220,2026-03-30,final,N. Wu,71,0,,Pass,N
+QI-51428,WO-10708,PCA-410,2026-02-16,in-process,N. Wu,15,0,,Pass,N
+QI-51429,WO-10061,SEN-118,2026-04-04,final,D. Singh,23,2,dimensional miss,Rework,N
+QI-51430,WO-10004,PCA-410,2026-05-26,final,T. Hall,51,0,,Pass,N
+QI-51431,WO-10380,SEN-118,2026-03-05,incoming,D. Singh,40,1,solder bridge,Use-as-is,N
+QI-51432,WO-10639,ACT-506,2026-04-01,in-process,T. Hall,32,0,,Pass,N
+QI-51433,WO-10331,RLY-220,2026-05-09,in-process,D. Singh,17,1,dimensional miss,Scrap,N
+QI-51434,WO-10710,RLY-220,2026-05-20,dock audit,N. Wu,26,0,,Pass,N
+QI-51435,WO-10365,COM-730,2026-05-16,in-process,L. Greene,31,0,,Pass,N
+QI-51436,WO-10450,PSU-155,2026-06-26,in-process,N. Wu,13,1,cosmetic finish,Rework,N
+QI-51437,WO-10652,ACT-506,2026-02-05,final,C. Rivera,10,0,,Pass,N
+QI-51438,WO-10656,ACT-506,2026-05-17,dock audit,C. Rivera,39,1,functional fail,Rework,N
+QI-51439,WO-10168,COM-730,2026-01-31,final,N. Wu,19,0,,Pass,N
+QI-51440,WO-10317,PCA-410,2026-06-27,dock audit,C. Rivera,39,0,,Pass,N
+QI-51441,WO-10299,PSU-155,2026-03-26,incoming,D. Singh,60,0,,Pass,N
+QI-51442,WO-10680,PCA-410,2026-05-28,dock audit,D. Singh,54,1,dimensional miss,Use-as-is,N
+QI-51443,WO-10551,PCA-410,2026-04-06,in-process,T. Hall,14,0,,Pass,N
+QI-51444,WO-10317,PCA-410,2026-06-24,incoming,T. Hall,39,2,solder bridge,Use-as-is,N
+QI-51445,WO-10191,RLY-220,2026-01-17,final,N. Wu,29,2,label mismatch,Rework,N
+QI-51446,WO-10154,RLY-220,2026-04-06,final,N. Wu,44,0,,Pass,N
+QI-51447,WO-10450,PSU-155,2026-06-25,final,L. Greene,61,1,dimensional miss,Rework,N
+QI-51448,WO-10343,PCA-410,2026-05-11,final,N. Wu,24,0,,Pass,N
+QI-51449,WO-10557,COM-730,2026-04-25,final,D. Singh,47,1,,Rework,N
+QI-51450,WO-10304,SEN-118,2026-03-15,in-process,N. Wu,37,3,,Scrap,N
+QI-X001,WO-MISSING-001,SEN-118,2026-07-14,final,N. Wu,16,0,,Pass,N
+QI-X002,WO-MISSING-002,COM-730,2026-06-11,in-process,L. Greene,40,0,,Pass,N
+QI-X003,WO-MISSING-003,ACT-506,2026-07-12,dock audit,T. Hall,25,0,,Pass,N
+QI-X004,WO-MISSING-004,SEN-118,2026-01-29,dock audit,T. Hall,24,0,,Pass,N
+QI-X005,WO-MISSING-005,ACT-506,2026-01-22,incoming,L. Greene,34,1,solder bridge,Scrap,N
+QI-X006,WO-MISSING-006,COM-730,2026-02-23,in-process,N. Wu,36,1,label mismatch,Rework,N
+QI-X007,WO-MISSING-007,COM-730,2026-05-27,incoming,C. Rivera,51,1,label mismatch,Rework,N
+QI-X008,WO-MISSING-008,PSU-155,2026-01-25,dock audit,L. Greene,16,0,,Pass,N
+QI-X009,WO-MISSING-009,PSU-155,2026-02-06,dock audit,T. Hall,8,0,,Pass,N
+QI-X010,WO-MISSING-010,PSU-155,2026-03-12,final,N. Wu,20,1,torque drift,MRB review,Y
+QI-X011,WO-MISSING-011,COM-730,2026-04-19,dock audit,L. Greene,69,3,label mismatch,MRB review,Y
+QI-X012,WO-MISSING-012,RLY-220,2026-02-14,in-process,L. Greene,64,4,functional fail,MRB review,Y
+QI-X013,WO-MISSING-013,PSU-155,2026-02-25,dock audit,N. Wu,57,2,torque drift,Use-as-is,N
+QI-X014,WO-MISSING-014,PSU-155,2026-05-20,final,N. Wu,34,1,dimensional miss,Use-as-is,N
+QI-X015,WO-MISSING-015,PCA-410,2026-07-03,dock audit,D. Singh,35,0,,Pass,N
+QI-X016,WO-MISSING-016,PCA-410,2026-04-19,incoming,L. Greene,17,1,label mismatch,Rework,N
+QI-X017,WO-MISSING-017,RLY-220,2026-01-17,incoming,L. Greene,20,0,,Pass,N
+QI-X018,WO-MISSING-018,SEN-118,2026-06-30,final,T. Hall,22,6,cosmetic finish,Rework,N
+QI-X019,WO-MISSING-019,COM-730,2026-05-17,dock audit,C. Rivera,33,0,,Pass,N
+QI-X020,WO-MISSING-020,SEN-118,2026-02-18,incoming,C. Rivera,22,3,functional fail,Use-as-is,N
+QI-X021,WO-MISSING-021,RLY-220,2026-06-05,in-process,N. Wu,19,0,,Pass,N
+QI-X022,WO-MISSING-022,COM-730,2026-03-26,final,L. Greene,16,1,dimensional miss,MRB review,Y
+QI-X023,WO-MISSING-023,PSU-155,2026-03-21,final,D. Singh,43,1,functional fail,Use-as-is,N
+QI-X024,WO-MISSING-024,PSU-155,2026-05-30,in-process,T. Hall,23,0,,Pass,N

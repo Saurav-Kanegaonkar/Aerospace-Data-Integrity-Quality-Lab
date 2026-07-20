@@ -1,0 +1,7 @@
+metric,value,threshold,status
+source_rows_reviewed,5539.0,>= 1000,Pass
+exceptions_detected,549.0,triage required,Action
+high_severity_exceptions,242.0,0 before certification,Blocker
+estimated_exposure_usd,15780536.2,review by owner,Action
+certified_dataset_count,4.0,8 expected,Gap
+current_access_review_count,4.0,8 expected,Gap

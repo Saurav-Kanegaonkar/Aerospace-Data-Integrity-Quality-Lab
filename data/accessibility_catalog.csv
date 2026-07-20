@@ -1,0 +1,9 @@
+dataset_id,table_name,source_system,data_steward,business_owner,refresh_sla,last_refresh_utc,definition_status,access_review_status,primary_users
+DS-001,production_orders,ERP,Operations planning,Plant operations,4h,2026-06-28T20:00:00,Certified,Current,Quality engineers
+DS-002,quality_inspections,QMS,Quality lab,Supply chain,4h,2026-06-29T00:00:00,Needs owner,Overdue,Operations supervisors
+DS-003,supplier_receipts,ERP procurement,Supply chain,Finance operations,8h,2026-06-29T03:00:00,Certified,Current,Inventory analysts
+DS-004,inventory_movements,ERP inventory,Inventory control,Quality leadership,4h,2026-06-29T00:00:00,Certified,Overdue,Inventory analysts
+DS-005,data_quality_exceptions,Derived,Data governance,Finance operations,24h,2026-06-29T03:00:00,Draft,Current,Buyers
+DS-006,mrb_actions,QMS,Quality lab,Supply chain,24h,2026-06-29T03:00:00,Needs owner,Overdue,Quality engineers
+DS-007,supplier_scorecard,Derived,Supply chain,Plant operations,24h,2026-06-28T20:00:00,Needs owner,Due,Operations supervisors
+DS-008,executive_ops_scorecard,BI semantic layer,Operations planning,Plant operations,8h,2026-06-29T00:00:00,Certified,Current,Inventory analysts

@@ -1,0 +1,38 @@
+[
+  {
+    "metric":"source_rows_reviewed",
+    "value":5539.0,
+    "threshold":">= 1000",
+    "status":"Pass"
+  },
+  {
+    "metric":"exceptions_detected",
+    "value":549.0,
+    "threshold":"triage required",
+    "status":"Action"
+  },
+  {
+    "metric":"high_severity_exceptions",
+    "value":242.0,
+    "threshold":"0 before certification",
+    "status":"Blocker"
+  },
+  {
+    "metric":"estimated_exposure_usd",
+    "value":15780536.1999999993,
+    "threshold":"review by owner",
+    "status":"Action"
+  },
+  {
+    "metric":"certified_dataset_count",
+    "value":4.0,
+    "threshold":"8 expected",
+    "status":"Gap"
+  },
+  {
+    "metric":"current_access_review_count",
+    "value":4.0,
+    "threshold":"8 expected",
+    "status":"Gap"
+  }
+]
